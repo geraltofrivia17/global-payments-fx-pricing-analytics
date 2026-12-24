@@ -1,0 +1,35 @@
+{
+  "note": "Trials that need a code change or another program, so the benchmark command cannot repeat them. They were timed by hand, some only once, so read them as a guide to size.",
+  "trials": [
+    {
+      "what": "Reconciliation",
+      "before": "33 s, 34 checks",
+      "after": "27 s, 51 checks",
+      "how": "Spot checks read the workbook with a second library, so they now run in their own process"
+    },
+    {
+      "what": "Staging models stored as tables",
+      "before": "As views: 244 MB when freshly built",
+      "after": "0.4 to 0.5 s faster, 300 MB",
+      "how": "Rejected. Half a second is not worth 55 MB"
+    },
+    {
+      "what": "Power BI refresh, 17 imported tables",
+      "before": "First refresh after opening sometimes failed with a cyclic-reference message",
+      "after": "About 8 s. The first refresh worked after each of ten openings",
+      "how": "Desktop loaded the 17 queries in parallel and sometimes failed. Turning parallel loading off for this file stopped it. An earlier change to the model settings had looked like the cure, but the fault came back. Timed on a desktop PC from click to drawn page"
+    },
+    {
+      "what": "Taking in a new release, real data",
+      "before": "",
+      "after": "37 s; rollback 0.4 s",
+      "how": "Includes comparison, full rebuild, all dbt tests and an independent check"
+    },
+    {
+      "what": "Web page, opened from disk in Chrome",
+      "before": "",
+      "after": "59 ms to load, 3 ms to redraw a section",
+      "how": "465 KB, or 152 KB when a server compresses it. No change was justified"
+    }
+  ]
+}

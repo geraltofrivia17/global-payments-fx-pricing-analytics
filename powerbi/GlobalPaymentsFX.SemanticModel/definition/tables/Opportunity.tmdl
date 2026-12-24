@@ -1,0 +1,214 @@
+/// Grain: eligible corridor and strategy. Screening scores under hypothetical weights.
+table Opportunity
+	lineageTag: 204ff2c5-9d73-5f8d-b52a-76729e34969b
+
+	column 'Corridor key'
+		dataType: string
+		isHidden
+		lineageTag: 983e1367-d8ea-5123-826c-0223a8a6154f
+		summarizeBy: none
+		sourceColumn: corridor_key
+
+		annotation SummarizationSetBy = User
+
+	column 'Sending ISO3'
+		dataType: string
+		isHidden
+		lineageTag: 80e98329-fd8d-5b57-a743-313536ae600c
+		summarizeBy: none
+		sourceColumn: sending_iso3
+
+		annotation SummarizationSetBy = User
+
+	column 'Receiving ISO3'
+		dataType: string
+		isHidden
+		lineageTag: 5466d74a-b8ab-54d2-a469-aabfb9e6d9f0
+		summarizeBy: none
+		sourceColumn: receiving_iso3
+
+		annotation SummarizationSetBy = User
+
+	column 'Strategy key'
+		dataType: string
+		isHidden
+		lineageTag: df14a039-ed4b-50a5-be63-1fa5d949c926
+		summarizeBy: none
+		sourceColumn: scenario
+
+		annotation SummarizationSetBy = User
+
+	column Score
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: 39b65c1f-aa07-5942-9ac5-6958a69e0cfa
+		summarizeBy: none
+		sourceColumn: opportunity_score
+
+		annotation SummarizationSetBy = User
+
+	column Rank
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2a3d0fca-244a-5ed6-9ba4-45ccf0d865d0
+		summarizeBy: none
+		sourceColumn: scenario_rank
+
+		annotation SummarizationSetBy = User
+
+	column 'Score cost'
+		dataType: double
+		isHidden
+		formatString: 0
+		lineageTag: 0dd63191-9e36-55b2-9ae4-a6ddd7944ae2
+		summarizeBy: none
+		sourceColumn: score_cost_level
+
+		annotation SummarizationSetBy = User
+
+	column 'Score persistence'
+		dataType: double
+		isHidden
+		formatString: 0
+		lineageTag: b91a46d1-bdbc-51ab-824e-ffe8a09365ff
+		summarizeBy: none
+		sourceColumn: score_persistence
+
+		annotation SummarizationSetBy = User
+
+	column 'Score saving'
+		dataType: double
+		isHidden
+		formatString: 0
+		lineageTag: 2dc411ce-4b0a-5a23-a457-84a7b286f5f3
+		summarizeBy: none
+		sourceColumn: score_customer_gap
+
+		annotation SummarizationSetBy = User
+
+	column 'Score competition'
+		dataType: double
+		isHidden
+		formatString: 0
+		lineageTag: 4e7ddc74-e416-5ca4-976c-0e86cede15d3
+		summarizeBy: none
+		sourceColumn: score_low_competition
+
+		annotation SummarizationSetBy = User
+
+	column 'Score market size'
+		dataType: double
+		isHidden
+		formatString: 0
+		lineageTag: e7c89bc4-0c62-59d1-b318-b07572dd91fd
+		summarizeBy: none
+		sourceColumn: score_market_size
+
+		annotation SummarizationSetBy = User
+
+	column 'Cost level %'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 091efc9d-7611-54fa-9bee-e4b6f90755ce
+		summarizeBy: none
+		sourceColumn: cost_level_pct
+
+		annotation SummarizationSetBy = User
+
+	column 'Best three cost %'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 5d261b07-899e-58f8-bea1-a6207e4af090
+		summarizeBy: none
+		sourceColumn: best_three_cost_pct
+
+		annotation SummarizationSetBy = User
+
+	column 'Customer gap pts'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 83e1172e-52ec-5de2-a685-0c1bad8462e7
+		summarizeBy: none
+		sourceColumn: customer_gap_pts
+
+		annotation SummarizationSetBy = User
+
+	column 'Provider count'
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: 53ef6830-322a-5aa1-a1ec-b04948c15704
+		summarizeBy: none
+		sourceColumn: provider_count
+
+		annotation SummarizationSetBy = User
+
+	column 'Persistence share'
+		dataType: double
+		isHidden
+		formatString: 0%
+		lineageTag: 316f16d8-25af-5755-bac9-da1096de4bae
+		summarizeBy: none
+		sourceColumn: persistence_share
+
+		annotation SummarizationSetBy = User
+
+	column 'Compliance route'
+		dataType: string
+		lineageTag: 920e93dd-6554-5583-b585-e51c939e2b70
+		summarizeBy: none
+		sourceColumn: compliance_route
+
+		annotation SummarizationSetBy = User
+
+	column 'Random weight top 20 share'
+		dataType: double
+		isHidden
+		formatString: 0%
+		lineageTag: 910227b0-886e-55de-b8d1-e50a4e6cd0cb
+		summarizeBy: none
+		sourceColumn: random_weight_top20_share
+
+		annotation SummarizationSetBy = User
+
+	column Verdict
+		dataType: string
+		lineageTag: d0b5626e-5fae-544b-b2a8-96492cf317ae
+		summarizeBy: none
+		sourceColumn: verdict
+
+		annotation SummarizationSetBy = User
+
+	column 'Route to market'
+		dataType: string
+		lineageTag: 9fa46a7d-ab69-5597-ac76-c05aaa315988
+		summarizeBy: none
+		sourceColumn: route
+
+		annotation SummarizationSetBy = User
+
+	column 'Cost rank'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 420a0050-1a09-5886-a7d0-f744470f15e2
+		summarizeBy: none
+		sourceColumn: rank_on_cost_alone
+
+		annotation SummarizationSetBy = User
+
+	partition Opportunity = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "opportunity.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

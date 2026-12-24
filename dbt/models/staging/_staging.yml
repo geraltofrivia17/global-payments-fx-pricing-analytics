@@ -1,0 +1,66 @@
+version: 2
+models:
+- name: stg_rpw__services
+  description: One row per surveyed service from both workbook sheets, typed and renamed.
+  columns:
+  - name: service_id
+    description: Quarter plus source id. The id alone repeats in 2014 Q4 and 2015 Q1.
+    data_tests: &id002
+    - unique
+    - not_null
+  - name: period
+    description: Quarter.
+    data_tests: &id001
+    - not_null
+  - name: sending_iso3
+    description: Sending country.
+    data_tests: *id001
+  - name: receiving_iso3
+    description: Receiving country.
+    data_tests: *id001
+  - name: provider_name_source
+    description: Name as written in the source.
+    data_tests: *id001
+  - name: provider_type_source
+    description: Type as written, lower case.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('provider_types')
+          field: provider_type_source
+  - name: sending_currency
+    description: CFA, XOF and XAF are combined because the source uses them interchangeably.
+  - name: is_rate_disclosed
+    description: The provider disclosed its exchange rate.
+    data_tests: *id001
+  - name: collected_on
+    description: Collection date.
+    data_tests: *id001
+- name: stg_rpw__countries
+  description: World Bank country list from the RPW workbook.
+  columns:
+  - name: iso3
+    description: ISO alpha-3.
+    data_tests: *id002
+  - name: country_name
+    description: Name.
+    data_tests: *id001
+- name: stg_wdi__exchange_rates
+  description: Official exchange rate by country and year.
+  columns:
+  - name: iso3
+    description: ISO alpha-3.
+    data_tests: *id001
+  - name: lcu_per_usd
+    description: Local currency per US$.
+    data_tests: *id001
+- name: stg_wb__remittance_inflows
+  description: Remittances received by country and year, US$ million.
+  columns:
+  - name: country_name
+    description: Name as written.
+    data_tests: *id001
+  - name: usd_million
+    description: Inflow.
+    data_tests: *id001

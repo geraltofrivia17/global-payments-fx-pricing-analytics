@@ -1,0 +1,24 @@
+table 'Fee US$'
+	lineageTag: ec7b9fbf-8bbb-5fb6-aa8f-fe2113cc26ef
+
+	/// Selected Fee US$. ASSUMPTION, default 2.
+	measure 'Fee US$ value' =
+			SELECTEDVALUE ( 'Fee US$'[Fee US$], 2 )
+		formatString: \U\S$0.00
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 00fbb614-2a09-58f9-8713-964344d91252
+
+	column 'Fee US$'
+		dataType: double
+		formatString: \U\S$0.00
+		lineageTag: 5f66f796-7a70-5fa7-ab9d-6b6e3217acb1
+		summarizeBy: none
+		sourceColumn: [Fee US$]
+
+		annotation SummarizationSetBy = User
+
+	partition 'Fee US$' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 15, 0.25 ), "Fee US$", [Value] )
+

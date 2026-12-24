@@ -1,0 +1,154 @@
+/// Grain: one surveyed service at one transfer amount.
+table Prices
+	lineageTag: 298b469b-8252-5441-8a64-a5e783c82e5c
+
+	column 'Period key'
+		dataType: string
+		isHidden
+		lineageTag: 35f52c95-34db-5ff9-a74f-9fd894e529d9
+		summarizeBy: none
+		sourceColumn: period_key
+
+		annotation SummarizationSetBy = User
+
+	column 'Corridor key'
+		dataType: string
+		isHidden
+		lineageTag: 01312c50-bf74-585b-a359-e9c65cd87301
+		summarizeBy: none
+		sourceColumn: corridor_key
+
+		annotation SummarizationSetBy = User
+
+	column 'Sending ISO3'
+		dataType: string
+		isHidden
+		lineageTag: b0efec39-4987-5e14-9ba6-5b7b95082d36
+		summarizeBy: none
+		sourceColumn: sending_iso3
+
+		annotation SummarizationSetBy = User
+
+	column 'Receiving ISO3'
+		dataType: string
+		isHidden
+		lineageTag: ebb7e1fe-8d14-531b-92a2-14a9bbaa2bc0
+		summarizeBy: none
+		sourceColumn: receiving_iso3
+
+		annotation SummarizationSetBy = User
+
+	column 'Provider key'
+		dataType: string
+		isHidden
+		lineageTag: 09fd51f8-7229-5d56-b841-0db5192e342b
+		summarizeBy: none
+		sourceColumn: provider_key
+
+		annotation SummarizationSetBy = User
+
+	column 'Provider type id'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dbb6bb95-fde7-5c04-ab44-d7c4f9783a63
+		summarizeBy: none
+		sourceColumn: provider_type_id
+
+		annotation SummarizationSetBy = User
+
+	column 'Service id'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 41c39c37-8474-5a51-afb2-6ce2913220ec
+		summarizeBy: none
+		sourceColumn: service_id
+
+		annotation SummarizationSetBy = User
+
+	column 'Amount US$'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 86c115d4-8568-59f8-b595-28efe3f8bc34
+		summarizeBy: none
+		sourceColumn: amount_usd
+
+		annotation SummarizationSetBy = User
+
+	column 'Fee %'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 0b9bad32-8cf9-5765-b02e-9d8b7bf8fc51
+		summarizeBy: none
+		sourceColumn: fee_pct
+
+		annotation SummarizationSetBy = User
+
+	column 'FX margin %'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 1314ec2d-c372-5510-9351-cb2731bf001a
+		summarizeBy: none
+		sourceColumn: fx_margin_pct
+
+		annotation SummarizationSetBy = User
+
+	column 'Total cost %'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: cb7c24e3-1430-5e1d-adc1-aa6b9d45e4a3
+		summarizeBy: none
+		sourceColumn: total_cost_pct
+
+		annotation SummarizationSetBy = User
+
+	column 'FX status'
+		dataType: string
+		lineageTag: a8d4d407-5b31-552a-9e64-e1de8934ede9
+		summarizeBy: none
+		sourceColumn: fx_status
+
+		annotation SummarizationSetBy = User
+
+	column 'Is headline'
+		dataType: boolean
+		isHidden
+		lineageTag: 3bf11e2e-be45-5927-807e-c440ee6e1156
+		summarizeBy: none
+		sourceColumn: is_headline
+
+		annotation SummarizationSetBy = User
+
+	column 'Is comparable'
+		dataType: boolean
+		isHidden
+		lineageTag: bb9c1241-a3c6-507d-809a-53d359c9bf71
+		summarizeBy: none
+		sourceColumn: is_comparable
+
+		annotation SummarizationSetBy = User
+
+	column 'Is real US$200'
+		dataType: boolean
+		isHidden
+		lineageTag: 9ca9201d-5e5e-5b6c-8376-348601611bab
+		summarizeBy: none
+		sourceColumn: is_real_200
+
+		annotation SummarizationSetBy = User
+
+	partition Prices = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "prices.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

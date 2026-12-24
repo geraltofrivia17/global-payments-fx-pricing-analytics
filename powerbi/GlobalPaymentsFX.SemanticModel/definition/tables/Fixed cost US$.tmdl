@@ -1,0 +1,24 @@
+table 'Fixed cost US$'
+	lineageTag: 4d6d2fd3-0e45-5466-8b12-b2b3db80ed01
+
+	/// Selected Fixed cost US$. ASSUMPTION, default 60,000.
+	measure 'Fixed cost US$ value' =
+			SELECTEDVALUE ( 'Fixed cost US$'[Fixed cost US$], 60000 )
+		formatString: \U\S$#,0
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 6e1abd2d-0ca6-5181-9935-d51b0b402180
+
+	column 'Fixed cost US$'
+		dataType: double
+		formatString: \U\S$#,0
+		lineageTag: 28c15868-cb92-5d29-b642-54ffd5f02c45
+		summarizeBy: none
+		sourceColumn: [Fixed cost US$]
+
+		annotation SummarizationSetBy = User
+
+	partition 'Fixed cost US$' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 500000, 5000 ), "Fixed cost US$", [Value] )
+

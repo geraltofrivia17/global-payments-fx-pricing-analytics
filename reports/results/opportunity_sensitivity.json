@@ -1,0 +1,63 @@
+{
+  "eligible_corridors": 247,
+  "screened_out": {
+    "Excluded: surveyed amount no longer near US$200": 61,
+    "Excluded: too few providers observed": 33,
+    "Excluded: FATF call for action": 3,
+    "Excluded: official rate differs from market rate": 2,
+    "Excluded: no market size": 2
+  },
+  "verdicts": {
+    "Not a priority": 212,
+    "Depends on strategy": 24,
+    "Consistently high": 11
+  },
+  "largest_sql_python_score_gap": 2.842170943040401e-14,
+  "factor_rank_correlation": {
+    "cost_level": {
+      "cost_level": 1.0,
+      "persistence": 0.721,
+      "customer_gap": 0.466,
+      "low_competition": 0.166,
+      "market_size": -0.358
+    },
+    "persistence": {
+      "cost_level": 0.721,
+      "persistence": 1.0,
+      "customer_gap": 0.385,
+      "low_competition": 0.111,
+      "market_size": -0.356
+    },
+    "customer_gap": {
+      "cost_level": 0.466,
+      "persistence": 0.385,
+      "customer_gap": 1.0,
+      "low_competition": -0.463,
+      "market_size": -0.142
+    },
+    "low_competition": {
+      "cost_level": 0.166,
+      "persistence": 0.111,
+      "customer_gap": -0.463,
+      "low_competition": 1.0,
+      "market_size": -0.274
+    },
+    "market_size": {
+      "cost_level": -0.358,
+      "persistence": -0.356,
+      "customer_gap": -0.142,
+      "low_competition": -0.274,
+      "market_size": 1.0
+    }
+  },
+  "equal_weight_top20_overlap": {
+    "min-max scaling, log market size": 14,
+    "without cost_level": 17,
+    "without persistence": 17,
+    "without customer_gap": 10,
+    "without low_competition": 13,
+    "without market_size": 12
+  },
+  "random_weightings": 5000,
+  "undercut_threshold_pct": 3.354583333
+}

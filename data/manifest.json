@@ -1,0 +1,47 @@
+{
+  "rpw": {
+    "organisation": "World Bank",
+    "dataset": "Remittance Prices Worldwide, complete dataset (Data Catalog 0037898, resource DR0095523)",
+    "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx",
+    "landing_page": "https://datacatalog.worldbank.org/search/dataset/0037898/remittance-prices-worldwide",
+    "file": "rpw_dataset_2011_2025_q3.xlsx",
+    "format": "xlsx",
+    "bytes": 50780339,
+    "sha256": "f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8",
+    "resource_updated": "2026-09-23",
+    "retrieved": "2026-12-15",
+    "coverage": "2011 Q1 to 2025 Q3; 54 observed quarters (2011 Q2, 2011 Q4, 2012 Q2, 2012 Q4 and 2025 Q2 were not collected)",
+    "licence": "Creative Commons Attribution 4.0, access class Public (Data Catalog). The workbook's terms also allow reuse with attribution",
+    "limitations": "Price survey, not transactions. No volumes, customers or market shares. Source rows are not redistributed here."
+  },
+  "flows_inward": {
+    "organisation": "World Bank / KNOMAD",
+    "dataset": "Remittance inflows by country (Data Catalog 0066877, resource DR0095407)",
+    "url": "https://datacatalogfiles.worldbank.org/ddh-published/0066877/DR0095407/Inward_remittance_flows_(July_13_2025).xlsx",
+    "landing_page": "https://datacatalog.worldbank.org/search/dataset/0066877",
+    "file": "Inward_remittance_flows_(July_13_2025).xlsx",
+    "format": "xlsx",
+    "bytes": 77878,
+    "sha256": "91ed6e848573b708daa763f01662bcb08ce390400e707c0e99f62b580c4b687b",
+    "resource_updated": "2025-07-13",
+    "retrieved": "2026-12-15",
+    "coverage": "2000 to 2024, annual, US$ million",
+    "licence": "ODbL",
+    "limitations": "Country totals from all senders. Not a corridor volume."
+  },
+  "wdi_fx": {
+    "organisation": "World Bank",
+    "dataset": "World Development Indicators, PA.NUS.FCRF official exchange rate (LCU per US$, period average)",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2010:2025&per_page=20000",
+    "landing_page": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+    "file": "wdi_pa_nus_fcrf.json",
+    "format": "json",
+    "bytes": 1019453,
+    "sha256": null,
+    "resource_updated": null,
+    "retrieved": "2026-12-15",
+    "coverage": "2010 to 2025, annual",
+    "licence": "CC BY 4.0",
+    "limitations": "Live API: revisions change the file, so the hash is recorded at load time instead of being enforced. Official rates can differ from market rates."
+  }
+}

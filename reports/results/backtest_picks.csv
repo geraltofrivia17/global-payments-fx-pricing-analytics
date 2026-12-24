@@ -1,0 +1,844 @@
+origin,corridor_key,corridor_name,status,cost,gap,later_cost,later_gap,opening,picked by Competitive pricing,picked by Customer affordability,picked by Evidence-led,picked by Market expansion,picked by Equal weights,picked by Cost alone,picked by Customer gap alone,picked by Price spread alone,picked by Fewest providers alone,picked by Market size alone,picked by Latest survey's cost
+2015_2Q,ARE-IND,United Arab Emirates to India,Measured,2.7275,0.1642,2.3750,0.0883,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,AUS-CHN,Australia to China,Measured,8.3825,4.9833,7.8400,5.4900,0.0000,False,False,True,True,False,False,True,True,False,True,False
+2015_2Q,AUS-FJI,Australia to Fiji,Measured,9.1200,4.3092,8.9200,3.8533,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2015_2Q,AUS-IND,Australia to India,Measured,5.5125,4.5058,6.6700,5.2833,0.0000,False,False,False,False,False,False,True,False,False,True,False
+2015_2Q,AUS-LBN,Australia to Lebanon,Measured,10.9850,8.9233,13.1300,11.6967,1.0000,False,True,True,False,False,True,True,True,False,False,True
+2015_2Q,AUS-PAK,Australia to Pakistan,Measured,2.0725,1.4100,4.1400,2.4633,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2015_2Q,AUS-TON,Australia to Tonga,Measured,13.1500,6.4825,10.6000,5.7700,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2015_2Q,AUS-VNM,Australia to Vietnam,Measured,5.0050,2.2183,4.3800,1.5800,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2015_2Q,AUS-VUT,Australia to Vanuatu,Measured,14.7212,3.0229,16.7800,5.0633,1.0000,True,True,False,False,False,True,False,False,False,False,True
+2015_2Q,AUS-WSM,Australia to Samoa,Measured,10.4988,4.8654,9.5450,5.2350,1.0000,False,True,False,False,False,True,True,True,False,False,True
+2015_2Q,AUT-BIH,Austria to Bosnia and Herzegovina,Measured,4.3200,0.7383,7.4300,2.1867,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,AUT-HRV,Austria to Croatia,Measured,3.5050,3.3008,0.7100,0.6667,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2015_2Q,AUT-SRB,Austria to Serbia,Measured,4.3200,0.7383,7.4300,2.5733,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,BEL-TUR,Belgium to Türkiye,Measured,7.5875,1.7408,10.2700,3.9967,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,CAN-CHN,Canada to China,Measured,7.0850,1.4242,7.1500,0.9900,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,CAN-HTI,Canada to Haiti,Measured,9.3750,1.1825,8.9100,1.3967,0.0000,False,False,False,False,False,False,False,False,False,False,True
+2015_2Q,CAN-IND,Canada to India,Measured,6.3388,2.2879,5.6450,2.5450,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,CAN-JAM,Canada to Jamaica,Measured,9.6625,1.9858,9.4600,2.5733,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2015_2Q,CAN-LBN,Canada to Lebanon,Measured,12.4900,3.8392,11.1850,1.1683,0.0000,True,True,True,True,True,True,False,True,False,False,True
+2015_2Q,CAN-RWA,Canada to Rwanda,Fewer than four providers,9.1425,0.6908,,,,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,CAN-VNM,Canada to Vietnam,Measured,8.6725,2.9642,8.4600,3.7667,1.0000,False,False,False,True,True,False,False,False,False,False,False
+2015_2Q,CAN-ZWE,Canada to Zimbabwe,Measured,10.3275,2.0400,9.5700,2.1000,1.0000,False,False,False,False,False,True,False,False,False,False,False
+2015_2Q,CHE-LKA,Switzerland to Sri Lanka,Fewer than four providers,12.5900,1.4367,,,,False,False,True,True,True,True,False,False,True,False,True
+2015_2Q,CZE-VNM,Czechia to Vietnam,Measured,8.7475,4.1525,7.7800,2.8600,0.0000,True,True,True,True,True,False,False,False,False,False,False
+2015_2Q,DEU-BIH,Germany to Bosnia and Herzegovina,Measured,7.7313,4.1738,10.3800,5.1433,1.0000,True,False,False,False,False,False,True,False,False,False,False
+2015_2Q,DEU-CHN,Germany to China,Measured,6.9112,1.8112,5.9400,1.9267,0.0000,False,False,False,True,True,False,False,True,False,True,False
+2015_2Q,DEU-GHA,Germany to Ghana,Measured,7.8875,3.6192,8.3600,2.3533,1.0000,False,False,False,False,False,False,False,True,False,False,False
+2015_2Q,DEU-HRV,Germany to Croatia,Measured,0.0000,0.0000,5.0800,4.1767,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2015_2Q,DEU-IND,Germany to India,Measured,4.0725,2.7108,4.6300,2.1400,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,DEU-MDA,Germany to Moldova,Measured,8.3950,3.3967,8.5700,3.5733,1.0000,True,False,False,False,True,False,False,False,True,False,False
+2015_2Q,DEU-NGA,Germany to Nigeria,Measured,9.1775,3.9992,8.9300,5.6000,1.0000,True,True,True,True,True,False,False,False,False,False,False
+2015_2Q,DEU-TGO,Germany to Togo,Measured,8.4825,5.9317,5.6400,2.4767,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2015_2Q,ESP-BGR,Spain to Bulgaria,Measured,7.1325,1.5458,6.0350,1.3217,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,ESP-CHN,Spain to China,Fewer than four providers,14.2325,3.2400,,,,True,True,True,True,True,True,False,False,True,True,True
+2015_2Q,FRA-CHN,France to China,Measured,10.1550,1.6275,12.4150,3.5783,1.0000,False,False,True,True,True,False,False,False,False,True,False
+2015_2Q,FRA-DZA,France to Algeria,Fewer than four providers,10.2963,2.8896,,,,True,False,True,False,True,True,False,False,True,False,False
+2015_2Q,FRA-HTI,France to Haiti,Measured,9.2212,0.8571,9.6150,2.1850,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,FRA-IND,France to India,Measured,7.6775,5.2183,5.8100,3.8367,0.0000,True,False,True,True,True,False,True,False,False,True,False
+2015_2Q,FRA-TUN,France to Tunisia,Measured,8.0950,3.5758,8.2700,3.8167,1.0000,True,False,False,False,False,False,False,False,False,False,False
+2015_2Q,FRA-VNM,France to Vietnam,Measured,11.8150,3.7308,10.0800,4.3000,1.0000,True,True,True,True,True,True,False,False,False,False,True
+2015_2Q,GBR-CHN,United Kingdom to China,Measured,8.7425,3.7700,3.9600,2.4533,0.0000,True,True,True,True,True,False,False,False,False,True,False
+2015_2Q,GBR-IND,United Kingdom to India,Measured,3.4925,2.5483,3.9300,3.0600,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,GBR-LTU,United Kingdom to Lithuania,Measured,4.9538,2.8629,4.3450,2.8483,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2015_2Q,GBR-UGA,United Kingdom to Uganda,Measured,9.9950,2.4617,8.5700,4.1667,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2015_2Q,GBR-ZWE,United Kingdom to Zimbabwe,Measured,7.4925,1.1850,7.9700,1.4767,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,ITA-IND,Italy to India,Measured,5.9438,3.6363,5.3500,3.0900,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,ITA-NGA,Italy to Nigeria,Measured,8.6775,2.2050,7.6300,1.9733,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2015_2Q,ITA-ROU,Italy to Romania,Measured,5.6525,4.3775,5.3400,4.8000,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2015_2Q,JPN-BRA,Japan to Brazil,Measured,12.1400,2.0383,10.3350,3.1583,1.0000,False,False,False,False,False,True,False,False,False,False,True
+2015_2Q,JPN-CHN,Japan to China,Measured,12.4787,5.7671,12.2900,5.2567,1.0000,True,True,True,True,True,True,True,True,False,True,True
+2015_2Q,JPN-IND,Japan to India,Measured,11.6675,5.9125,10.5600,4.8667,1.0000,False,True,True,True,True,True,True,True,False,True,True
+2015_2Q,KEN-RWA,Kenya to Rwanda,Measured,10.1713,5.4513,10.5250,2.9850,1.0000,False,True,False,False,False,False,True,False,False,False,False
+2015_2Q,KEN-UGA,Kenya to Uganda,Measured,10.1713,5.8396,10.5250,4.8850,1.0000,False,True,False,False,False,False,True,False,False,False,False
+2015_2Q,NLD-DOM,Netherlands to Dominican Republic,Measured,8.0925,0.2067,7.9450,1.2717,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,NLD-IDN,Netherlands to Indonesia,Measured,11.9050,3.8567,9.6300,1.0600,0.0000,True,True,True,True,True,True,False,False,False,False,True
+2015_2Q,NLD-NGA,Netherlands to Nigeria,Measured,7.9750,1.4308,6.4300,0.9567,0.0000,False,False,False,True,False,False,False,False,True,False,False
+2015_2Q,NLD-SUR,Netherlands to Suriname,Distorted rate,5.0000,0.5000,,,,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,NOR-POL,Norway to Poland,Measured,7.0050,3.0458,5.9200,2.2633,0.0000,False,False,False,False,True,False,False,False,False,False,False
+2015_2Q,NZL-CHN,New Zealand to China,Measured,8.9475,3.9542,8.9150,4.1217,1.0000,False,False,False,True,True,False,False,False,False,False,False
+2015_2Q,NZL-IND,New Zealand to India,Measured,7.3113,4.6396,3.7400,2.1633,0.0000,False,False,False,True,False,False,True,False,False,True,False
+2015_2Q,NZL-TON,New Zealand to Tonga,Measured,10.5725,6.0567,9.0550,6.4783,1.0000,False,True,False,False,False,True,True,True,False,False,False
+2015_2Q,NZL-VUT,New Zealand to Vanuatu,Measured,12.4675,6.0483,10.4900,4.7700,1.0000,True,True,True,False,False,True,True,False,False,False,True
+2015_2Q,QAT-IND,Qatar to India,Measured,4.0625,0.9742,4.5650,1.6250,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,SAU-IND,Saudi Arabia to India,Measured,4.6100,1.0392,3.4200,0.5033,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,SAU-YEM,Saudi Arabia to Yemen,Fewer than four providers,3.7025,0.3967,,,,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,SGP-IND,Singapore to India,Measured,4.4263,1.1721,3.7000,1.7167,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,SGP-MYS,Singapore to Malaysia,Measured,5.1163,0.7887,4.2750,1.1450,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2015_2Q,TZA-KEN,Tanzania to Kenya,Measured,9.3275,3.1317,7.5450,2.9683,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2015_2Q,TZA-RWA,Tanzania to Rwanda,Measured,14.8788,8.6829,14.5800,8.7167,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2015_2Q,TZA-UGA,Tanzania to Uganda,Measured,14.8788,8.6829,14.5800,8.7167,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2015_2Q,USA-CPV,United States to Cabo Verde,Measured,10.8000,2.6475,8.2000,1.9433,0.0000,True,False,False,False,False,True,False,False,True,False,True
+2015_2Q,USA-ETH,United States to Ethiopia,Measured,6.4075,-0.0092,5.7100,0.7667,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,USA-GUY,United States to Guyana,Measured,7.5113,0.2762,7.1350,0.0850,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,USA-IND,United States to India,Measured,2.6525,1.3925,2.4700,1.7433,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2015_2Q,USA-KEN,United States to Kenya,Measured,4.8800,0.3625,5.7800,0.3033,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2015_2Q,USA-LBN,United States to Lebanon,Measured,14.9375,6.3992,20.0000,5.0000,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2015_2Q,USA-VNM,United States to Vietnam,Measured,4.4375,0.6458,4.2350,0.2450,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,ARE-IND,United Arab Emirates to India,Measured,2.5587,0.0587,2.7700,0.2267,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2016_2Q,AUS-CHN,Australia to China,Measured,7.4850,4.5192,6.3900,4.4233,0.0000,False,False,True,True,False,False,True,True,False,True,False
+2016_2Q,AUS-IND,Australia to India,Measured,5.7775,4.9275,5.0750,4.1817,0.0000,False,False,False,False,False,False,True,False,False,True,False
+2016_2Q,AUS-LBN,Australia to Lebanon,Measured,13.1800,11.1358,12.7250,11.3750,1.0000,False,True,True,False,True,True,True,True,False,False,True
+2016_2Q,AUS-TON,Australia to Tonga,Measured,9.9425,4.9667,11.9900,6.4300,1.0000,True,True,False,False,False,True,True,True,False,False,True
+2016_2Q,AUS-VNM,Australia to Vietnam,Measured,4.0000,1.7358,3.3500,1.2933,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2016_2Q,AUS-VUT,Australia to Vanuatu,Measured,16.7900,4.5375,18.0800,4.3800,1.0000,True,True,True,False,False,True,True,False,False,False,True
+2016_2Q,AUT-BIH,Austria to Bosnia and Herzegovina,Measured,6.4650,1.8200,6.0000,0.8167,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,AUT-HRV,Austria to Croatia,Measured,1.3225,1.2550,0.7100,0.6167,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2016_2Q,AUT-HUN,Austria to Hungary,Measured,2.2000,1.8875,1.7100,1.7200,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2016_2Q,AUT-SRB,Austria to Serbia,Measured,6.4650,1.8167,7.4300,2.0933,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,BEL-TUR,Belgium to Türkiye,Measured,7.9875,1.7575,9.4200,1.7967,0.0000,False,False,False,False,False,False,False,False,True,False,True
+2016_2Q,CAN-CHN,Canada to China,Measured,7.6000,1.4567,6.4900,0.9867,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2016_2Q,CAN-IND,Canada to India,Measured,6.0862,3.1654,3.8200,2.2267,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2016_2Q,CAN-LBN,Canada to Lebanon,Measured,12.5050,3.2192,8.9800,0.6767,0.0000,True,True,True,True,True,True,False,False,False,False,True
+2016_2Q,CAN-VNM,Canada to Vietnam,Measured,8.0225,2.7892,5.8850,3.1083,0.0000,True,False,False,True,True,False,False,False,False,False,False
+2016_2Q,CAN-ZWE,Canada to Zimbabwe,Measured,9.8613,1.9888,9.1650,0.9083,0.0000,False,False,False,False,False,True,False,False,False,False,False
+2016_2Q,CHE-LKA,Switzerland to Sri Lanka,Measured,13.3025,1.8150,9.2450,0.9717,0.0000,False,True,True,True,True,True,False,True,True,False,True
+2016_2Q,CZE-UKR,Czechia to Ukraine,Measured,7.7350,2.8992,5.1800,2.6733,0.0000,False,False,False,False,True,False,False,False,False,False,False
+2016_2Q,CZE-VNM,Czechia to Vietnam,Measured,8.3200,3.4100,8.2750,4.6950,1.0000,True,False,True,True,True,False,False,False,False,False,False
+2016_2Q,DEU-BIH,Germany to Bosnia and Herzegovina,Measured,8.3975,5.0092,5.7100,1.8400,0.0000,True,True,False,False,True,False,True,True,False,False,True
+2016_2Q,DEU-CHN,Germany to China,Measured,7.2937,2.0929,8.0600,3.3833,1.0000,False,False,False,True,True,False,False,True,False,True,False
+2016_2Q,DEU-HRV,Germany to Croatia,Measured,3.1300,2.7425,5.6750,5.5850,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2016_2Q,DEU-IND,Germany to India,Measured,4.4225,2.4550,4.8600,3.1633,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2016_2Q,DEU-MDA,Germany to Moldova,Measured,8.2125,3.7642,7.1400,3.1900,0.0000,True,False,False,False,True,False,False,False,False,False,False
+2016_2Q,DEU-NGA,Germany to Nigeria,Measured,9.0337,5.7396,6.3000,2.4433,0.0000,True,True,True,True,True,False,True,False,False,False,False
+2016_2Q,ESP-BGR,Spain to Bulgaria,Measured,6.5800,1.8083,4.9300,1.7233,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,ESP-PHL,Spain to Philippines,Measured,4.5050,0.3200,5.0550,0.3817,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,FRA-CHN,France to China,Measured,11.7625,2.3075,12.2550,2.7650,1.0000,True,True,True,True,True,True,False,False,True,True,True
+2016_2Q,FRA-HTI,France to Haiti,Measured,10.2637,1.1138,8.2900,0.5700,0.0000,False,False,False,False,False,True,False,False,True,False,False
+2016_2Q,FRA-IND,France to India,Measured,5.4525,3.4900,5.9200,3.6033,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2016_2Q,FRA-MAR,France to Morocco,Measured,7.1275,4.7500,6.9200,5.5800,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2016_2Q,FRA-TUN,France to Tunisia,Measured,7.8750,4.4042,12.4900,8.9233,1.0000,True,False,False,False,False,False,False,False,False,False,False
+2016_2Q,FRA-VNM,France to Vietnam,Measured,10.7650,4.1742,8.7850,4.0683,1.0000,True,True,True,True,True,True,False,False,False,False,True
+2016_2Q,GBR-CHN,United Kingdom to China,Measured,5.8675,4.2308,10.0100,5.7667,1.0000,True,False,False,True,True,False,False,False,False,True,False
+2016_2Q,GBR-GMB,United Kingdom to Gambia,Measured,6.8350,2.8217,7.9000,3.4367,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2016_2Q,GBR-IND,United Kingdom to India,Measured,2.8987,2.3254,2.3700,1.4167,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2016_2Q,GBR-LTU,United Kingdom to Lithuania,Measured,4.7250,3.3400,4.7200,3.0600,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2016_2Q,GBR-NGA,United Kingdom to Nigeria,Distorted rate,6.9400,4.8392,,,,False,False,False,False,False,False,True,False,False,False,False
+2016_2Q,GBR-RWA,United Kingdom to Rwanda,Measured,12.7963,1.3754,11.9600,2.9533,1.0000,False,False,False,False,False,True,False,False,True,False,True
+2016_2Q,GBR-ZAF,United Kingdom to South Africa,Measured,8.1225,4.6825,7.1050,4.0917,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2016_2Q,GBR-ZWE,United Kingdom to Zimbabwe,Measured,8.0500,1.6225,8.4000,2.2700,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,ITA-CHN,Italy to China,Measured,8.0113,2.8079,8.5700,4.4967,1.0000,True,False,True,True,True,False,False,True,False,True,False
+2016_2Q,ITA-IND,Italy to India,Measured,5.0012,2.7762,4.6550,3.3250,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2016_2Q,ITA-ROU,Italy to Romania,Measured,5.3950,4.8125,4.8600,3.6967,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2016_2Q,ITA-SRB,Italy to Serbia,Measured,7.1400,0.3067,6.7900,1.9033,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,JPN-BRA,Japan to Brazil,Distorted rate,10.8688,2.5846,,,,False,True,True,False,False,True,False,False,False,False,True
+2016_2Q,JPN-CHN,Japan to China,Measured,12.3038,5.4421,11.1350,4.3150,1.0000,True,True,True,True,True,True,True,True,False,True,True
+2016_2Q,JPN-IND,Japan to India,Measured,10.7050,5.2283,7.8000,5.0133,1.0000,False,True,True,True,True,True,True,True,False,True,True
+2016_2Q,KEN-RWA,Kenya to Rwanda,Measured,10.6075,3.0100,6.1150,1.1850,0.0000,False,False,False,False,False,True,False,False,False,False,True
+2016_2Q,KEN-UGA,Kenya to Uganda,Measured,10.6137,4.9671,10.8300,7.3633,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2016_2Q,KOR-CHN,South Korea to China,Measured,7.2075,4.9242,4.6050,2.8017,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2016_2Q,NLD-DOM,Netherlands to Dominican Republic,Measured,8.0762,0.8096,7.7200,1.0933,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,NLD-GHA,Netherlands to Ghana,Measured,9.2525,1.1667,8.8100,2.4467,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,NLD-IDN,Netherlands to Indonesia,Measured,9.7988,1.7004,9.1750,1.6417,0.0000,False,False,True,True,True,False,False,False,True,False,False
+2016_2Q,NLD-SUR,Netherlands to Suriname,Measured,4.8425,1.5092,5.0000,0.6200,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,NZL-CHN,New Zealand to China,Measured,8.9663,3.9021,8.6300,4.9533,1.0000,False,True,True,True,True,False,False,False,False,False,False
+2016_2Q,NZL-IND,New Zealand to India,Measured,5.0500,3.0925,4.0200,2.3633,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2016_2Q,NZL-TON,New Zealand to Tonga,Measured,9.2188,5.5929,11.2600,7.5567,1.0000,False,True,False,False,False,False,True,True,False,False,False
+2016_2Q,NZL-VUT,New Zealand to Vanuatu,Measured,11.1387,4.8737,9.9550,4.0250,1.0000,True,True,True,False,False,True,True,False,False,False,True
+2016_2Q,NZL-WSM,New Zealand to Samoa,Measured,7.3725,3.9900,7.3400,5.2200,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2016_2Q,QAT-IND,Qatar to India,Measured,4.2425,1.3758,4.0700,1.1967,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2016_2Q,SAU-IND,Saudi Arabia to India,Measured,4.5337,0.6504,4.1250,1.1350,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2016_2Q,SGP-IND,Singapore to India,Measured,4.1350,1.8817,2.6950,1.7317,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2016_2Q,TZA-KEN,Tanzania to Kenya,Measured,7.7837,2.7829,7.7550,2.8783,1.0000,False,False,False,False,False,False,False,True,False,False,False
+2016_2Q,TZA-RWA,Tanzania to Rwanda,Measured,14.5675,8.4350,10.7500,6.5633,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2016_2Q,TZA-UGA,Tanzania to Uganda,Measured,14.5675,8.4425,14.7900,8.7533,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2016_2Q,USA-CPV,United States to Cabo Verde,Measured,10.2625,2.3425,13.3150,2.8450,1.0000,True,False,False,False,False,True,False,False,True,False,False
+2016_2Q,USA-GHA,United States to Ghana,Measured,5.3400,1.3242,5.5500,2.2833,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,USA-GUY,United States to Guyana,Measured,6.4150,0.2275,6.9050,0.2983,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2016_2Q,USA-IND,United States to India,Measured,2.2000,1.6875,2.4700,1.7767,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2016_2Q,USA-LBN,United States to Lebanon,Measured,20.0000,5.0000,12.8800,6.4600,1.0000,True,True,True,True,True,True,True,True,True,False,True
+2016_2Q,USA-THA,United States to Thailand,Measured,9.5463,2.7146,7.9850,2.0350,0.0000,True,True,True,True,True,False,False,False,False,False,False
+2016_2Q,USA-VNM,United States to Vietnam,Measured,4.4637,0.2462,2.1300,1.0433,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,ARE-IND,United Arab Emirates to India,Measured,2.6787,0.2796,2.5800,0.0167,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,ARE-SDN,United Arab Emirates to Sudan,Measured,1.6325,0.0000,6.2500,0.8933,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,AUS-CHN,Australia to China,Measured,7.0575,4.7475,7.8500,4.3733,1.0000,False,False,False,False,False,False,False,True,False,True,False
+2017_2Q,AUS-IND,Australia to India,Measured,5.4187,4.6796,3.1400,2.3167,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,AUS-LBN,Australia to Lebanon,Measured,12.7825,11.1667,9.2400,6.7233,1.0000,False,True,True,False,False,True,True,False,False,False,True
+2017_2Q,AUS-MYS,Australia to Malaysia,Measured,9.8813,6.4771,7.8100,5.8533,1.0000,False,False,False,False,False,False,True,True,False,False,False
+2017_2Q,AUS-THA,Australia to Thailand,Measured,8.2100,4.0158,7.0800,3.6767,0.0000,True,False,True,False,True,False,False,True,False,False,False
+2017_2Q,AUS-TON,Australia to Tonga,Measured,12.2037,6.9429,10.8500,8.1967,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2017_2Q,AUS-VNM,Australia to Vietnam,Measured,4.3450,1.8183,3.8050,2.1617,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2017_2Q,AUS-VUT,Australia to Vanuatu,Measured,16.1800,4.2483,9.2700,2.9667,1.0000,True,True,False,False,False,True,False,False,False,False,True
+2017_2Q,AUS-WSM,Australia to Samoa,Measured,12.0600,5.4592,9.4300,4.5167,1.0000,False,True,False,False,False,True,True,True,False,False,True
+2017_2Q,AUT-BIH,Austria to Bosnia and Herzegovina,Measured,6.3575,1.1692,5.7000,1.0900,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,AUT-HRV,Austria to Croatia,Measured,0.7100,0.5933,2.8300,2.5933,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2017_2Q,AUT-HUN,Austria to Hungary,Measured,1.8800,1.8508,1.7300,1.6533,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2017_2Q,AUT-KSV,Austria to Kosovo,Measured,7.7700,1.4000,6.3950,0.9417,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,BHR-EGY,Bahrain to Egypt,Measured,4.4563,1.4571,3.8100,0.9400,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2017_2Q,BHR-IND,Bahrain to India,Measured,2.9350,0.8092,2.5600,0.8600,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,CAN-CHN,Canada to China,Measured,8.0275,1.5292,6.8200,4.3500,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2017_2Q,CAN-IND,Canada to India,Measured,5.1288,2.4754,3.7800,2.3100,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,CHE-ALB,Switzerland to Albania,Distorted rate,12.1150,4.1983,,,,True,True,True,False,True,True,False,False,False,False,False
+2017_2Q,CHE-HUN,Switzerland to Hungary,Measured,8.0325,3.9900,4.1050,2.7150,0.0000,True,False,True,False,True,False,False,True,False,False,False
+2017_2Q,DEU-ALB,Germany to Albania,Measured,7.0637,1.2362,6.2500,1.8167,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,DEU-CHN,Germany to China,Measured,7.0562,2.2396,5.4850,2.1883,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2017_2Q,DEU-HRV,Germany to Croatia,Measured,4.9875,4.3508,5.0500,4.2667,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2017_2Q,DEU-IND,Germany to India,Measured,5.0425,3.1975,4.1600,2.4733,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,DEU-LBN,Germany to Lebanon,Measured,10.0787,0.3788,9.3100,0.9500,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,DEU-THA,Germany to Thailand,Measured,10.6625,2.9275,7.8400,3.5100,1.0000,False,False,True,False,True,False,False,False,False,False,False
+2017_2Q,DEU-TJK,Germany to Tajikistan,Measured,9.5888,4.0812,5.7100,1.2867,0.0000,True,False,True,False,False,False,False,False,False,False,False
+2017_2Q,DEU-VNM,Germany to Vietnam,Measured,9.2050,4.0917,6.7300,3.0500,0.0000,True,False,True,False,True,False,False,False,False,False,False
+2017_2Q,ESP-BGR,Spain to Bulgaria,Measured,5.7713,1.6854,1.4700,0.1500,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,FRA-CHN,France to China,Measured,11.6800,3.1592,8.6500,2.0900,1.0000,True,True,True,True,True,True,False,False,True,False,True
+2017_2Q,FRA-IND,France to India,Measured,5.6200,4.0950,5.4700,3.9033,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2017_2Q,FRA-MAR,France to Morocco,Measured,7.1325,5.4358,6.6000,6.3067,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2017_2Q,FRA-MDG,France to Madagascar,Measured,9.3788,0.7146,7.2800,2.9067,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,FRA-SRB,France to Serbia,Measured,8.5750,1.3175,7.8600,2.2667,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,FRA-TUN,France to Tunisia,Measured,8.8200,5.0008,9.4100,7.9600,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2017_2Q,FRA-VNM,France to Vietnam,Measured,9.1450,4.0867,11.3500,6.4467,1.0000,True,False,True,False,True,False,False,False,False,False,False
+2017_2Q,GBR-AFG,United Kingdom to Afghanistan,Measured,9.8725,3.5300,8.2000,1.2767,0.0000,True,False,False,False,False,False,False,False,False,False,False
+2017_2Q,GBR-CHN,United Kingdom to China,Measured,6.0025,3.3583,4.2150,2.1517,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2017_2Q,GBR-IND,United Kingdom to India,Measured,2.3438,1.5137,1.9400,1.5233,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,GBR-LBN,United Kingdom to Lebanon,Measured,14.5412,1.6204,10.7500,1.2667,0.0000,False,False,False,True,True,True,False,False,True,False,True
+2017_2Q,GBR-RWA,United Kingdom to Rwanda,Measured,11.5075,2.1992,9.6950,4.7750,1.0000,False,False,False,False,False,True,False,False,False,False,True
+2017_2Q,GBR-THA,United Kingdom to Thailand,Measured,10.1800,7.2875,5.9300,2.7067,0.0000,True,True,True,False,False,False,True,True,False,False,False
+2017_2Q,ITA-CHN,Italy to China,Measured,7.3913,3.6487,8.5700,3.6867,1.0000,True,False,True,True,True,False,False,True,False,False,False
+2017_2Q,ITA-IND,Italy to India,Measured,4.6538,3.3304,4.7100,3.4300,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,JPN-CHN,Japan to China,Measured,11.5550,4.8375,9.7500,2.0167,0.0000,False,True,True,True,False,True,False,True,False,False,False
+2017_2Q,JPN-IND,Japan to India,Measured,8.9550,5.1592,8.4900,6.2600,1.0000,False,False,False,True,False,False,False,True,False,True,False
+2017_2Q,KEN-TZA,Kenya to Tanzania,Measured,10.4700,6.7683,11.6400,7.6833,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2017_2Q,KEN-UGA,Kenya to Uganda,Measured,10.4700,6.7683,11.6400,8.6133,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2017_2Q,KWT-IND,Kuwait to India,Measured,2.2575,0.4517,2.1450,0.5850,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,MYS-CHN,Malaysia to China,Measured,6.3662,2.7829,3.4000,1.1167,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2017_2Q,MYS-IND,Malaysia to India,Measured,3.0425,1.1558,2.4200,1.0767,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,NLD-DOM,Netherlands to Dominican Republic,Measured,7.6688,0.7554,7.2100,1.0133,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,NLD-IDN,Netherlands to Indonesia,Measured,9.2275,1.1200,7.5900,0.5900,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,NLD-TUR,Netherlands to Türkiye,Measured,5.9938,1.6546,3.5300,0.8133,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,NZL-CHN,New Zealand to China,Measured,8.3325,3.8275,4.5100,3.1067,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2017_2Q,NZL-IND,New Zealand to India,Measured,3.8675,2.6725,4.4550,3.0117,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,NZL-TON,New Zealand to Tonga,Measured,9.6625,6.7133,10.8600,7.4100,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2017_2Q,OMN-IND,Oman to India,Measured,3.9625,0.8033,4.9300,1.2933,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,OMN-JOR,Oman to Jordan,Measured,5.2975,0.3767,4.7550,0.2617,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,PAK-AFG,Pakistan to Afghanistan,Measured,11.4663,5.6804,7.0600,3.7000,0.0000,True,True,True,False,False,True,True,False,False,False,True
+2017_2Q,PAK-BGD,Pakistan to Bangladesh,Measured,11.0625,4.6567,7.0600,1.6600,0.0000,True,True,True,True,True,False,False,False,False,False,True
+2017_2Q,PRT-MOZ,Portugal to Mozambique,Distorted rate,9.2138,0.6637,,,,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,QAT-IND,Qatar to India,Measured,3.7713,0.9863,4.9300,1.7600,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,SAU-EGY,Saudi Arabia to Egypt,Measured,11.3987,6.2804,4.7400,1.6967,0.0000,True,False,False,True,True,False,True,False,False,False,False
+2017_2Q,SAU-ETH,Saudi Arabia to Ethiopia,Fewer than four providers,4.9688,0.1463,,,,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,SAU-IND,Saudi Arabia to India,Measured,4.1700,0.8783,4.8800,1.1467,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,SGP-IND,Singapore to India,Measured,3.0975,1.8117,2.2900,1.8700,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,SWE-CHN,Sweden to China,Measured,7.7113,4.9121,3.7200,2.7100,0.0000,True,False,False,True,True,False,False,False,False,False,False
+2017_2Q,SWE-IND,Sweden to India,Measured,4.9763,2.9446,4.5350,2.9817,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,THA-CHN,Thailand to China,Measured,18.7900,7.4050,18.1400,5.8133,1.0000,True,True,True,True,True,True,True,False,False,False,True
+2017_2Q,THA-IDN,Thailand to Indonesia,Measured,17.7375,10.7517,17.0550,6.0917,1.0000,True,True,True,True,True,True,True,False,False,False,True
+2017_2Q,THA-IND,Thailand to India,Measured,16.6562,8.3829,17.1400,5.8933,1.0000,False,True,True,True,True,True,True,False,False,True,True
+2017_2Q,THA-KHM,Thailand to Cambodia,Measured,16.9300,11.3492,17.1550,7.4383,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2017_2Q,THA-LAO,Thailand to Lao PDR,Measured,16.5763,13.4071,17.1700,9.4200,1.0000,False,True,False,False,False,True,True,True,False,False,True
+2017_2Q,THA-MMR,Thailand to Myanmar,Measured,14.7800,10.5925,16.8050,11.6983,1.0000,True,True,True,False,True,True,True,True,False,False,True
+2017_2Q,THA-VNM,Thailand to Vietnam,Measured,16.7775,8.5200,16.4400,5.8433,1.0000,True,True,True,True,True,True,True,False,False,False,True
+2017_2Q,TZA-KEN,Tanzania to Kenya,Measured,7.6475,2.9208,7.7900,1.7400,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2017_2Q,TZA-RWA,Tanzania to Rwanda,Measured,12.2387,7.6754,8.4750,6.0217,1.0000,False,True,False,False,False,True,True,True,False,False,False
+2017_2Q,TZA-UGA,Tanzania to Uganda,Measured,14.9887,9.1029,7.6500,3.7100,1.0000,False,True,False,False,False,True,True,True,False,False,True
+2017_2Q,USA-AFG,United States to Afghanistan,Measured,6.7500,0.5833,6.5500,1.1833,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,USA-ARM,United States to Armenia,Measured,5.0000,0.2025,6.4300,0.9367,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,USA-CHN,United States to China,Measured,5.8125,4.3275,4.0000,2.6133,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2017_2Q,USA-CPV,United States to Cabo Verde,Measured,10.5938,2.1637,7.7100,2.3133,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2017_2Q,USA-GUY,United States to Guyana,Measured,7.6450,0.2792,7.4100,1.3600,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2017_2Q,USA-IND,United States to India,Measured,2.5638,1.8188,2.0650,1.6217,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2017_2Q,USA-LBN,United States to Lebanon,Measured,18.2200,5.3650,8.4900,3.2367,1.0000,True,True,True,True,True,True,False,True,False,False,True
+2017_2Q,USA-NGA,United States to Nigeria,Measured,3.8163,1.3488,4.2500,0.7633,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,ARE-IND,United Arab Emirates to India,Measured,2.8625,0.1367,2.6800,2.0133,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,ARE-SDN,United Arab Emirates to Sudan,Measured,4.5700,0.2233,4.5100,0.6633,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,AUS-CHN,Australia to China,Measured,6.2825,3.5750,6.0150,3.7750,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,AUS-IND,Australia to India,Measured,3.3025,2.6633,2.7200,2.0833,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,AUS-LBN,Australia to Lebanon,Measured,10.8300,8.6467,9.5000,7.3667,1.0000,False,True,True,False,False,True,True,False,False,False,False
+2018_2Q,AUS-MYS,Australia to Malaysia,Measured,8.1113,6.4221,7.4300,5.5700,1.0000,False,False,False,False,False,False,True,True,False,False,False
+2018_2Q,AUS-THA,Australia to Thailand,Measured,8.0200,4.0350,5.6600,2.6033,0.0000,True,False,True,False,False,False,False,False,False,False,False
+2018_2Q,AUS-TON,Australia to Tonga,Measured,8.5838,6.2713,10.0500,6.8033,1.0000,False,False,False,False,False,False,True,False,False,False,True
+2018_2Q,AUS-VUT,Australia to Vanuatu,Measured,12.4713,3.8629,10.0200,3.9367,1.0000,False,False,False,False,False,True,False,False,False,False,False
+2018_2Q,AUS-WSM,Australia to Samoa,Measured,10.2200,5.5800,8.5400,5.2900,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2018_2Q,AUT-HRV,Austria to Croatia,Measured,3.4987,3.2679,1.6450,1.6450,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,AUT-HUN,Austria to Hungary,Measured,1.7025,1.6467,1.5450,1.5217,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,AUT-KSV,Austria to Kosovo,Measured,7.3325,1.2542,5.5000,1.5967,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,BHR-IND,Bahrain to India,Measured,2.5825,0.8917,2.4350,1.1650,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,CAN-IND,Canada to India,Measured,4.4600,2.7425,3.6600,3.1033,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,CAN-RWA,Canada to Rwanda,Measured,9.2063,0.6654,8.3300,1.4233,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,CHE-ALB,Switzerland to Albania,Measured,9.9863,5.2679,8.4100,3.3167,1.0000,True,True,True,False,True,False,False,False,False,False,True
+2018_2Q,CHE-HUN,Switzerland to Hungary,Measured,5.0487,2.6746,4.2100,0.9033,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,CIV-MLI,Côte d'Ivoire to Mali,Measured,2.7388,0.5721,3.4700,0.0800,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,CZE-UKR,Czechia to Ukraine,Measured,8.2200,4.0833,7.9300,2.9500,1.0000,False,False,True,True,False,False,False,False,False,False,False
+2018_2Q,CZE-VNM,Czechia to Vietnam,Measured,8.2075,3.9017,8.3100,3.2467,1.0000,False,False,True,False,True,False,False,False,False,False,False
+2018_2Q,DEU-ALB,Germany to Albania,Measured,6.2600,2.7250,7.0150,0.6917,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,DEU-CHN,Germany to China,Measured,6.8487,3.0162,7.1100,3.0533,1.0000,False,False,False,True,True,False,False,False,False,False,False
+2018_2Q,DEU-HRV,Germany to Croatia,Measured,5.2088,4.8221,5.4100,4.1067,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,DEU-IND,Germany to India,Measured,4.5075,2.9917,2.7550,3.6183,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,DEU-NGA,Germany to Nigeria,Measured,7.9250,3.8550,7.2200,3.6033,1.0000,False,False,False,True,True,False,False,False,False,False,False
+2018_2Q,DEU-ROU,Germany to Romania,Measured,1.8025,1.8025,1.1150,1.1150,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,DEU-THA,Germany to Thailand,Measured,8.5913,3.2529,6.1750,3.2283,0.0000,True,False,True,False,True,False,False,False,False,False,False
+2018_2Q,DOM-HTI,Dominican Republic to Haiti,Measured,7.1925,0.9467,7.5150,0.4350,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,FRA-CHN,France to China,Measured,11.9300,2.4708,9.7050,5.0017,1.0000,True,True,True,True,True,True,False,False,True,False,False
+2018_2Q,FRA-IND,France to India,Measured,5.7950,3.9492,4.9400,3.6167,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2018_2Q,FRA-LBN,France to Lebanon,Measured,8.7562,2.1162,6.5700,2.3167,0.0000,False,False,False,False,True,False,False,False,True,False,False
+2018_2Q,FRA-TUN,France to Tunisia,Measured,8.0687,5.7521,8.9000,5.7133,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2018_2Q,FRA-VNM,France to Vietnam,Measured,9.5225,5.2750,8.4800,6.0800,1.0000,True,True,True,True,True,False,False,False,False,False,True
+2018_2Q,GBR-AFG,United Kingdom to Afghanistan,Measured,9.3475,1.8250,7.4450,1.2883,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,GBR-CHN,United Kingdom to China,Measured,6.7513,4.0687,5.1650,3.2317,0.0000,True,False,False,True,True,False,False,False,False,False,False
+2018_2Q,GBR-ETH,United Kingdom to Ethiopia,Measured,7.6075,3.5867,8.6900,4.3233,1.0000,True,False,False,False,False,False,False,True,False,False,False
+2018_2Q,GBR-IND,United Kingdom to India,Measured,2.0688,1.6196,1.6300,2.0300,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,GBR-LBN,United Kingdom to Lebanon,Measured,11.2900,1.6375,9.1000,2.2867,1.0000,False,False,False,False,False,True,False,False,False,False,True
+2018_2Q,GBR-THA,United Kingdom to Thailand,Measured,6.1475,2.9483,5.9300,3.8300,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,GBR-TZA,United Kingdom to Tanzania,Measured,7.9012,2.2254,6.3300,2.1800,0.0000,False,False,False,False,False,False,False,True,True,False,False
+2018_2Q,GBR-VNM,United Kingdom to Vietnam,Measured,3.7350,1.3000,3.1100,2.1233,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,ISR-MAR,Israel to Morocco,Measured,12.4825,1.8325,12.4900,1.8167,0.0000,False,False,False,False,True,True,False,False,False,False,True
+2018_2Q,ITA-ALB,Italy to Albania,Measured,7.0237,5.9371,7.1400,4.4000,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2018_2Q,ITA-CHN,Italy to China,Measured,8.8500,3.9842,5.5200,1.7167,0.0000,True,True,True,True,True,False,False,True,False,False,False
+2018_2Q,ITA-IND,Italy to India,Measured,4.7125,3.3417,3.3150,3.1083,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,ITA-TUN,Italy to Tunisia,Measured,9.7863,3.5621,9.5500,4.1333,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2018_2Q,JPN-BRA,Japan to Brazil,Measured,9.9563,6.9146,9.5800,6.2833,1.0000,True,True,True,False,False,False,True,False,False,False,True
+2018_2Q,JPN-CHN,Japan to China,Measured,9.8212,2.5029,9.4300,3.8267,1.0000,False,False,False,True,False,False,False,False,False,False,False
+2018_2Q,JPN-IDN,Japan to Indonesia,Measured,8.0612,5.7871,6.0450,4.0017,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2018_2Q,JPN-IND,Japan to India,Measured,8.5925,6.0458,6.7800,4.6300,0.0000,False,False,True,True,False,False,True,True,False,True,False
+2018_2Q,JPN-THA,Japan to Thailand,Measured,9.5113,6.5454,8.7000,5.0367,1.0000,False,True,False,False,False,False,True,False,False,False,True
+2018_2Q,KEN-RWA,Kenya to Rwanda,Measured,7.1425,2.2200,10.9650,4.2383,1.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,KEN-SSD,Kenya to South Sudan,Measured,11.3613,3.3929,13.1800,4.3233,1.0000,False,False,False,False,False,True,False,False,False,False,True
+2018_2Q,KEN-TZA,Kenya to Tanzania,Measured,10.9688,7.3621,12.1500,7.0600,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2018_2Q,KEN-UGA,Kenya to Uganda,Measured,10.9688,7.5671,12.1500,7.0633,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2018_2Q,KWT-IND,Kuwait to India,Measured,2.5762,0.5354,2.7350,0.4417,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,MYS-IND,Malaysia to India,Measured,2.8075,1.1675,2.0500,1.2233,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,NLD-IDN,Netherlands to Indonesia,Measured,8.0000,1.2133,7.3350,2.6917,1.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,NLD-NGA,Netherlands to Nigeria,Measured,9.9800,1.3758,6.1500,3.1200,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2018_2Q,NZL-IND,New Zealand to India,Measured,4.3288,2.8338,3.5100,1.9467,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,NZL-TON,New Zealand to Tonga,Measured,9.7613,6.2204,8.5100,4.7467,1.0000,False,False,False,False,False,False,True,True,False,False,True
+2018_2Q,NZL-VUT,New Zealand to Vanuatu,Measured,10.8350,3.9642,7.3900,1.3833,0.0000,False,False,False,False,False,True,False,False,False,False,False
+2018_2Q,OMN-IND,Oman to India,Measured,4.1425,1.0675,5.1950,1.7517,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,OMN-JOR,Oman to Jordan,Measured,4.3262,0.2162,4.8200,0.3567,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,PAK-AFG,Pakistan to Afghanistan,Measured,10.2137,4.8112,14.0750,0.7283,0.0000,True,True,False,False,False,False,False,False,False,False,False
+2018_2Q,PAK-BGD,Pakistan to Bangladesh,Measured,10.0437,3.0787,12.8100,4.1333,1.0000,False,False,True,True,True,False,False,False,False,False,False
+2018_2Q,PRT-CPV,Portugal to Cabo Verde,Measured,8.3975,1.2900,8.1050,1.5350,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,QAT-IND,Qatar to India,Measured,4.4525,1.3958,3.9200,1.4900,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,SAU-IND,Saudi Arabia to India,Measured,4.7425,1.2908,5.9100,0.3500,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,SEN-MLI,Senegal to Mali,Measured,3.6612,0.2179,3.3500,0.0467,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,SGP-IND,Singapore to India,Measured,2.2000,1.6358,1.1800,1.1667,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,SGP-PAK,Singapore to Pakistan,Measured,9.6550,2.7775,4.7600,1.5533,0.0000,True,False,True,True,True,False,False,True,True,False,False
+2018_2Q,SWE-CHN,Sweden to China,Measured,6.7387,4.2237,3.7400,1.5833,0.0000,True,False,False,True,True,False,False,False,False,False,False
+2018_2Q,SWE-IND,Sweden to India,Measured,5.6725,3.6325,3.7050,3.4350,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2018_2Q,THA-CHN,Thailand to China,Measured,18.2862,5.4854,17.5400,6.8467,1.0000,True,True,True,True,True,True,False,False,False,False,True
+2018_2Q,THA-IDN,Thailand to Indonesia,Measured,17.1437,5.8871,16.1150,4.9217,1.0000,True,True,True,True,True,True,True,False,False,False,True
+2018_2Q,THA-IND,Thailand to India,Measured,17.8488,6.4921,16.0400,5.2267,1.0000,True,True,True,True,True,True,True,False,False,True,True
+2018_2Q,THA-KHM,Thailand to Cambodia,Measured,17.2075,9.0975,16.0400,11.7300,1.0000,True,True,True,False,False,True,True,False,False,False,True
+2018_2Q,THA-LAO,Thailand to Lao PDR,Measured,17.4175,8.3642,16.0400,11.0500,1.0000,True,True,False,False,False,True,True,False,False,False,True
+2018_2Q,THA-MMR,Thailand to Myanmar,Measured,17.3050,8.5550,16.5150,9.0450,1.0000,True,True,True,False,True,True,True,False,False,False,True
+2018_2Q,THA-VNM,Thailand to Vietnam,Measured,17.0325,5.3400,16.0400,6.2900,1.0000,True,True,True,True,True,True,False,False,False,False,True
+2018_2Q,TUR-BGR,Türkiye to Bulgaria,Survey amount shrank,10.6525,3.6742,,,,False,False,False,False,False,True,False,False,False,False,True
+2018_2Q,TZA-KEN,Tanzania to Kenya,Measured,7.7375,2.6050,4.8650,0.3450,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2018_2Q,TZA-RWA,Tanzania to Rwanda,Fewer than four providers,11.3613,7.6562,,,,False,True,False,False,False,True,True,True,False,False,False
+2018_2Q,TZA-UGA,Tanzania to Uganda,Measured,10.2950,5.0867,5.5500,0.8600,0.0000,False,True,False,False,False,False,False,True,False,False,False
+2018_2Q,USA-AFG,United States to Afghanistan,Measured,6.7350,0.7450,4.3650,0.4150,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,USA-ARM,United States to Armenia,Measured,6.3238,0.7196,4.9600,0.3000,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,USA-CPV,United States to Cabo Verde,Measured,11.4250,2.6858,1.5500,0.4333,0.0000,False,False,False,False,False,True,False,False,True,False,False
+2018_2Q,USA-GUY,United States to Guyana,Measured,6.7000,0.5925,6.9600,0.7733,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,USA-IDN,United States to Indonesia,Measured,7.6813,1.4263,5.6050,3.2983,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2018_2Q,USA-IND,United States to India,Measured,1.7125,1.1700,1.5250,1.2183,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2018_2Q,USA-LBN,United States to Lebanon,Measured,11.8513,5.6771,7.6250,2.5050,1.0000,True,True,True,True,True,True,True,True,False,False,False
+2018_2Q,USA-ZAF,United States to South Africa,Measured,6.4525,0.9983,8.2650,1.9717,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,ARE-IND,United Arab Emirates to India,Measured,2.7363,0.8904,3.4700,2.3367,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,AUS-CHN,Australia to China,Survey amount shrank,6.8825,3.7275,,,,False,False,False,True,False,False,False,False,False,True,False
+2019_2Q,AUS-IND,Australia to India,Survey amount shrank,2.8262,2.3712,,,,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,AUS-LBN,Australia to Lebanon,Survey amount shrank,10.1825,8.3433,,,,False,True,True,False,False,True,True,True,False,False,False
+2019_2Q,AUS-MYS,Australia to Malaysia,Survey amount shrank,7.9162,5.8121,,,,False,False,False,False,False,False,True,True,False,False,False
+2019_2Q,AUS-TON,Australia to Tonga,Survey amount shrank,9.8550,6.7650,,,,False,False,False,False,False,False,True,False,False,False,True
+2019_2Q,AUS-VUT,Australia to Vanuatu,Survey amount shrank,9.2263,3.2146,,,,False,False,False,False,False,False,False,False,False,False,True
+2019_2Q,AUT-HRV,Austria to Croatia,Measured,2.2812,2.2221,1.7300,1.4933,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2019_2Q,AUT-HUN,Austria to Hungary,Measured,1.5975,1.5600,1.7200,1.6733,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2019_2Q,AUT-KSV,Austria to Kosovo,Measured,5.5000,1.5967,2.7900,1.1967,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,BHR-IND,Bahrain to India,Measured,2.7688,1.0212,3.0800,1.3633,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,CAN-IND,Canada to India,Measured,3.9463,2.5221,2.8900,2.8767,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,CAN-RWA,Canada to Rwanda,Measured,9.4275,1.2175,8.2200,1.3767,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,CHE-ALB,Switzerland to Albania,Measured,9.3012,4.6113,6.0800,2.3733,1.0000,True,True,True,False,False,False,False,False,False,False,False
+2019_2Q,CHE-HUN,Switzerland to Hungary,Measured,5.1600,2.3367,3.4600,1.4000,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2019_2Q,CHE-KSV,Switzerland to Kosovo,Measured,6.4588,1.3229,4.1150,0.5583,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,CHE-LKA,Switzerland to Sri Lanka,Measured,4.8775,1.5200,3.9400,2.0867,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,CIV-MLI,Côte d'Ivoire to Mali,Measured,3.5600,0.1817,2.1550,0.7183,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,CZE-UKR,Czechia to Ukraine,Measured,7.2763,2.8479,6.3850,2.2517,1.0000,False,False,False,True,True,False,False,False,False,False,False
+2019_2Q,DEU-ALB,Germany to Albania,Measured,7.2063,1.8888,7.4150,0.5017,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,DEU-CHN,Germany to China,Measured,7.9712,3.3912,8.5700,3.2067,1.0000,True,False,True,True,True,False,False,False,False,False,False
+2019_2Q,DEU-HRV,Germany to Croatia,Measured,5.6762,5.3396,4.2900,3.5800,0.0000,False,False,False,False,False,False,True,True,False,False,False
+2019_2Q,DEU-IND,Germany to India,Measured,4.9013,3.9237,2.9850,2.3717,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,DEU-KGZ,Germany to Kyrgyzstan,Measured,6.6888,3.0429,6.7000,2.4200,1.0000,False,False,False,False,False,False,False,True,False,False,False
+2019_2Q,DEU-NGA,Germany to Nigeria,Measured,8.3150,3.4858,6.8300,2.6133,1.0000,False,False,True,True,True,False,False,False,False,False,False
+2019_2Q,DEU-ROU,Germany to Romania,Measured,1.1750,1.1750,1.3350,1.3350,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2019_2Q,DOM-HTI,Dominican Republic to Haiti,Fewer than four providers,7.0038,0.4896,,,,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,ESP-BGR,Spain to Bulgaria,Measured,1.9475,0.2808,3.1700,1.8133,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,ESP-CHN,Spain to China,Measured,6.4562,1.3121,3.5200,0.8567,0.0000,False,False,False,True,False,False,False,True,True,False,False
+2019_2Q,FRA-CHN,France to China,Measured,11.0963,4.3229,7.1400,2.2467,1.0000,True,True,True,True,True,True,False,True,False,False,True
+2019_2Q,FRA-IND,France to India,Measured,4.7450,3.0025,4.6700,2.4100,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,FRA-LBN,France to Lebanon,Fewer than four providers,6.8250,1.5700,,,,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,FRA-MAR,France to Morocco,Measured,6.4250,5.5108,2.9450,1.7817,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2019_2Q,FRA-MDG,France to Madagascar,Measured,8.0725,3.1692,5.4050,1.2583,0.0000,False,False,False,False,False,False,False,False,False,False,True
+2019_2Q,FRA-VNM,France to Vietnam,Measured,8.3413,6.0079,5.6000,2.7333,0.0000,True,True,True,True,True,False,True,False,False,False,False
+2019_2Q,GBR-AFG,United Kingdom to Afghanistan,Measured,6.6850,0.7692,5.5300,0.4767,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,GBR-ETH,United Kingdom to Ethiopia,Measured,7.6275,3.6875,9.6450,4.3383,1.0000,True,False,False,False,False,False,False,True,False,False,False
+2019_2Q,GBR-GMB,United Kingdom to Gambia,Measured,8.9575,3.3408,7.9000,4.5800,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2019_2Q,GBR-IND,United Kingdom to India,Measured,1.9550,1.7817,1.7700,1.7033,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,GBR-LBN,United Kingdom to Lebanon,Measured,10.0875,2.4725,10.0500,0.9833,0.0000,True,False,True,True,True,True,False,False,False,False,False
+2019_2Q,GBR-SLE,United Kingdom to Sierra Leone,Measured,8.9812,1.7121,9.7850,3.0117,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2019_2Q,GBR-SSD,United Kingdom to South Sudan,Measured,7.0038,1.0354,6.4250,0.1950,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,GBR-THA,United Kingdom to Thailand,Measured,6.1100,4.0183,6.4700,4.1000,1.0000,False,False,False,False,False,False,False,True,False,False,False
+2019_2Q,GBR-VNM,United Kingdom to Vietnam,Measured,3.1713,1.6154,4.1600,2.6067,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2019_2Q,GBR-ZMB,United Kingdom to Zambia,Measured,7.1337,1.1987,6.9100,2.3933,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,ISR-MAR,Israel to Morocco,Fewer than four providers,12.1575,2.0450,,,,False,False,False,False,False,True,False,False,False,False,True
+2019_2Q,ITA-ALB,Italy to Albania,Measured,7.7500,5.4275,5.3600,3.8367,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2019_2Q,ITA-CHN,Italy to China,Measured,6.9775,2.3167,4.9600,1.5867,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2019_2Q,ITA-IND,Italy to India,Measured,3.8213,3.1538,3.1400,2.7467,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,JPN-BRA,Japan to Brazil,Measured,10.4000,6.5983,7.3700,4.8100,1.0000,False,True,False,False,False,True,True,False,False,False,False
+2019_2Q,JPN-CHN,Japan to China,Measured,9.3700,3.7075,8.0000,3.3533,1.0000,False,True,True,True,True,False,False,False,False,False,False
+2019_2Q,JPN-IND,Japan to India,Measured,7.8700,5.4708,5.9700,4.3300,0.0000,False,False,True,True,False,False,True,True,False,True,False
+2019_2Q,JPN-THA,Japan to Thailand,Measured,8.5362,5.4437,9.3400,6.8233,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2019_2Q,KEN-RWA,Kenya to Rwanda,Measured,10.2000,3.6367,5.9200,2.4500,0.0000,True,True,False,False,False,True,False,True,False,False,True
+2019_2Q,KEN-SSD,Kenya to South Sudan,Measured,12.7575,4.0425,11.0700,5.5367,1.0000,False,False,False,False,False,True,False,False,False,False,True
+2019_2Q,KEN-TZA,Kenya to Tanzania,Measured,12.1363,7.8554,10.6500,7.8067,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2019_2Q,KEN-UGA,Kenya to Uganda,Measured,12.1363,7.9154,10.6500,7.5100,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2019_2Q,KWT-IND,Kuwait to India,Measured,2.6212,0.6029,3.4900,1.2300,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,MYS-IND,Malaysia to India,Measured,2.5650,1.3458,2.6000,1.4133,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,NLD-NGA,Netherlands to Nigeria,Distorted rate,7.8550,2.6675,,,,False,False,False,True,True,False,False,False,False,False,False
+2019_2Q,NZL-IND,New Zealand to India,Measured,4.0625,2.5733,3.9600,2.3033,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,NZL-TON,New Zealand to Tonga,Measured,8.3788,5.5162,7.8100,4.0800,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2019_2Q,OMN-IND,Oman to India,Measured,4.7812,1.2571,4.0000,1.6533,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,OMN-JOR,Oman to Jordan,Fewer than four providers,4.5125,0.1567,,,,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,PAK-AFG,Pakistan to Afghanistan,Survey amount shrank,13.6050,2.9617,,,,True,False,False,False,False,True,False,False,False,False,True
+2019_2Q,PAK-BGD,Pakistan to Bangladesh,Survey amount shrank,12.0700,3.6700,,,,True,True,True,True,True,True,False,False,False,False,True
+2019_2Q,PRT-CPV,Portugal to Cabo Verde,Measured,8.2350,1.5783,4.7600,0.4200,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,PRT-MOZ,Portugal to Mozambique,Measured,8.3300,4.3183,8.9300,3.0267,1.0000,True,False,False,False,False,False,False,False,False,False,False
+2019_2Q,QAT-IND,Qatar to India,Measured,4.0875,1.2483,4.4000,1.0967,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,SAU-IND,Saudi Arabia to India,Measured,5.0275,0.7925,4.5600,1.1733,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,SGP-CHN,Singapore to China,Measured,7.1062,4.2446,6.2400,3.8667,1.0000,True,False,False,True,True,False,False,False,False,False,False
+2019_2Q,SGP-IND,Singapore to India,Measured,1.5225,1.5858,1.3300,1.1300,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,SGP-PAK,Singapore to Pakistan,Measured,7.5575,2.2208,2.6600,0.5567,0.0000,False,False,False,True,True,False,False,True,True,False,False
+2019_2Q,SWE-CHN,Sweden to China,Measured,5.0575,2.5808,4.8900,2.8567,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2019_2Q,SWE-IND,Sweden to India,Measured,4.1425,2.5183,2.7400,2.3733,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,SWE-LBN,Sweden to Lebanon,Measured,8.4275,0.6950,8.8250,0.8750,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,THA-CHN,Thailand to China,Measured,17.8025,5.6650,17.4450,10.0683,1.0000,True,True,True,True,True,True,True,False,False,False,True
+2019_2Q,THA-IDN,Thailand to Indonesia,Measured,16.7200,5.2058,18.1300,13.8967,1.0000,True,True,True,True,True,True,False,False,False,False,True
+2019_2Q,THA-IND,Thailand to India,Measured,16.9900,4.9150,17.8700,14.6067,1.0000,False,True,True,True,True,True,False,False,False,True,True
+2019_2Q,THA-KHM,Thailand to Cambodia,Measured,17.0650,11.3042,15.9900,13.9900,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2019_2Q,THA-LAO,Thailand to Lao PDR,Measured,16.9825,10.5633,14.3950,11.7350,1.0000,True,True,True,False,False,True,True,False,False,False,True
+2019_2Q,THA-MMR,Thailand to Myanmar,Measured,17.4675,9.1950,16.4300,13.5333,1.0000,True,True,True,False,True,True,True,False,False,False,True
+2019_2Q,THA-VNM,Thailand to Vietnam,Measured,17.0200,7.3158,15.5250,11.7417,1.0000,True,True,True,True,True,True,True,False,False,False,True
+2019_2Q,TZA-KEN,Tanzania to Kenya,Measured,11.7238,5.8004,9.4200,3.3833,1.0000,True,True,True,False,True,True,True,True,False,False,False
+2019_2Q,TZA-RWA,Tanzania to Rwanda,Measured,17.6812,7.0321,8.7050,3.2617,1.0000,True,True,True,False,True,True,True,True,False,False,False
+2019_2Q,USA-AFG,United States to Afghanistan,Fewer than four providers,4.9838,0.4679,,,,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,USA-CPV,United States to Cabo Verde,Measured,5.1612,0.8246,9.6050,1.7983,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2019_2Q,USA-IND,United States to India,Measured,2.0713,1.6004,2.4400,1.9900,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2019_2Q,USA-LBN,United States to Lebanon,Measured,8.6538,3.7713,7.2800,4.9133,1.0000,True,True,True,False,True,False,False,True,False,False,False
+2019_2Q,USA-SSD,United States to South Sudan,Measured,4.2500,0.2500,3.5000,0.7933,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,ARE-IND,United Arab Emirates to India,Measured,2.7800,2.1133,2.4200,1.6267,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,ARE-SDN,United Arab Emirates to Sudan,Measured,9.6800,2.0392,6.9250,0.6350,0.0000,False,False,False,False,False,True,False,False,True,False,True
+2020_2Q,AUT-HRV,Austria to Croatia,Measured,2.1063,2.0004,2.2500,0.9300,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2020_2Q,AUT-KSV,Austria to Kosovo,Measured,4.3400,1.4083,2.4650,1.4183,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,BEL-DZA,Belgium to Algeria,Fewer than four providers,8.8350,0.8983,,,,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,BHR-IND,Bahrain to India,Measured,3.4125,1.2300,2.4300,0.8733,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,CAN-CHN,Canada to China,Measured,7.2200,2.0175,5.5200,0.8900,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2020_2Q,CAN-GUY,Canada to Guyana,Measured,7.5637,0.6346,7.6850,0.0917,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,CAN-IND,Canada to India,Measured,3.7300,3.2733,2.7350,1.6717,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,CHE-KSV,Switzerland to Kosovo,Measured,5.0187,0.8562,6.1600,1.5967,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,CIV-MLI,Côte d'Ivoire to Mali,Measured,3.1412,0.7454,2.2600,0.3933,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,CZE-UKR,Czechia to Ukraine,Measured,7.4538,2.1529,4.9300,1.6967,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2020_2Q,CZE-VNM,Czechia to Vietnam,Measured,7.2475,3.1558,5.8300,2.1567,1.0000,False,False,True,True,True,False,False,False,False,False,False
+2020_2Q,DEU-ALB,Germany to Albania,Measured,7.2588,0.3188,4.9250,0.5717,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,DEU-BIH,Germany to Bosnia and Herzegovina,Measured,8.3950,4.3808,6.0700,4.4267,1.0000,True,False,False,False,False,False,False,False,False,False,False
+2020_2Q,DEU-CHN,Germany to China,Measured,8.8425,2.9658,7.1450,5.1550,1.0000,True,True,True,True,True,False,False,False,False,True,False
+2020_2Q,DEU-HRV,Germany to Croatia,Measured,4.8550,4.1725,4.7850,3.3650,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2020_2Q,DEU-HUN,Germany to Hungary,Measured,5.1625,2.5500,4.6350,1.7083,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2020_2Q,DEU-IND,Germany to India,Measured,3.7950,3.2300,3.2150,2.5583,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,DEU-LBN,Germany to Lebanon,Fewer than four providers,9.6000,1.2050,,,,False,False,False,False,False,True,False,False,False,False,False
+2020_2Q,DEU-NGA,Germany to Nigeria,Distorted rate,7.0725,2.9267,,,,False,False,True,True,True,False,False,False,False,False,False
+2020_2Q,DEU-ROU,Germany to Romania,Measured,1.4413,1.4413,3.5700,3.5700,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2020_2Q,DEU-TJK,Germany to Tajikistan,Fewer than four providers,6.5687,3.6004,,,,True,False,False,False,False,False,False,False,False,False,False
+2020_2Q,ESP-CHN,Spain to China,Measured,5.3950,2.0092,2.7050,1.1183,0.0000,False,False,False,True,True,False,False,True,False,False,False
+2020_2Q,ESP-NGA,Spain to Nigeria,Measured,6.9600,4.3125,3.8600,1.4433,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2020_2Q,FRA-CHN,France to China,Measured,8.3963,3.5579,3.2100,1.2133,0.0000,True,True,True,True,True,False,False,False,False,False,False
+2020_2Q,FRA-IND,France to India,Measured,4.9150,2.7808,4.2550,2.1483,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,FRA-VNM,France to Vietnam,Measured,7.4025,4.7917,7.1600,4.3333,1.0000,True,True,True,True,True,False,True,False,False,False,False
+2020_2Q,GBR-AFG,United Kingdom to Afghanistan,Fewer than four providers,6.5437,0.4662,,,,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,GBR-CHN,United Kingdom to China,Measured,4.8575,2.6792,3.7150,2.5250,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2020_2Q,GBR-ETH,United Kingdom to Ethiopia,Measured,8.2713,3.1046,8.1550,2.2083,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2020_2Q,GBR-GMB,United Kingdom to Gambia,Measured,9.9225,4.1958,10.8150,1.3183,0.0000,False,True,False,False,False,True,False,False,False,False,False
+2020_2Q,GBR-IND,United Kingdom to India,Measured,1.6438,1.5279,2.2550,1.8617,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,GBR-LBN,United Kingdom to Lebanon,Fewer than four providers,9.1000,1.1700,,,,False,False,False,False,False,False,False,False,True,False,True
+2020_2Q,GBR-LTU,United Kingdom to Lithuania,Measured,2.3587,1.4696,2.2150,1.1217,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2020_2Q,GBR-SLE,United Kingdom to Sierra Leone,Measured,9.7788,3.2087,9.0200,4.0400,1.0000,False,False,False,False,False,True,False,False,False,False,True
+2020_2Q,GBR-SSD,United Kingdom to South Sudan,Fewer than four providers,7.0275,1.0100,,,,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,GBR-THA,United Kingdom to Thailand,Measured,6.8625,4.7758,4.6900,2.7400,0.0000,True,False,True,False,True,False,True,False,False,False,False
+2020_2Q,GBR-TZA,United Kingdom to Tanzania,Measured,7.8287,4.5604,3.4500,0.5600,0.0000,True,False,False,False,False,False,True,False,False,False,False
+2020_2Q,ITA-ALB,Italy to Albania,Measured,6.6063,4.9529,3.9000,3.1333,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2020_2Q,ITA-CHN,Italy to China,Measured,5.1125,1.3567,4.1500,1.4600,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2020_2Q,ITA-IND,Italy to India,Measured,2.8500,2.4083,2.8100,2.1200,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,JPN-BRA,Japan to Brazil,Measured,9.2175,6.0708,7.2650,5.2783,1.0000,False,True,True,False,False,True,True,False,False,False,False
+2020_2Q,JPN-CHN,Japan to China,Measured,9.1638,4.5562,10.1400,4.7433,1.0000,True,True,True,True,True,False,False,False,False,False,False
+2020_2Q,JPN-IDN,Japan to Indonesia,Measured,5.6737,3.2988,5.3400,4.0967,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2020_2Q,JPN-IND,Japan to India,Measured,6.1950,4.0850,6.0900,3.8867,1.0000,False,False,False,True,False,False,False,True,False,True,False
+2020_2Q,JPN-THA,Japan to Thailand,Measured,7.8800,5.2633,7.1250,4.4350,1.0000,True,True,True,False,True,False,True,True,False,False,True
+2020_2Q,KEN-RWA,Kenya to Rwanda,Measured,8.9825,3.6392,3.2000,2.0167,0.0000,True,True,True,False,False,False,False,False,False,False,False
+2020_2Q,KEN-SSD,Kenya to South Sudan,Measured,11.8250,5.8658,9.1300,7.9833,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2020_2Q,KEN-TZA,Kenya to Tanzania,Measured,11.2575,7.7225,9.9350,8.0317,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2020_2Q,KEN-UGA,Kenya to Uganda,Measured,11.2763,7.5496,7.1050,5.3017,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2020_2Q,KWT-IND,Kuwait to India,Measured,2.6588,0.7554,2.3850,0.1417,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,MYS-CHN,Malaysia to China,Measured,6.5150,3.4517,6.5500,1.7667,1.0000,False,False,False,True,True,False,False,False,False,False,False
+2020_2Q,MYS-IND,Malaysia to India,Measured,2.7425,1.4858,2.7700,1.0667,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,NLD-IDN,Netherlands to Indonesia,Measured,6.8150,3.5300,6.6200,3.3233,1.0000,False,False,True,False,True,False,False,False,False,False,False
+2020_2Q,NLD-NGA,Netherlands to Nigeria,Measured,5.8125,2.2592,2.6800,1.2467,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2020_2Q,NZL-IND,New Zealand to India,Measured,3.9050,2.5475,3.7300,2.0500,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,NZL-TON,New Zealand to Tonga,Measured,9.2300,4.6633,8.7200,4.4133,1.0000,False,False,False,False,False,True,True,False,False,False,False
+2020_2Q,NZL-VUT,New Zealand to Vanuatu,Measured,9.4113,3.7663,7.8700,1.3767,0.0000,True,True,False,False,False,True,False,False,False,False,True
+2020_2Q,OMN-IND,Oman to India,Measured,4.0225,1.1858,3.5400,0.9267,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,OMN-JOR,Oman to Jordan,Fewer than four providers,3.8075,0.3358,,,,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,PRT-CPV,Portugal to Cabo Verde,Measured,4.7588,0.4196,6.6600,0.9967,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,PRT-MOZ,Portugal to Mozambique,Measured,8.9425,3.0042,3.3300,0.9467,0.0000,True,False,False,False,False,False,False,False,False,False,False
+2020_2Q,QAT-IND,Qatar to India,Measured,3.9225,0.8917,3.0950,0.7017,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,RWA-KEN,Rwanda to Kenya,Measured,6.5400,2.4192,7.4900,2.9533,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,SAU-IDN,Saudi Arabia to Indonesia,Measured,4.4850,0.6725,4.2450,0.2117,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,SAU-IND,Saudi Arabia to India,Measured,4.7775,1.2967,4.4200,0.4467,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,SAU-LKA,Saudi Arabia to Sri Lanka,Measured,3.0962,0.2854,3.1450,0.2383,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,SEN-MLI,Senegal to Mali,Fewer than four providers,3.3800,0.1325,,,,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,SGP-CHN,Singapore to China,Measured,6.5175,3.2825,6.0100,4.5733,1.0000,False,False,False,True,True,False,False,False,False,False,False
+2020_2Q,SGP-IND,Singapore to India,Measured,1.8387,1.2054,1.4800,0.8200,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,SGP-PAK,Singapore to Pakistan,Fewer than four providers,2.8000,0.4225,,,,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,SWE-IND,Sweden to India,Measured,3.3825,3.0433,2.8200,2.4300,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,SWE-LBN,Sweden to Lebanon,Measured,8.4262,0.6754,6.2300,0.4933,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,SWE-SOM,Sweden to Somalia,Measured,9.8050,2.0133,14.6800,4.0467,1.0000,False,False,False,False,False,True,False,False,False,False,True
+2020_2Q,THA-CHN,Thailand to China,Measured,17.0562,10.1113,17.5800,12.0633,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2020_2Q,THA-IDN,Thailand to Indonesia,Measured,16.0275,12.1842,17.4350,13.1617,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2020_2Q,THA-IND,Thailand to India,Measured,16.6925,13.5858,15.9800,12.5500,1.0000,True,True,True,True,True,True,True,True,False,True,True
+2020_2Q,THA-KHM,Thailand to Cambodia,Measured,15.7762,13.4038,15.9800,13.2367,1.0000,False,True,True,False,False,True,True,True,False,False,True
+2020_2Q,THA-LAO,Thailand to Lao PDR,Measured,14.8050,11.7367,15.9500,11.2833,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2020_2Q,THA-MMR,Thailand to Myanmar,Measured,16.2825,13.3933,15.1700,10.7200,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2020_2Q,THA-VNM,Thailand to Vietnam,Measured,15.6200,9.9675,15.9400,9.5500,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2020_2Q,TZA-KEN,Tanzania to Kenya,Measured,7.5187,2.0471,12.8800,6.3300,1.0000,False,False,False,False,False,False,False,True,False,False,True
+2020_2Q,TZA-RWA,Tanzania to Rwanda,Measured,9.3663,2.1046,11.0300,3.3433,1.0000,False,False,False,False,False,True,False,True,False,False,False
+2020_2Q,TZA-UGA,Tanzania to Uganda,Measured,12.6925,7.6567,26.9800,16.8300,1.0000,True,True,True,False,True,True,True,True,False,False,True
+2020_2Q,USA-CPV,United States to Cabo Verde,Measured,7.7513,1.4671,9.0050,1.2917,0.0000,False,False,False,False,False,False,False,True,True,False,True
+2020_2Q,USA-IND,United States to India,Measured,1.9025,1.6525,2.1800,1.7067,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2020_2Q,USA-LBN,United States to Lebanon,Measured,7.2800,5.1200,4.9050,2.3417,0.0000,True,False,True,False,True,False,True,False,False,False,False
+2020_2Q,USA-SSD,United States to South Sudan,Measured,3.7500,1.0733,4.0000,1.2800,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2020_2Q,USA-THA,United States to Thailand,Measured,6.8475,4.9358,6.9700,5.1767,1.0000,False,False,False,False,False,False,True,False,False,False,False
+2021_2Q,ARE-IND,United Arab Emirates to India,Measured,2.6700,1.8350,2.6000,2.0133,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,ARE-SDN,United Arab Emirates to Sudan,Measured,9.1188,1.0738,6.3650,1.2550,0.0000,False,False,False,False,False,True,False,False,True,False,False
+2021_2Q,AUT-BIH,Austria to Bosnia and Herzegovina,Measured,6.4675,2.9300,8.9600,4.1600,1.0000,True,False,False,False,False,False,False,False,False,False,False
+2021_2Q,AUT-HRV,Austria to Croatia,Measured,2.2725,1.4133,4.8650,3.5117,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2021_2Q,BHR-IND,Bahrain to India,Measured,2.6300,0.9842,2.4600,0.7567,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,CAN-CHN,Canada to China,Measured,5.2262,1.8462,5.2300,1.3100,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2021_2Q,CAN-GUY,Canada to Guyana,Measured,7.2700,0.4942,7.8100,0.7033,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,CAN-IND,Canada to India,Measured,2.8687,2.1979,2.8000,1.5600,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,CHE-KSV,Switzerland to Kosovo,Measured,4.9875,0.8333,5.2500,1.1767,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,CIV-MLI,Côte d'Ivoire to Mali,Fewer than four providers,2.7425,0.8750,,,,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,CZE-UKR,Czechia to Ukraine,Measured,6.5625,2.4733,2.0750,0.7517,0.0000,False,False,True,True,True,False,False,False,False,False,False
+2021_2Q,CZE-VNM,Czechia to Vietnam,Measured,6.6687,3.2204,5.6250,2.7083,1.0000,False,False,True,True,True,False,False,False,False,False,False
+2021_2Q,DEU-ALB,Germany to Albania,Measured,6.4638,0.6846,4.9650,0.7250,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,DEU-BIH,Germany to Bosnia and Herzegovina,Measured,7.7800,4.5150,7.1400,4.3067,1.0000,True,False,False,False,False,False,True,False,False,False,False
+2021_2Q,DEU-CHN,Germany to China,Measured,8.1925,4.9017,6.2150,2.9717,1.0000,True,True,True,True,True,False,True,False,False,True,False
+2021_2Q,DEU-HRV,Germany to Croatia,Measured,5.0088,3.9413,8.4300,5.5600,1.0000,False,False,False,False,False,False,False,True,False,False,False
+2021_2Q,DEU-HUN,Germany to Hungary,Measured,5.1338,1.9779,4.2900,2.0933,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2021_2Q,DEU-IND,Germany to India,Measured,4.5213,2.9904,3.9200,2.4500,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,DEU-KGZ,Germany to Kyrgyzstan,Measured,6.4250,1.8217,7.0400,1.4300,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,DEU-ROU,Germany to Romania,Measured,2.5375,2.5375,0.0000,0.0000,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2021_2Q,ESP-CHN,Spain to China,Measured,4.1375,1.2833,3.7900,1.8533,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2021_2Q,FRA-CHN,France to China,Measured,4.3587,1.3912,3.7400,2.1033,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2021_2Q,FRA-IND,France to India,Measured,4.3150,2.1633,2.6150,1.6817,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2021_2Q,FRA-MDG,France to Madagascar,Measured,7.5425,1.9983,8.8800,2.2633,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,FRA-SRB,France to Serbia,Measured,6.2975,1.6117,3.9150,2.2350,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,FRA-VNM,France to Vietnam,Measured,6.6363,3.4413,3.9350,2.3150,0.0000,True,False,True,True,True,False,False,False,False,False,False
+2021_2Q,GBR-CHN,United Kingdom to China,Measured,4.3850,2.5775,3.3700,2.4633,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2021_2Q,GBR-ETH,United Kingdom to Ethiopia,Measured,8.3063,2.5663,4.5400,2.7500,0.0000,True,False,False,False,False,True,False,False,False,False,False
+2021_2Q,GBR-GMB,United Kingdom to Gambia,Measured,7.7575,3.0908,9.1450,5.4917,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2021_2Q,GBR-IND,United Kingdom to India,Measured,2.0812,1.8621,2.0700,1.5867,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,GBR-RWA,United Kingdom to Rwanda,Measured,8.2525,2.3842,4.6000,4.7033,0.0000,False,False,False,False,False,True,False,False,False,False,False
+2021_2Q,GBR-SLE,United Kingdom to Sierra Leone,Measured,7.8525,2.8608,6.5200,3.7700,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2021_2Q,GBR-ZMB,United Kingdom to Zambia,Measured,7.4962,1.5088,6.2000,1.8733,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,ITA-ETH,Italy to Ethiopia,Measured,7.2812,3.3638,5.2000,1.8167,0.0000,False,False,False,False,False,False,False,False,False,False,True
+2021_2Q,ITA-IND,Italy to India,Measured,2.9950,2.3300,2.1350,1.8650,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,JPN-BRA,Japan to Brazil,Measured,7.9638,5.9354,7.7100,4.9533,1.0000,True,True,True,False,False,False,True,True,False,False,False
+2021_2Q,JPN-CHN,Japan to China,Measured,8.9937,4.4646,7.1500,2.4333,1.0000,True,True,True,True,True,True,True,False,False,False,True
+2021_2Q,JPN-IDN,Japan to Indonesia,Measured,5.4238,3.8504,4.6950,3.4283,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2021_2Q,JPN-IND,Japan to India,Measured,6.5838,4.2604,5.7100,2.6133,1.0000,False,False,True,True,True,False,False,True,False,True,False
+2021_2Q,JPN-PHL,Japan to Philippines,Measured,5.9400,4.2050,5.4000,3.1033,1.0000,False,False,False,True,False,False,False,False,False,False,False
+2021_2Q,JPN-THA,Japan to Thailand,Measured,7.3662,4.4288,6.5700,3.9067,1.0000,True,True,True,False,True,False,False,True,False,False,False
+2021_2Q,KEN-SSD,Kenya to South Sudan,Measured,10.4013,4.8854,9.8100,4.5867,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2021_2Q,KEN-TZA,Kenya to Tanzania,Measured,10.0400,7.3425,10.5200,4.1100,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2021_2Q,KEN-UGA,Kenya to Uganda,Measured,9.3325,6.8133,9.8100,5.2767,1.0000,False,True,False,False,False,True,True,False,False,False,False
+2021_2Q,KWT-IND,Kuwait to India,Measured,2.7037,0.6129,1.8700,0.2333,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,MYS-CHN,Malaysia to China,Measured,6.4375,2.5867,4.9250,3.4450,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2021_2Q,MYS-IND,Malaysia to India,Measured,2.9387,1.2254,1.6500,0.8033,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,MYS-THA,Malaysia to Thailand,Measured,7.3287,4.8471,2.8100,1.0033,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2021_2Q,NLD-IDN,Netherlands to Indonesia,Measured,6.2488,2.6138,5.6450,1.6883,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2021_2Q,NLD-SUR,Netherlands to Suriname,Measured,4.2400,2.1883,7.8600,3.5767,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,NZL-IND,New Zealand to India,Measured,3.6375,2.1608,3.2600,1.9567,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,NZL-TON,New Zealand to Tonga,Measured,9.2787,5.5146,8.2300,2.9100,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2021_2Q,NZL-WSM,New Zealand to Samoa,Measured,7.9000,4.0542,6.0900,3.4233,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2021_2Q,OMN-IND,Oman to India,Measured,3.3950,0.6367,3.4300,1.0733,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,OMN-PAK,Oman to Pakistan,Measured,3.7550,0.6950,3.5900,0.4967,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,PRT-CPV,Portugal to Cabo Verde,Measured,5.6463,0.9279,6.8000,1.1800,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,QAT-IND,Qatar to India,Measured,4.3588,1.1104,3.2500,0.3033,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,QAT-SDN,Qatar to Sudan,Fewer than four providers,8.2200,0.3475,,,,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,RWA-KEN,Rwanda to Kenya,Measured,8.4713,2.4221,6.3500,0.9767,0.0000,False,False,False,False,False,True,False,False,False,False,False
+2021_2Q,SAU-IDN,Saudi Arabia to Indonesia,Measured,4.2625,0.3667,4.0950,0.4250,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,SAU-IND,Saudi Arabia to India,Measured,4.1963,0.6971,4.0200,0.4567,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,SAU-LKA,Saudi Arabia to Sri Lanka,Measured,3.3075,0.3333,3.0950,0.2883,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,SAU-PHL,Saudi Arabia to Philippines,Measured,3.3975,0.4858,3.0300,0.3267,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,SEN-MLI,Senegal to Mali,Fewer than four providers,3.2225,0.3942,,,,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,SGP-CHN,Singapore to China,Measured,6.2412,3.8821,3.2700,2.2400,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2021_2Q,SGP-IND,Singapore to India,Measured,1.5200,0.8000,1.4050,0.7183,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,SWE-CHN,Sweden to China,Measured,7.6000,5.1950,2.9400,1.3100,0.0000,True,True,True,True,True,False,True,False,False,False,False
+2021_2Q,SWE-IND,Sweden to India,Measured,2.7812,2.3071,2.8900,2.0567,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,SWE-LBN,Sweden to Lebanon,Measured,6.4250,0.8033,6.4700,1.8533,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2021_2Q,SWE-SOM,Sweden to Somalia,Measured,14.5600,5.3775,10.5100,1.8600,1.0000,True,True,True,False,True,True,True,True,False,False,True
+2021_2Q,THA-CHN,Thailand to China,Measured,17.8562,10.2471,15.3800,5.7900,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2021_2Q,THA-IDN,Thailand to Indonesia,Measured,17.1363,12.1804,15.4200,9.3967,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2021_2Q,THA-IND,Thailand to India,Measured,17.6150,14.2908,13.3750,10.8550,1.0000,True,True,True,True,True,True,True,True,False,True,True
+2021_2Q,THA-KHM,Thailand to Cambodia,Measured,16.0750,13.9367,13.1300,10.5067,1.0000,False,True,True,False,False,True,True,True,False,False,True
+2021_2Q,THA-LAO,Thailand to Lao PDR,Measured,14.7150,11.2483,15.1200,8.9133,1.0000,True,True,False,False,False,True,True,True,False,False,True
+2021_2Q,THA-MMR,Thailand to Myanmar,Distorted rate,16.0425,12.9983,,,,False,True,True,False,False,True,True,True,False,False,True
+2021_2Q,THA-VNM,Thailand to Vietnam,Measured,15.5762,10.3279,11.7600,3.7100,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2021_2Q,TZA-KEN,Tanzania to Kenya,Measured,10.1900,3.8808,22.6950,15.3817,1.0000,True,True,True,False,True,True,False,True,False,False,True
+2021_2Q,TZA-RWA,Tanzania to Rwanda,Measured,8.9100,3.3142,13.2800,2.9533,1.0000,True,True,False,False,False,True,False,True,False,False,True
+2021_2Q,TZA-UGA,Tanzania to Uganda,Measured,27.5575,20.5908,32.5500,16.7733,1.0000,True,True,True,False,True,True,True,True,False,False,True
+2021_2Q,USA-CPV,United States to Cabo Verde,Measured,7.7150,1.0758,8.3850,1.1317,0.0000,False,False,False,False,False,False,False,False,True,False,True
+2021_2Q,USA-IND,United States to India,Measured,1.9963,1.4438,2.8700,2.2033,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2021_2Q,USA-LBN,United States to Lebanon,Measured,6.0463,3.5054,11.9500,7.4200,1.0000,True,False,True,False,True,False,False,True,False,False,False
+2021_2Q,USA-THA,United States to Thailand,Measured,6.9850,5.3733,5.3150,2.3483,1.0000,True,False,True,False,False,False,True,False,False,False,False
+2021_2Q,USA-YEM,United States to Yemen,Measured,4.1562,0.5521,3.2500,0.2500,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,ARE-IND,United Arab Emirates to India,Measured,2.6825,2.1308,2.3800,0.6733,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,ARE-JOR,United Arab Emirates to Jordan,Measured,4.1025,0.2967,4.2700,0.2867,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,ARE-SDN,United Arab Emirates to Sudan,Measured,6.0813,0.9038,11.8900,2.9667,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,ARE-YEM,United Arab Emirates to Yemen,Measured,6.9612,3.6321,3.7650,0.7217,0.0000,True,False,False,False,True,False,False,False,False,False,False
+2022_2Q,AUT-BIH,Austria to Bosnia and Herzegovina,Measured,8.0500,4.6267,7.1950,3.0383,1.0000,True,True,True,False,True,False,True,False,False,False,True
+2022_2Q,AUT-HRV,Austria to Croatia,Measured,5.5113,4.2854,1.8300,1.4167,0.0000,False,False,False,False,False,False,True,True,False,False,False
+2022_2Q,AUT-HUN,Austria to Hungary,Measured,4.0875,3.1558,2.3900,1.4000,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2022_2Q,BHR-IND,Bahrain to India,Measured,2.5412,1.0821,2.4400,0.8200,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,CAN-CHN,Canada to China,Measured,5.5650,1.2083,6.0850,1.0283,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2022_2Q,CAN-GHA,Canada to Ghana,Measured,7.8463,3.3288,6.6250,3.7550,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2022_2Q,CAN-GUY,Canada to Guyana,Measured,7.9600,0.5425,9.7550,0.2350,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,CAN-IND,Canada to India,Measured,2.9700,1.8025,2.5300,1.3967,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,CAN-LBN,Canada to Lebanon,Measured,5.9038,0.2546,5.9200,1.0833,0.0000,False,False,False,False,False,False,False,True,True,False,False
+2022_2Q,CHE-KSV,Switzerland to Kosovo,Measured,4.5900,0.9900,6.1700,1.6733,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,CHE-SRB,Switzerland to Serbia,Fewer than four providers,4.2850,1.0658,,,,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,CZE-VNM,Czechia to Vietnam,Measured,5.6850,2.3992,5.1300,2.8700,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2022_2Q,DEU-ALB,Germany to Albania,Fewer than four providers,6.2550,1.7433,,,,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,DEU-BIH,Germany to Bosnia and Herzegovina,Measured,6.4688,3.5554,6.7850,2.6017,1.0000,True,False,False,False,False,False,False,False,False,False,False
+2022_2Q,DEU-CHN,Germany to China,Measured,7.6137,3.9171,7.9550,2.6450,1.0000,True,True,True,True,True,False,False,True,False,True,False
+2022_2Q,DEU-HRV,Germany to Croatia,Measured,7.4463,4.9363,4.2800,1.9467,0.0000,False,True,True,False,False,False,True,False,False,False,False
+2022_2Q,DEU-IND,Germany to India,Measured,3.7825,2.9042,4.9900,3.3833,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,DEU-NGA,Germany to Nigeria,Measured,3.3987,9.9579,3.7850,14.8717,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2022_2Q,DEU-TJK,Germany to Tajikistan,Fewer than four providers,6.2388,1.4904,,,,False,False,False,False,False,False,False,False,True,False,True
+2022_2Q,ESP-CHN,Spain to China,Measured,3.8000,1.8083,3.6600,0.6733,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2022_2Q,FRA-CHN,France to China,Measured,4.0913,2.4138,3.9600,1.4200,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2022_2Q,FRA-DZA,France to Algeria,Fewer than four providers,9.7375,2.1992,,,,True,False,True,False,True,True,False,False,True,False,True
+2022_2Q,FRA-HTI,France to Haiti,Measured,8.4775,2.5683,7.5400,1.9333,1.0000,False,False,True,False,False,True,False,False,False,False,False
+2022_2Q,FRA-IND,France to India,Measured,3.4625,2.4967,1.9800,0.9933,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2022_2Q,FRA-LBN,France to Lebanon,Measured,6.3263,0.6258,5.0500,0.7867,0.0000,False,False,False,False,False,False,False,True,True,False,False
+2022_2Q,FRA-MDG,France to Madagascar,Measured,8.1375,1.3525,6.2900,2.7033,1.0000,False,False,False,False,False,True,False,False,False,False,False
+2022_2Q,FRA-VNM,France to Vietnam,Measured,4.5888,2.4971,3.9150,1.7483,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2022_2Q,GBR-CHN,United Kingdom to China,Measured,3.2800,2.0908,2.6100,1.5533,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2022_2Q,GBR-GMB,United Kingdom to Gambia,Measured,9.8812,4.1696,9.4700,3.6200,1.0000,False,True,False,False,False,True,False,False,False,False,True
+2022_2Q,GBR-IND,United Kingdom to India,Measured,2.2487,1.8446,2.2350,1.6550,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,GBR-LBN,United Kingdom to Lebanon,Measured,5.4725,0.1058,6.1700,1.3633,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,GBR-LKA,United Kingdom to Sri Lanka,Measured,2.2163,4.3921,2.8800,1.6100,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2022_2Q,GBR-NGA,United Kingdom to Nigeria,Measured,2.0925,5.5317,3.8900,2.5600,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2022_2Q,GBR-SSD,United Kingdom to South Sudan,Measured,6.0925,0.7150,6.8750,0.2517,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,IND-BGD,India to Bangladesh,Measured,5.2212,2.7512,4.7800,2.2133,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2022_2Q,IND-PAK,India to Pakistan,Measured,6.8375,1.9625,6.7800,1.4367,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2022_2Q,ITA-IND,Italy to India,Measured,2.4362,1.9629,2.9000,2.2100,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,JPN-BRA,Japan to Brazil,Survey amount shrank,7.6825,5.3717,,,,True,True,True,False,False,False,True,True,False,False,False
+2022_2Q,JPN-CHN,Japan to China,Survey amount shrank,9.4038,3.8504,,,,True,True,True,True,True,True,False,False,False,False,False
+2022_2Q,JPN-IND,Japan to India,Survey amount shrank,5.9925,3.1242,,,,False,False,False,True,False,False,False,True,False,True,False
+2022_2Q,JPN-PHL,Japan to Philippines,Survey amount shrank,5.2912,3.5746,,,,False,False,False,True,False,False,False,False,False,False,False
+2022_2Q,JPN-THA,Japan to Thailand,Survey amount shrank,6.6625,3.6267,,,,False,False,True,True,True,False,False,False,False,False,False
+2022_2Q,KEN-SSD,Kenya to South Sudan,Measured,9.0925,4.1242,9.8450,5.2817,1.0000,False,True,False,False,False,True,False,False,False,False,True
+2022_2Q,KEN-TZA,Kenya to Tanzania,Measured,9.0300,4.0042,7.7800,2.3900,1.0000,False,False,False,False,False,True,False,False,False,False,True
+2022_2Q,KEN-UGA,Kenya to Uganda,Measured,8.4062,4.2846,7.2250,2.5317,1.0000,False,True,False,False,False,True,True,False,False,False,True
+2022_2Q,KWT-IND,Kuwait to India,Measured,2.2412,0.4146,2.1400,0.2133,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,MYS-CHN,Malaysia to China,Survey amount shrank,5.7175,3.4892,,,,False,False,False,True,True,False,False,False,False,False,False
+2022_2Q,MYS-IND,Malaysia to India,Survey amount shrank,2.0775,0.9608,,,,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,NLD-SUR,Netherlands to Suriname,Measured,7.5275,3.3550,8.0800,1.1467,0.0000,True,False,False,False,False,False,False,False,False,False,False
+2022_2Q,NZL-CHN,New Zealand to China,Measured,3.5725,2.8483,3.4000,1.8567,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2022_2Q,NZL-IND,New Zealand to India,Measured,3.5150,2.4300,3.5500,1.2967,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,NZL-TON,New Zealand to Tonga,Measured,8.1475,4.2458,6.8100,4.5467,1.0000,False,False,False,False,False,True,True,False,False,False,False
+2022_2Q,OMN-IND,Oman to India,Measured,3.3850,1.0625,3.5850,0.5450,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,OMN-PAK,Oman to Pakistan,Measured,3.5850,0.5658,1.2600,0.0533,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,PRT-CPV,Portugal to Cabo Verde,Fewer than four providers,6.7588,1.1529,,,,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,QAT-BGD,Qatar to Bangladesh,Measured,1.8025,0.4142,2.7750,0.0517,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,QAT-EGY,Qatar to Egypt,Measured,5.4938,2.1796,5.2500,0.5533,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2022_2Q,QAT-IND,Qatar to India,Measured,3.1350,0.6483,3.2500,0.4933,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,SAU-IND,Saudi Arabia to India,Measured,3.9575,0.4317,4.0950,0.5283,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,SGP-IND,Singapore to India,Measured,1.5263,0.8804,1.7000,0.9800,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,SGP-PAK,Singapore to Pakistan,Measured,2.0000,0.1442,2.2250,0.3850,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,SWE-IND,Sweden to India,Measured,2.7938,2.1971,2.9400,1.7433,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,SWE-LBN,Sweden to Lebanon,Measured,6.4225,1.7658,6.0900,1.0500,0.0000,False,False,False,False,True,False,False,False,True,False,False
+2022_2Q,SWE-SOM,Sweden to Somalia,Measured,12.3925,2.6825,7.5200,0.6233,0.0000,True,True,True,False,True,True,False,False,False,False,True
+2022_2Q,THA-CHN,Thailand to China,Measured,16.0887,8.1504,17.6700,9.7300,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2022_2Q,THA-IDN,Thailand to Indonesia,Measured,16.4000,11.3500,15.2150,10.2350,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2022_2Q,THA-IND,Thailand to India,Measured,14.2250,11.5208,11.9100,9.3600,1.0000,True,True,True,True,True,True,True,True,False,True,True
+2022_2Q,THA-KHM,Thailand to Cambodia,Measured,15.0900,12.5075,15.1600,11.0833,1.0000,True,True,True,False,True,True,True,True,False,False,True
+2022_2Q,THA-LAO,Thailand to Lao PDR,Measured,15.1225,9.9708,15.7400,8.1067,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2022_2Q,THA-MMR,Thailand to Myanmar,Measured,9.6150,9.4942,11.9100,5.7567,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2022_2Q,THA-VNM,Thailand to Vietnam,Measured,14.0275,8.0667,14.8000,6.4133,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2022_2Q,TZA-KEN,Tanzania to Kenya,Measured,16.1988,9.9704,27.7050,17.6150,1.0000,True,True,True,False,True,True,True,True,False,False,True
+2022_2Q,TZA-RWA,Tanzania to Rwanda,Measured,11.0437,4.2004,13.8100,3.6300,1.0000,True,True,True,False,True,True,True,True,False,False,True
+2022_2Q,TZA-UGA,Tanzania to Uganda,Measured,23.4300,13.9133,43.0150,21.7117,1.0000,True,True,True,False,True,True,True,True,False,False,True
+2022_2Q,USA-CPV,United States to Cabo Verde,Measured,7.9638,1.0788,7.3550,1.0750,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,USA-IND,United States to India,Measured,2.3950,1.8717,2.5900,1.8000,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2022_2Q,USA-LBN,United States to Lebanon,Measured,7.8763,4.6729,10.0000,6.1667,1.0000,True,True,True,True,True,False,True,True,False,False,True
+2022_2Q,USA-NGA,United States to Nigeria,Measured,1.8750,0.2975,2.0000,0.3033,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2022_2Q,USA-YEM,United States to Yemen,Measured,3.6250,0.3750,2.5000,0.0000,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,ARE-IND,United Arab Emirates to India,Measured,2.5825,0.7417,2.5100,1.0033,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,ARE-SDN,United Arab Emirates to Sudan,Measured,4.8913,0.9938,27.5150,8.1817,1.0000,False,False,False,False,False,False,False,False,True,False,True
+2023_2Q,AUT-BIH,Austria to Bosnia and Herzegovina,Measured,7.5475,3.5000,7.2600,2.7867,1.0000,True,True,True,False,True,False,False,False,False,False,False
+2023_2Q,BEL-COD,Belgium to DR Congo,Measured,7.8275,5.3208,5.9500,2.7000,1.0000,False,True,True,False,False,False,True,False,False,False,True
+2023_2Q,BHR-EGY,Bahrain to Egypt,Measured,3.2725,0.2517,3.4800,0.0567,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,BHR-IND,Bahrain to India,Measured,2.4900,0.6808,2.9400,1.1700,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,BHR-PAK,Bahrain to Pakistan,Measured,1.4538,0.1754,0.7400,0.5000,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,CAN-CHN,Canada to China,Measured,5.6325,1.2783,5.3150,0.7750,0.0000,False,False,False,True,True,False,False,False,False,True,False
+2023_2Q,CAN-GHA,Canada to Ghana,Measured,8.9550,5.5708,5.9900,1.9633,1.0000,True,False,False,False,False,True,True,True,False,False,False
+2023_2Q,CAN-GUY,Canada to Guyana,Measured,8.1825,0.2967,8.2650,0.1617,0.0000,False,False,False,False,False,True,False,False,True,False,True
+2023_2Q,CAN-IND,Canada to India,Measured,2.5125,1.4992,2.4700,1.1667,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,CAN-LBN,Canada to Lebanon,Measured,5.1550,0.8300,3.9850,0.6250,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,CIV-MLI,Côte d'Ivoire to Mali,Measured,1.6050,0.1442,2.0400,0.2300,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,CZE-VNM,Czechia to Vietnam,Measured,4.8375,2.3767,6.3650,2.9950,1.0000,False,False,False,True,False,False,False,False,False,False,False
+2023_2Q,DEU-BIH,Germany to Bosnia and Herzegovina,Measured,7.6862,3.6671,6.7850,2.3717,1.0000,True,True,True,False,True,False,False,False,False,False,False
+2023_2Q,DEU-CHN,Germany to China,Measured,7.5375,3.0133,8.0750,3.1817,1.0000,True,True,True,True,True,False,False,False,False,True,False
+2023_2Q,DEU-GHA,Germany to Ghana,Measured,10.3262,7.7512,7.9850,5.0483,1.0000,False,True,True,False,False,True,True,True,False,False,False
+2023_2Q,DEU-HRV,Germany to Croatia,Measured,6.6450,4.5725,3.5000,2.9067,0.0000,False,False,True,False,False,False,False,True,False,False,False
+2023_2Q,DEU-IND,Germany to India,Measured,4.9450,3.4750,4.0050,2.4317,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2023_2Q,DEU-KGZ,Germany to Kyrgyzstan,Measured,7.4300,1.9933,7.1400,3.0867,1.0000,False,False,True,False,True,False,False,False,False,False,False
+2023_2Q,DEU-MKD,Germany to North Macedonia,Measured,5.0463,0.9479,5.6800,1.3000,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,DEU-NGA,Germany to Nigeria,Measured,3.1588,16.7754,5.6200,4.1033,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2023_2Q,DEU-SRB,Germany to Serbia,Measured,5.7912,3.9854,5.6600,2.9833,1.0000,True,False,False,False,True,False,False,False,False,False,False
+2023_2Q,DEU-THA,Germany to Thailand,Measured,6.3350,2.9950,8.0500,4.6800,1.0000,False,False,False,True,False,False,False,False,False,False,False
+2023_2Q,ESP-CHN,Spain to China,Measured,3.7062,1.0021,2.7700,0.7633,0.0000,False,False,False,True,False,False,False,False,False,True,False
+2023_2Q,FRA-CHN,France to China,Measured,4.0000,1.5533,3.9400,0.6767,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2023_2Q,FRA-IND,France to India,Measured,2.3200,1.4850,2.8200,1.1000,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,FRA-LBN,France to Lebanon,Measured,5.3275,0.9042,5.0100,1.4433,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2023_2Q,GBR-BGR,United Kingdom to Bulgaria,Measured,5.5025,3.0000,4.8350,2.1117,0.0000,True,False,False,False,False,False,False,False,False,False,False
+2023_2Q,GBR-GHA,United Kingdom to Ghana,Measured,3.7912,4.8371,3.3000,1.8700,0.0000,False,False,False,False,False,False,True,True,False,False,False
+2023_2Q,GBR-GMB,United Kingdom to Gambia,Measured,12.4100,3.3600,9.7900,3.6400,1.0000,False,False,False,False,False,True,False,False,False,False,True
+2023_2Q,GBR-IND,United Kingdom to India,Measured,1.8488,1.3713,2.2500,1.2300,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,GBR-LBN,United Kingdom to Lebanon,Measured,5.7700,0.8175,6.2600,0.7133,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,GBR-SSD,United Kingdom to South Sudan,Measured,7.1100,0.4250,7.1050,0.3050,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,IND-BGD,India to Bangladesh,Left the survey,6.9300,3.9258,,,,True,False,False,True,True,False,False,False,False,False,False
+2023_2Q,IND-PAK,India to Pakistan,Left the survey,5.1300,1.3067,,,,False,False,False,True,True,False,False,False,False,False,False
+2023_2Q,ITA-CHN,Italy to China,Measured,4.0275,2.4792,3.9200,1.2267,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2023_2Q,ITA-EGY,Italy to Egypt,Measured,4.8688,2.3004,6.4700,4.1400,1.0000,False,False,False,True,False,False,False,False,False,False,False
+2023_2Q,ITA-IND,Italy to India,Measured,2.3887,2.1479,2.2400,1.8300,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,ITA-SRB,Italy to Serbia,Measured,7.2300,4.6925,9.1050,6.1550,1.0000,True,False,False,False,True,False,True,False,False,False,True
+2023_2Q,KEN-SSD,Kenya to South Sudan,Survey amount shrank,13.2088,9.4646,,,,False,True,False,False,False,True,True,True,False,False,True
+2023_2Q,KEN-TZA,Kenya to Tanzania,Survey amount shrank,11.0137,6.4504,,,,False,True,False,False,False,True,True,False,False,False,False
+2023_2Q,KEN-UGA,Kenya to Uganda,Survey amount shrank,9.9175,5.7108,,,,False,True,False,False,False,True,True,False,False,False,False
+2023_2Q,KWT-IND,Kuwait to India,Measured,2.5737,0.4087,2.1000,0.0867,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,NLD-GHA,Netherlands to Ghana,Measured,3.9737,3.3796,5.3600,2.0533,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2023_2Q,NLD-SUR,Netherlands to Suriname,Measured,6.3550,1.4008,10.5500,2.5633,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2023_2Q,NZL-IND,New Zealand to India,Measured,3.1450,1.4808,3.9300,1.8867,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,OMN-IND,Oman to India,Measured,3.4813,0.7787,3.2100,0.8867,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,OMN-PAK,Oman to Pakistan,Measured,2.7875,0.3825,2.8300,0.8167,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,PRT-MOZ,Portugal to Mozambique,Measured,3.3638,0.4796,2.3300,0.2167,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,QAT-BGD,Qatar to Bangladesh,Measured,3.0925,0.2783,8.2600,0.0933,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,QAT-EGY,Qatar to Egypt,Measured,4.8813,0.6213,7.0650,0.3650,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2023_2Q,QAT-IND,Qatar to India,Measured,2.8312,0.5171,3.0200,0.5000,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,QAT-PAK,Qatar to Pakistan,Measured,0.5925,0.2467,0.2600,0.1567,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,RWA-KEN,Rwanda to Kenya,Survey amount shrank,8.7300,3.2133,,,,True,True,True,False,True,True,False,True,False,False,True
+2023_2Q,SAU-BGD,Saudi Arabia to Bangladesh,Measured,6.1387,1.0071,10.0050,0.1517,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2023_2Q,SAU-IND,Saudi Arabia to India,Measured,4.1463,0.9054,3.9600,0.6500,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,SAU-YEM,Saudi Arabia to Yemen,Measured,2.3412,0.5571,2.1450,0.3583,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,SGP-IND,Singapore to India,Measured,1.6175,0.8300,1.6100,0.8800,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,SGP-PAK,Singapore to Pakistan,Measured,2.3100,0.6925,1.1650,0.0817,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,SWE-CHN,Sweden to China,Measured,3.9663,1.1096,4.3050,1.0883,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2023_2Q,SWE-IND,Sweden to India,Measured,2.9475,1.8467,4.1600,2.1633,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,SWE-LBN,Sweden to Lebanon,Measured,6.1463,1.2688,5.8100,0.9567,0.0000,False,False,False,False,True,False,False,False,True,False,False
+2023_2Q,SWE-SOM,Sweden to Somalia,Measured,9.8225,2.0008,9.2700,1.2000,0.0000,False,False,True,False,True,True,False,False,False,False,False
+2023_2Q,THA-CHN,Thailand to China,Measured,16.3438,7.4221,17.9700,10.9333,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2023_2Q,THA-IDN,Thailand to Indonesia,Measured,15.5488,10.5654,13.5800,8.9100,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2023_2Q,THA-IND,Thailand to India,Measured,13.2750,10.8467,16.6200,14.1333,1.0000,True,True,True,True,True,True,True,True,False,True,True
+2023_2Q,THA-KHM,Thailand to Cambodia,Measured,14.0450,10.4192,13.5600,11.2667,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2023_2Q,THA-LAO,Thailand to Lao PDR,Measured,15.4650,8.0642,15.5350,13.1250,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2023_2Q,THA-MMR,Thailand to Myanmar,Measured,11.4175,19.4858,15.1200,5.4800,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2023_2Q,THA-VNM,Thailand to Vietnam,Measured,13.9325,5.9400,13.5200,9.7667,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2023_2Q,TZA-KEN,Tanzania to Kenya,Survey amount shrank,23.7575,16.4475,,,,True,True,True,True,True,True,True,True,False,False,True
+2023_2Q,TZA-RWA,Tanzania to Rwanda,Survey amount shrank,11.5275,3.8725,,,,True,True,True,False,True,True,False,True,False,False,True
+2023_2Q,TZA-UGA,Tanzania to Uganda,Survey amount shrank,39.1262,21.7362,,,,True,True,True,False,True,True,True,True,False,False,True
+2023_2Q,USA-CPV,United States to Cabo Verde,Measured,7.2687,0.8846,7.3550,0.9917,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,USA-GHA,United States to Ghana,Measured,7.0050,6.5458,4.4600,2.3233,0.0000,False,False,False,False,False,False,True,True,False,False,False
+2023_2Q,USA-GUY,United States to Guyana,Measured,8.1137,1.6779,7.5750,1.4250,0.0000,False,False,False,False,False,False,False,False,False,False,True
+2023_2Q,USA-IND,United States to India,Measured,2.6500,1.9842,2.4700,1.6400,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,USA-LBN,United States to Lebanon,Measured,12.0000,6.1250,10.7500,7.5833,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2023_2Q,USA-MEX,United States to Mexico,Measured,3.2400,1.7508,3.7800,1.7167,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2023_2Q,USA-SOM,United States to Somalia,Measured,6.0000,0.3333,6.0000,0.6667,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,USA-SSD,United States to South Sudan,Measured,3.6875,0.4717,5.0000,0.8333,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2023_2Q,USA-YEM,United States to Yemen,Measured,2.6875,0.2708,2.7500,0.1000,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,ARE-BGD,United Arab Emirates to Bangladesh,Measured,10.3875,1.6125,7.0100,0.7667,0.0000,False,False,False,True,False,True,False,False,False,False,False
+2024_2Q,ARE-IND,United Arab Emirates to India,Measured,2.5900,0.8750,2.1550,1.1817,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,ARE-SDN,United Arab Emirates to Sudan,Measured,25.0700,7.3658,32.8650,9.9650,1.0000,True,True,True,False,True,True,True,True,True,False,True
+2024_2Q,AUT-BIH,Austria to Bosnia and Herzegovina,Measured,7.1512,3.1013,6.4450,1.9083,1.0000,True,True,True,False,True,False,False,False,False,False,False
+2024_2Q,AUT-HUN,Austria to Hungary,Measured,2.7650,1.6667,3.1750,1.9683,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2024_2Q,BEL-COD,Belgium to DR Congo,Measured,7.0975,3.6833,3.1350,0.8617,0.0000,True,True,True,False,False,False,True,False,False,False,False
+2024_2Q,BHR-BGD,Bahrain to Bangladesh,Measured,6.6000,2.4550,6.1200,0.3100,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2024_2Q,BHR-IND,Bahrain to India,Measured,2.6825,0.8225,2.3400,1.3600,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,CAN-CHN,Canada to China,Measured,5.6525,0.9167,5.8250,2.2417,1.0000,False,False,False,True,True,False,False,False,False,True,False
+2024_2Q,CAN-GUY,Canada to Guyana,Measured,8.1300,0.2242,6.7350,0.8583,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,CAN-IND,Canada to India,Measured,3.0775,1.7025,2.1000,0.7733,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,CAN-LBN,Canada to Lebanon,Measured,4.9712,0.4029,5.5000,1.1333,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,CHE-ALB,Switzerland to Albania,Measured,9.1750,1.7150,6.8400,0.4933,0.0000,False,False,False,False,False,True,False,False,False,False,False
+2024_2Q,CHE-KSV,Switzerland to Kosovo,Measured,7.8125,1.3900,8.1500,1.6567,1.0000,False,False,False,False,False,False,False,False,False,False,True
+2024_2Q,CIV-MLI,Côte d'Ivoire to Mali,Measured,2.1975,0.2850,3.2300,1.1533,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,CZE-VNM,Czechia to Vietnam,Measured,5.8638,2.9129,4.3500,1.5500,0.0000,False,False,True,True,True,False,False,False,False,False,False
+2024_2Q,DEU-BIH,Germany to Bosnia and Herzegovina,Measured,6.5163,2.2171,4.0250,1.4517,0.0000,True,False,False,False,False,False,False,False,False,False,False
+2024_2Q,DEU-CHN,Germany to China,Measured,8.5175,2.6700,8.5100,3.4300,1.0000,True,True,True,True,True,True,False,True,False,True,False
+2024_2Q,DEU-IND,Germany to India,Measured,5.5338,3.9796,3.2900,1.8367,0.0000,False,False,True,True,True,False,True,True,False,True,False
+2024_2Q,DEU-KGZ,Germany to Kyrgyzstan,Measured,6.6950,2.8600,7.6100,0.5700,0.0000,True,True,True,False,True,False,False,True,False,False,False
+2024_2Q,DEU-MKD,Germany to North Macedonia,Fewer than four providers,5.3213,1.3588,,,,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,DEU-NGA,Germany to Nigeria,Measured,3.2063,7.6446,1.4900,1.2933,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2024_2Q,DEU-SRB,Germany to Serbia,Measured,5.6975,3.1892,1.7800,1.0667,0.0000,True,False,True,False,True,False,False,False,False,False,False
+2024_2Q,DEU-THA,Germany to Thailand,Measured,7.9688,4.6713,4.4700,2.1167,0.0000,True,True,True,True,True,False,True,True,False,False,False
+2024_2Q,ESP-CHN,Spain to China,Measured,2.5775,0.5558,4.6600,0.5000,0.0000,False,False,False,False,False,False,False,False,True,True,False
+2024_2Q,FRA-HTI,France to Haiti,Measured,7.3475,2.4892,4.6200,0.2167,0.0000,False,True,True,False,False,False,False,False,False,False,False
+2024_2Q,FRA-IND,France to India,Measured,2.6825,1.4800,2.8500,1.4133,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,FRA-LBN,France to Lebanon,Measured,7.2313,1.5171,4.8850,0.8383,0.0000,False,False,False,False,True,False,False,True,False,False,False
+2024_2Q,FRA-MDG,France to Madagascar,Measured,6.0425,2.1917,4.1900,0.4567,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2024_2Q,GBR-BGD,United Kingdom to Bangladesh,Measured,8.2912,3.1696,4.9550,1.6983,1.0000,False,False,False,True,True,False,False,False,False,False,True
+2024_2Q,GBR-GMB,United Kingdom to Gambia,Measured,9.1750,3.1117,11.8650,3.3083,1.0000,False,True,False,False,False,True,False,False,False,False,True
+2024_2Q,GBR-IND,United Kingdom to India,Measured,1.9813,1.2979,1.5600,1.0200,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,GBR-LBN,United Kingdom to Lebanon,Measured,5.5962,0.7671,5.1100,1.0400,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,GBR-LTU,United Kingdom to Lithuania,Measured,2.4575,1.2750,1.8800,0.8167,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2024_2Q,GBR-SSD,United Kingdom to South Sudan,Measured,7.0537,0.3371,7.0600,0.7700,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,IND-NPL,India to Nepal,Measured,3.8237,3.3029,4.3700,3.8467,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2024_2Q,ITA-BGD,Italy to Bangladesh,Measured,8.9887,6.0904,5.7500,1.6300,1.0000,False,False,False,True,False,True,True,False,False,False,True
+2024_2Q,ITA-CHN,Italy to China,Measured,4.2512,1.9221,3.9600,2.0533,0.0000,False,False,False,True,False,False,False,False,False,False,False
+2024_2Q,ITA-IND,Italy to India,Measured,2.1200,1.6183,2.6100,2.3800,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,ITA-SRB,Italy to Serbia,Measured,7.9737,5.4887,11.0100,7.8033,1.0000,True,True,True,False,True,False,True,True,False,False,True
+2024_2Q,KWT-IND,Kuwait to India,Measured,2.1537,0.2346,2.3850,0.3817,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,NLD-IDN,Netherlands to Indonesia,Measured,6.4637,2.9437,3.8600,1.2167,0.0000,False,False,False,True,True,False,False,False,False,False,False
+2024_2Q,NLD-SUR,Netherlands to Suriname,Measured,9.4688,2.0263,8.1800,3.2500,1.0000,True,False,False,False,False,True,False,False,True,False,True
+2024_2Q,NZL-FJI,New Zealand to Fiji,Measured,4.4625,2.3300,4.2900,1.8733,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2024_2Q,NZL-IND,New Zealand to India,Measured,3.8950,1.8417,3.3600,2.4167,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,NZL-VUT,New Zealand to Vanuatu,Measured,9.4350,3.3192,8.4800,1.2700,0.0000,True,True,True,False,False,True,True,False,False,False,True
+2024_2Q,OMN-BGD,Oman to Bangladesh,Measured,8.2400,0.3658,8.2200,0.5067,0.0000,False,False,False,False,False,False,False,False,False,False,True
+2024_2Q,OMN-IND,Oman to India,Measured,3.2350,0.8417,3.4600,0.8400,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,OMN-PAK,Oman to Pakistan,Measured,2.7975,0.8267,3.6750,0.9117,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,PRT-MOZ,Portugal to Mozambique,Measured,2.3575,0.2842,2.6050,0.2683,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,QAT-BGD,Qatar to Bangladesh,Measured,5.8788,0.3187,7.1450,0.1417,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,QAT-EGY,Qatar to Egypt,Measured,5.9575,0.6542,6.1800,1.2167,0.0000,False,False,False,True,False,False,False,False,True,False,False
+2024_2Q,QAT-IND,Qatar to India,Measured,3.0675,0.6775,2.9800,0.7733,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,QAT-PAK,Qatar to Pakistan,Measured,0.8325,0.2742,0.4500,0.2567,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,SAU-BGD,Saudi Arabia to Bangladesh,Measured,11.8075,1.1400,8.6600,1.0033,0.0000,False,False,False,True,True,True,False,False,False,False,True
+2024_2Q,SAU-IND,Saudi Arabia to India,Measured,3.9300,0.5217,4.0700,0.6633,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,SAU-YEM,Saudi Arabia to Yemen,Measured,2.2462,0.4588,2.3500,0.0167,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,SGP-BGD,Singapore to Bangladesh,Measured,9.8725,4.1025,5.9450,1.4583,1.0000,False,True,False,True,False,True,True,False,False,False,False
+2024_2Q,SGP-IND,Singapore to India,Measured,1.5263,0.8454,1.9000,1.2800,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,SGP-MYS,Singapore to Malaysia,Measured,3.9900,3.3183,4.3700,3.5967,0.0000,False,False,False,False,False,False,True,False,False,False,False
+2024_2Q,SGP-PAK,Singapore to Pakistan,Measured,1.7563,0.3504,1.4400,0.0600,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,SWE-IND,Sweden to India,Measured,3.3850,1.9092,2.9200,1.5167,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,SWE-LBN,Sweden to Lebanon,Fewer than four providers,5.8425,0.9675,,,,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,SWE-SOM,Sweden to Somalia,Fewer than four providers,9.2138,1.8329,,,,True,False,True,False,True,True,False,False,False,False,True
+2024_2Q,THA-CHN,Thailand to China,Measured,17.6550,11.5700,17.8800,11.1733,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2024_2Q,THA-IDN,Thailand to Indonesia,Measured,13.8487,9.4454,15.7550,9.5483,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2024_2Q,THA-IND,Thailand to India,Measured,14.4375,12.0583,16.0600,13.8500,1.0000,True,True,True,True,True,True,True,True,False,True,True
+2024_2Q,THA-KHM,Thailand to Cambodia,Measured,13.8400,11.2975,14.0800,11.3933,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2024_2Q,THA-LAO,Thailand to Lao PDR,Measured,15.3575,11.2858,15.5200,12.4767,1.0000,True,True,True,False,False,True,True,True,False,False,True
+2024_2Q,THA-MMR,Thailand to Myanmar,Measured,13.4437,9.8163,14.0800,14.0467,1.0000,True,True,False,False,False,True,True,True,False,False,True
+2024_2Q,THA-VNM,Thailand to Vietnam,Measured,14.0500,8.7650,14.0800,10.1567,1.0000,True,True,True,True,True,True,True,True,False,False,True
+2024_2Q,USA-BGD,United States to Bangladesh,Measured,10.8888,4.9787,7.4600,1.8733,1.0000,False,True,False,True,False,True,True,False,False,False,True
+2024_2Q,USA-CHN,United States to China,Measured,3.4825,0.8992,2.8300,0.7167,0.0000,False,False,False,False,False,False,False,True,False,False,False
+2024_2Q,USA-CPV,United States to Cabo Verde,Measured,7.4188,0.9996,4.6550,0.1450,0.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,USA-IND,United States to India,Measured,2.4900,1.6317,1.4900,1.2767,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,USA-LBN,United States to Lebanon,Measured,10.7500,7.5833,4.0000,1.1667,0.0000,True,True,True,True,True,True,True,True,False,False,True
+2024_2Q,USA-MEX,United States to Mexico,Measured,3.6800,1.4750,3.8700,4.3433,0.0000,False,False,False,False,False,False,False,False,False,True,False
+2024_2Q,USA-SSD,United States to South Sudan,Measured,4.0275,0.4817,5.0000,1.3333,1.0000,False,False,False,False,False,False,False,False,True,False,False
+2024_2Q,USA-YEM,United States to Yemen,Measured,2.6250,0.0458,2.2500,0.0833,0.0000,False,False,False,False,False,False,False,False,True,False,False

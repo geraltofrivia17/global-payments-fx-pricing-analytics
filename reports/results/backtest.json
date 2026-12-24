@@ -1,0 +1,1677 @@
+{
+  "protocol": "docs/backtest_protocol.md",
+  "top": 20,
+  "starting_points": [
+    {
+      "origin": "2015_2Q",
+      "period": "development",
+      "eligible": 182,
+      "chance": 0.20114942528735633,
+      "headline": 0.6470588235294118,
+      "rival": 0.8235294117647058,
+      "equal_weights": 0.5294117647058824,
+      "gap_alone": 0.7,
+      "distinct_picks_shared": 14
+    },
+    {
+      "origin": "2016_2Q",
+      "period": "development",
+      "eligible": 180,
+      "chance": 0.1875,
+      "headline": 0.6842105263157895,
+      "rival": 0.7368421052631579,
+      "equal_weights": 0.55,
+      "gap_alone": 0.5789473684210527,
+      "distinct_picks_shared": 13
+    },
+    {
+      "origin": "2017_2Q",
+      "period": "development",
+      "eligible": 286,
+      "chance": 0.17857142857142858,
+      "headline": 0.5789473684210527,
+      "rival": 0.8421052631578947,
+      "equal_weights": 0.5263157894736842,
+      "gap_alone": 0.8,
+      "distinct_picks_shared": 11
+    },
+    {
+      "origin": "2018_2Q",
+      "period": "development",
+      "eligible": 291,
+      "chance": 0.1916376306620209,
+      "headline": 0.75,
+      "rival": 0.8333333333333334,
+      "equal_weights": 0.65,
+      "gap_alone": 0.8947368421052632,
+      "distinct_picks_shared": 9
+    },
+    {
+      "origin": "2019_2Q",
+      "period": "development",
+      "eligible": 295,
+      "chance": 0.1962962962962963,
+      "headline": 0.8333333333333334,
+      "rival": 0.875,
+      "equal_weights": 0.7777777777777778,
+      "gap_alone": 0.7058823529411765,
+      "distinct_picks_shared": 13
+    },
+    {
+      "origin": "2020_2Q",
+      "period": "development",
+      "eligible": 287,
+      "chance": 0.18382352941176472,
+      "headline": 0.7894736842105263,
+      "rival": 0.8421052631578947,
+      "equal_weights": 0.6842105263157895,
+      "gap_alone": 0.8,
+      "distinct_picks_shared": 9
+    },
+    {
+      "origin": "2021_2Q",
+      "period": "development",
+      "eligible": 281,
+      "chance": 0.18382352941176472,
+      "headline": 0.8421052631578947,
+      "rival": 0.7894736842105263,
+      "equal_weights": 0.65,
+      "gap_alone": 0.8947368421052632,
+      "distinct_picks_shared": 10
+    },
+    {
+      "origin": "2022_2Q",
+      "period": "holdout",
+      "eligible": 283,
+      "chance": 0.183206106870229,
+      "headline": 0.875,
+      "rival": 0.9444444444444444,
+      "equal_weights": 0.6875,
+      "gap_alone": 0.7368421052631579,
+      "distinct_picks_shared": 14
+    },
+    {
+      "origin": "2023_2Q",
+      "period": "holdout",
+      "eligible": 265,
+      "chance": 0.1626984126984127,
+      "headline": 0.875,
+      "rival": 0.8461538461538461,
+      "equal_weights": 0.7857142857142857,
+      "gap_alone": 0.8,
+      "distinct_picks_shared": 14
+    },
+    {
+      "origin": "2024_2Q",
+      "period": "holdout",
+      "eligible": 255,
+      "chance": 0.156,
+      "headline": 0.5263157894736842,
+      "rival": 0.7368421052631579,
+      "equal_weights": 0.5263157894736842,
+      "gap_alone": 0.6,
+      "distinct_picks_shared": 11
+    }
+  ],
+  "yearly": [
+    {
+      "rule": "Competitive pricing",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 12
+    },
+    {
+      "rule": "Competitive pricing",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 14
+    },
+    {
+      "rule": "Competitive pricing",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 9
+    },
+    {
+      "rule": "Competitive pricing",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 13
+    },
+    {
+      "rule": "Competitive pricing",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 15
+    },
+    {
+      "rule": "Competitive pricing",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 12
+    },
+    {
+      "rule": "Competitive pricing",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 17
+    },
+    {
+      "rule": "Competitive pricing",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 17,
+      "still_open": 14
+    },
+    {
+      "rule": "Competitive pricing",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 15,
+      "still_open": 14
+    },
+    {
+      "rule": "Competitive pricing",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 19,
+      "still_open": 12
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 15
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 14
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 15
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 16
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 16
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 16
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 18
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 18,
+      "still_open": 16
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 13,
+      "still_open": 13
+    },
+    {
+      "rule": "Customer affordability",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 20,
+      "still_open": 14
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 17,
+      "still_open": 11
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 13
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 11
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 15
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 15
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 15
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 16
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 16,
+      "still_open": 14
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 16,
+      "still_open": 14
+    },
+    {
+      "rule": "Evidence-led",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 19,
+      "still_open": 10
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 8
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 10
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 8
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 12
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 17,
+      "still_open": 10
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 11
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 9
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 15,
+      "still_open": 6
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 17,
+      "still_open": 9
+    },
+    {
+      "rule": "Market expansion",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 20,
+      "still_open": 10
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 17,
+      "still_open": 9
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 11
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 10
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 13
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 14
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 13
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 13
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 16,
+      "still_open": 11
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 14,
+      "still_open": 11
+    },
+    {
+      "rule": "Equal weights",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 19,
+      "still_open": 10
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 17,
+      "still_open": 14
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 14
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 16
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 15
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 16,
+      "still_open": 14
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 16
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 15
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 18,
+      "still_open": 17
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 13,
+      "still_open": 11
+    },
+    {
+      "rule": "Cost alone",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 19,
+      "still_open": 14
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 14
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 11
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 16
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 17
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 17,
+      "still_open": 12
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 16
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 17
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 19,
+      "still_open": 14
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 15,
+      "still_open": 12
+    },
+    {
+      "rule": "Customer gap alone",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 20,
+      "still_open": 12
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 10
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 11
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 10
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 6
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 8
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 12
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 15
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 18,
+      "still_open": 12
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 15,
+      "still_open": 10
+    },
+    {
+      "rule": "Price spread alone",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 20,
+      "still_open": 10
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 14,
+      "still_open": 3
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 6
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 2
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 1
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 16,
+      "still_open": 1
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 13,
+      "still_open": 2
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 17,
+      "still_open": 4
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 15,
+      "still_open": 2
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 20,
+      "still_open": 1
+    },
+    {
+      "rule": "Fewest providers alone",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 18,
+      "still_open": 3
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 3
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 6
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 3
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 1
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 1
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 3
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 3
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 18,
+      "still_open": 2
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 20,
+      "still_open": 2
+    },
+    {
+      "rule": "Market size alone",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 20,
+      "still_open": 3
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 18,
+      "still_open": 14
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 14
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 20,
+      "still_open": 17
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 18
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 15,
+      "still_open": 13
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 16
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 19,
+      "still_open": 17
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 18,
+      "still_open": 17
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 15,
+      "still_open": 13
+    },
+    {
+      "rule": "Latest survey's cost",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 19,
+      "still_open": 15
+    },
+    {
+      "rule": "Chance",
+      "origin": "2015_2Q",
+      "held_back": false,
+      "measured": 174,
+      "still_open": 35
+    },
+    {
+      "rule": "Chance",
+      "origin": "2016_2Q",
+      "held_back": false,
+      "measured": 176,
+      "still_open": 33
+    },
+    {
+      "rule": "Chance",
+      "origin": "2017_2Q",
+      "held_back": false,
+      "measured": 280,
+      "still_open": 50
+    },
+    {
+      "rule": "Chance",
+      "origin": "2018_2Q",
+      "held_back": false,
+      "measured": 287,
+      "still_open": 55
+    },
+    {
+      "rule": "Chance",
+      "origin": "2019_2Q",
+      "held_back": false,
+      "measured": 270,
+      "still_open": 53
+    },
+    {
+      "rule": "Chance",
+      "origin": "2020_2Q",
+      "held_back": false,
+      "measured": 272,
+      "still_open": 50
+    },
+    {
+      "rule": "Chance",
+      "origin": "2021_2Q",
+      "held_back": false,
+      "measured": 272,
+      "still_open": 50
+    },
+    {
+      "rule": "Chance",
+      "origin": "2022_2Q",
+      "held_back": true,
+      "measured": 262,
+      "still_open": 48
+    },
+    {
+      "rule": "Chance",
+      "origin": "2023_2Q",
+      "held_back": true,
+      "measured": 252,
+      "still_open": 41
+    },
+    {
+      "rule": "Chance",
+      "origin": "2024_2Q",
+      "held_back": true,
+      "measured": 250,
+      "still_open": 39
+    }
+  ],
+  "attrition": {
+    "Measured": 2495,
+    "Survey amount shrank": 47,
+    "Fewer than four providers": 38,
+    "Distorted rate": 23,
+    "Left the survey": 2
+  },
+  "results": {
+    "all": [
+      {
+        "rule": "Latest survey's cost",
+        "picks": 200,
+        "picks_measured": 181,
+        "picks_open": 154,
+        "hit_rate": 0.850828729281768,
+        "hit_rate_if_missing_failed": 0.77,
+        "hit_rate_if_missing_succeeded": 0.865,
+        "hit_rate_two_years": 0.7870967741935484,
+        "cost_premium_pts": 7.721947513812156,
+        "gap_premium_pts": 4.455405156537753,
+        "three_cheapest_still_expensive": 0.7182320441988951,
+        "rank_correlation": 0.802212216885717
+      },
+      {
+        "rule": "Customer affordability",
+        "picks": 200,
+        "picks_measured": 184,
+        "picks_open": 153,
+        "hit_rate": 0.8315217391304348,
+        "hit_rate_if_missing_failed": 0.765,
+        "hit_rate_if_missing_succeeded": 0.845,
+        "hit_rate_two_years": 0.8141025641025641,
+        "cost_premium_pts": 7.176861413043478,
+        "gap_premium_pts": 4.446073369565218,
+        "three_cheapest_still_expensive": 0.6358695652173914,
+        "rank_correlation": 0.770691472769432
+      },
+      {
+        "rule": "Cost alone",
+        "picks": 200,
+        "picks_measured": 177,
+        "picks_open": 146,
+        "hit_rate": 0.8248587570621468,
+        "hit_rate_if_missing_failed": 0.73,
+        "hit_rate_if_missing_succeeded": 0.845,
+        "hit_rate_two_years": 0.8053691275167785,
+        "cost_premium_pts": 7.67183615819209,
+        "gap_premium_pts": 4.364425612052731,
+        "three_cheapest_still_expensive": 0.7457627118644068,
+        "rank_correlation": 0.8297496908417132
+      },
+      {
+        "rule": "Customer gap alone",
+        "picks": 200,
+        "picks_measured": 188,
+        "picks_open": 141,
+        "hit_rate": 0.75,
+        "hit_rate_if_missing_failed": 0.705,
+        "hit_rate_if_missing_succeeded": 0.765,
+        "hit_rate_two_years": 0.7261146496815286,
+        "cost_premium_pts": 6.140877659574468,
+        "gap_premium_pts": 4.5722739361702125,
+        "three_cheapest_still_expensive": 0.43617021276595747,
+        "rank_correlation": 0.4109563711691795
+      },
+      {
+        "rule": "Evidence-led",
+        "picks": 200,
+        "picks_measured": 182,
+        "picks_open": 134,
+        "hit_rate": 0.7362637362637363,
+        "hit_rate_if_missing_failed": 0.67,
+        "hit_rate_if_missing_succeeded": 0.76,
+        "hit_rate_two_years": 0.6903225806451613,
+        "cost_premium_pts": 6.376717032967033,
+        "gap_premium_pts": 3.9565979853479853,
+        "three_cheapest_still_expensive": 0.5769230769230769,
+        "rank_correlation": 0.7358372486425399
+      },
+      {
+        "rule": "Competitive pricing",
+        "picks": 200,
+        "picks_measured": 185,
+        "picks_open": 132,
+        "hit_rate": 0.7135135135135136,
+        "hit_rate_if_missing_failed": 0.66,
+        "hit_rate_if_missing_succeeded": 0.735,
+        "hit_rate_two_years": 0.6942675159235668,
+        "cost_premium_pts": 6.287783783783784,
+        "gap_premium_pts": 3.7497432432432425,
+        "three_cheapest_still_expensive": 0.5891891891891892,
+        "rank_correlation": 0.6830910749591012
+      },
+      {
+        "rule": "Equal weights",
+        "picks": 200,
+        "picks_measured": 182,
+        "picks_open": 115,
+        "hit_rate": 0.6318681318681318,
+        "hit_rate_if_missing_failed": 0.575,
+        "hit_rate_if_missing_succeeded": 0.665,
+        "hit_rate_two_years": 0.5723684210526315,
+        "cost_premium_pts": 5.256607142857142,
+        "gap_premium_pts": 2.924304029304029,
+        "three_cheapest_still_expensive": 0.5604395604395604,
+        "rank_correlation": 0.6894169120424649
+      },
+      {
+        "rule": "Price spread alone",
+        "picks": 200,
+        "picks_measured": 189,
+        "picks_open": 104,
+        "hit_rate": 0.5502645502645502,
+        "hit_rate_if_missing_failed": 0.52,
+        "hit_rate_if_missing_succeeded": 0.575,
+        "hit_rate_two_years": 0.51875,
+        "cost_premium_pts": 4.537341269841269,
+        "gap_premium_pts": 3.3133597883597883,
+        "three_cheapest_still_expensive": 0.4126984126984127,
+        "rank_correlation": 0.3795308419372754
+      },
+      {
+        "rule": "Market expansion",
+        "picks": 200,
+        "picks_measured": 186,
+        "picks_open": 93,
+        "hit_rate": 0.5,
+        "hit_rate_if_missing_failed": 0.465,
+        "hit_rate_if_missing_succeeded": 0.535,
+        "hit_rate_two_years": 0.46835443037974683,
+        "cost_premium_pts": 3.6210483870967747,
+        "gap_premium_pts": 2.0188754480286737,
+        "three_cheapest_still_expensive": 0.4731182795698925,
+        "rank_correlation": 0.4042466142953092
+      },
+      {
+        "rule": "Chance",
+        "hit_rate": 0.18196392785571142,
+        "picks_measured": 2495
+      },
+      {
+        "rule": "Fewest providers alone",
+        "picks": 200,
+        "picks_measured": 171,
+        "picks_open": 25,
+        "hit_rate": 0.14619883040935672,
+        "hit_rate_if_missing_failed": 0.125,
+        "hit_rate_if_missing_succeeded": 0.27,
+        "hit_rate_two_years": 0.16778523489932887,
+        "cost_premium_pts": 1.6097660818713448,
+        "gap_premium_pts": -0.5594834307992205,
+        "three_cheapest_still_expensive": 0.6257309941520468,
+        "rank_correlation": 0.21004473285672942
+      },
+      {
+        "rule": "Market size alone",
+        "picks": 200,
+        "picks_measured": 195,
+        "picks_open": 27,
+        "hit_rate": 0.13846153846153847,
+        "hit_rate_if_missing_failed": 0.135,
+        "hit_rate_if_missing_succeeded": 0.16,
+        "hit_rate_two_years": 0.1286549707602339,
+        "cost_premium_pts": -0.08425641025641027,
+        "gap_premium_pts": 0.5564529914529913,
+        "three_cheapest_still_expensive": 0.11794871794871795,
+        "rank_correlation": -0.36747310951449663
+      }
+    ],
+    "development": [
+      {
+        "rule": "Latest survey's cost",
+        "picks": 140,
+        "picks_measured": 129,
+        "picks_open": 109,
+        "hit_rate": 0.8449612403100775,
+        "hit_rate_if_missing_failed": 0.7785714285714286,
+        "hit_rate_if_missing_succeeded": 0.8571428571428571,
+        "hit_rate_two_years": 0.78125,
+        "cost_premium_pts": 7.170872093023256,
+        "gap_premium_pts": 4.069295865633074,
+        "three_cheapest_still_expensive": 0.7054263565891473,
+        "rank_correlation": 0.8172510877822291
+      },
+      {
+        "rule": "Customer affordability",
+        "picks": 140,
+        "picks_measured": 133,
+        "picks_open": 110,
+        "hit_rate": 0.8270676691729323,
+        "hit_rate_if_missing_failed": 0.7857142857142857,
+        "hit_rate_if_missing_succeeded": 0.8357142857142857,
+        "hit_rate_two_years": 0.823076923076923,
+        "cost_premium_pts": 6.703421052631579,
+        "gap_premium_pts": 4.092832080200501,
+        "three_cheapest_still_expensive": 0.6090225563909775,
+        "rank_correlation": 0.7822461745797229
+      },
+      {
+        "rule": "Cost alone",
+        "picks": 140,
+        "picks_measured": 127,
+        "picks_open": 104,
+        "hit_rate": 0.8188976377952756,
+        "hit_rate_if_missing_failed": 0.7428571428571429,
+        "hit_rate_if_missing_succeeded": 0.8357142857142857,
+        "hit_rate_two_years": 0.816,
+        "cost_premium_pts": 7.258661417322835,
+        "gap_premium_pts": 4.016738845144356,
+        "three_cheapest_still_expensive": 0.7401574803149606,
+        "rank_correlation": 0.8367300626630361
+      },
+      {
+        "rule": "Customer gap alone",
+        "picks": 140,
+        "picks_measured": 134,
+        "picks_open": 103,
+        "hit_rate": 0.7686567164179104,
+        "hit_rate_if_missing_failed": 0.7357142857142858,
+        "hit_rate_if_missing_succeeded": 0.7785714285714286,
+        "hit_rate_two_years": 0.7559055118110236,
+        "cost_premium_pts": 5.72080223880597,
+        "gap_premium_pts": 4.228731343283581,
+        "three_cheapest_still_expensive": 0.417910447761194,
+        "rank_correlation": 0.4474235136036286
+      },
+      {
+        "rule": "Evidence-led",
+        "picks": 140,
+        "picks_measured": 131,
+        "picks_open": 96,
+        "hit_rate": 0.732824427480916,
+        "hit_rate_if_missing_failed": 0.6857142857142857,
+        "hit_rate_if_missing_succeeded": 0.75,
+        "hit_rate_two_years": 0.6850393700787402,
+        "cost_premium_pts": 5.809885496183206,
+        "gap_premium_pts": 3.5508969465648854,
+        "three_cheapest_still_expensive": 0.549618320610687,
+        "rank_correlation": 0.7476737806386521
+      },
+      {
+        "rule": "Competitive pricing",
+        "picks": 140,
+        "picks_measured": 134,
+        "picks_open": 92,
+        "hit_rate": 0.6865671641791045,
+        "hit_rate_if_missing_failed": 0.6571428571428571,
+        "hit_rate_if_missing_succeeded": 0.7,
+        "hit_rate_two_years": 0.671875,
+        "cost_premium_pts": 5.6053731343283575,
+        "gap_premium_pts": 3.1697263681592034,
+        "three_cheapest_still_expensive": 0.5671641791044776,
+        "rank_correlation": 0.7023358805525949
+      },
+      {
+        "rule": "Equal weights",
+        "picks": 140,
+        "picks_measured": 133,
+        "picks_open": 83,
+        "hit_rate": 0.6240601503759399,
+        "hit_rate_if_missing_failed": 0.5928571428571429,
+        "hit_rate_if_missing_succeeded": 0.6428571428571429,
+        "hit_rate_two_years": 0.5546875,
+        "cost_premium_pts": 4.6723684210526315,
+        "gap_premium_pts": 2.528471177944862,
+        "three_cheapest_still_expensive": 0.5037593984962406,
+        "rank_correlation": 0.6930586873968588
+      },
+      {
+        "rule": "Price spread alone",
+        "picks": 140,
+        "picks_measured": 136,
+        "picks_open": 72,
+        "hit_rate": 0.5294117647058824,
+        "hit_rate_if_missing_failed": 0.5142857142857142,
+        "hit_rate_if_missing_succeeded": 0.5428571428571428,
+        "hit_rate_two_years": 0.5076923076923077,
+        "cost_premium_pts": 3.561360294117647,
+        "gap_premium_pts": 2.686856617647058,
+        "three_cheapest_still_expensive": 0.36764705882352944,
+        "rank_correlation": 0.39594749581601996
+      },
+      {
+        "rule": "Market expansion",
+        "picks": 140,
+        "picks_measured": 134,
+        "picks_open": 68,
+        "hit_rate": 0.5074626865671642,
+        "hit_rate_if_missing_failed": 0.4857142857142857,
+        "hit_rate_if_missing_succeeded": 0.5285714285714286,
+        "hit_rate_two_years": 0.46875,
+        "cost_premium_pts": 3.435652985074627,
+        "gap_premium_pts": 1.8434079601990045,
+        "three_cheapest_still_expensive": 0.44776119402985076,
+        "rank_correlation": 0.41743956331200904
+      },
+      {
+        "rule": "Chance",
+        "hit_rate": 0.18833044482957828,
+        "picks_measured": 1731
+      },
+      {
+        "rule": "Fewest providers alone",
+        "picks": 140,
+        "picks_measured": 118,
+        "picks_open": 19,
+        "hit_rate": 0.16101694915254236,
+        "hit_rate_if_missing_failed": 0.1357142857142857,
+        "hit_rate_if_missing_succeeded": 0.29285714285714287,
+        "hit_rate_two_years": 0.1794871794871795,
+        "cost_premium_pts": 1.5588135593220338,
+        "gap_premium_pts": -0.6148305084745763,
+        "three_cheapest_still_expensive": 0.6440677966101694,
+        "rank_correlation": 0.21358955688094822
+      },
+      {
+        "rule": "Market size alone",
+        "picks": 140,
+        "picks_measured": 137,
+        "picks_open": 20,
+        "hit_rate": 0.145985401459854,
+        "hit_rate_if_missing_failed": 0.14285714285714285,
+        "hit_rate_if_missing_succeeded": 0.16428571428571428,
+        "hit_rate_two_years": 0.12781954887218044,
+        "cost_premium_pts": -0.13127737226277378,
+        "gap_premium_pts": 0.5561800486618004,
+        "three_cheapest_still_expensive": 0.10948905109489052,
+        "rank_correlation": -0.3711841203315921
+      }
+    ],
+    "holdout": [
+      {
+        "rule": "Latest survey's cost",
+        "picks": 60,
+        "picks_measured": 52,
+        "picks_open": 45,
+        "hit_rate": 0.8653846153846154,
+        "hit_rate_if_missing_failed": 0.75,
+        "hit_rate_if_missing_succeeded": 0.8833333333333333,
+        "hit_rate_two_years": 0.8148148148148148,
+        "cost_premium_pts": 9.089038461538461,
+        "gap_premium_pts": 5.413253205128204,
+        "three_cheapest_still_expensive": 0.75,
+        "rank_correlation": 0.7671215181271887
+      },
+      {
+        "rule": "Customer affordability",
+        "picks": 60,
+        "picks_measured": 51,
+        "picks_open": 43,
+        "hit_rate": 0.8431372549019608,
+        "hit_rate_if_missing_failed": 0.7166666666666667,
+        "hit_rate_if_missing_succeeded": 0.8666666666666667,
+        "hit_rate_two_years": 0.7692307692307693,
+        "cost_premium_pts": 8.411519607843136,
+        "gap_premium_pts": 5.367271241830065,
+        "three_cheapest_still_expensive": 0.7058823529411765,
+        "rank_correlation": 0.7437305018787533
+      },
+      {
+        "rule": "Cost alone",
+        "picks": 60,
+        "picks_measured": 50,
+        "picks_open": 42,
+        "hit_rate": 0.84,
+        "hit_rate_if_missing_failed": 0.7,
+        "hit_rate_if_missing_succeeded": 0.8666666666666667,
+        "hit_rate_two_years": 0.75,
+        "cost_premium_pts": 8.7213,
+        "gap_premium_pts": 5.247550000000001,
+        "three_cheapest_still_expensive": 0.76,
+        "rank_correlation": 0.8134621565919594
+      },
+      {
+        "rule": "Competitive pricing",
+        "picks": 60,
+        "picks_measured": 51,
+        "picks_open": 40,
+        "hit_rate": 0.7843137254901961,
+        "hit_rate_if_missing_failed": 0.6666666666666666,
+        "hit_rate_if_missing_succeeded": 0.8166666666666667,
+        "hit_rate_two_years": 0.7931034482758621,
+        "cost_premium_pts": 8.08078431372549,
+        "gap_premium_pts": 5.273709150326797,
+        "three_cheapest_still_expensive": 0.6470588235294118,
+        "rank_correlation": 0.6381865285742822
+      },
+      {
+        "rule": "Evidence-led",
+        "picks": 60,
+        "picks_measured": 51,
+        "picks_open": 38,
+        "hit_rate": 0.7450980392156863,
+        "hit_rate_if_missing_failed": 0.6333333333333333,
+        "hit_rate_if_missing_succeeded": 0.7833333333333333,
+        "hit_rate_two_years": 0.7142857142857143,
+        "cost_premium_pts": 7.832696078431372,
+        "gap_premium_pts": 4.9986928104575155,
+        "three_cheapest_still_expensive": 0.6470588235294118,
+        "rank_correlation": 0.7082186739849442
+      },
+      {
+        "rule": "Customer gap alone",
+        "picks": 60,
+        "picks_measured": 54,
+        "picks_open": 38,
+        "hit_rate": 0.7037037037037037,
+        "hit_rate_if_missing_failed": 0.6333333333333333,
+        "hit_rate_if_missing_succeeded": 0.7333333333333333,
+        "hit_rate_two_years": 0.6,
+        "cost_premium_pts": 7.1832870370370365,
+        "gap_premium_pts": 5.424768518518518,
+        "three_cheapest_still_expensive": 0.48148148148148145,
+        "rank_correlation": 0.32586637215546493
+      },
+      {
+        "rule": "Equal weights",
+        "picks": 60,
+        "picks_measured": 49,
+        "picks_open": 32,
+        "hit_rate": 0.6530612244897959,
+        "hit_rate_if_missing_failed": 0.5333333333333333,
+        "hit_rate_if_missing_succeeded": 0.7166666666666667,
+        "hit_rate_two_years": 0.6666666666666666,
+        "cost_premium_pts": 6.842397959183674,
+        "gap_premium_pts": 3.9987074829931966,
+        "three_cheapest_still_expensive": 0.7142857142857143,
+        "rank_correlation": 0.6809194362155457
+      },
+      {
+        "rule": "Price spread alone",
+        "picks": 60,
+        "picks_measured": 53,
+        "picks_open": 32,
+        "hit_rate": 0.6037735849056604,
+        "hit_rate_if_missing_failed": 0.5333333333333333,
+        "hit_rate_if_missing_succeeded": 0.65,
+        "hit_rate_two_years": 0.5666666666666667,
+        "cost_premium_pts": 7.0417452830188685,
+        "gap_premium_pts": 4.9209905660377355,
+        "three_cheapest_still_expensive": 0.5283018867924528,
+        "rank_correlation": 0.34122531622020474
+      },
+      {
+        "rule": "Market expansion",
+        "picks": 60,
+        "picks_measured": 52,
+        "picks_open": 25,
+        "hit_rate": 0.4807692307692308,
+        "hit_rate_if_missing_failed": 0.4166666666666667,
+        "hit_rate_if_missing_succeeded": 0.55,
+        "hit_rate_two_years": 0.4666666666666667,
+        "cost_premium_pts": 4.098798076923077,
+        "gap_premium_pts": 2.4710416666666664,
+        "three_cheapest_still_expensive": 0.5384615384615384,
+        "rank_correlation": 0.3734630665896764
+      },
+      {
+        "rule": "Chance",
+        "hit_rate": 0.16753926701570682,
+        "picks_measured": 764
+      },
+      {
+        "rule": "Market size alone",
+        "picks": 60,
+        "picks_measured": 58,
+        "picks_open": 7,
+        "hit_rate": 0.1206896551724138,
+        "hit_rate_if_missing_failed": 0.11666666666666667,
+        "hit_rate_if_missing_succeeded": 0.15,
+        "hit_rate_two_years": 0.13157894736842105,
+        "cost_premium_pts": 0.026810344827586492,
+        "gap_premium_pts": 0.5570977011494251,
+        "three_cheapest_still_expensive": 0.13793103448275862,
+        "rank_correlation": -0.35881408427460704
+      },
+      {
+        "rule": "Fewest providers alone",
+        "picks": 60,
+        "picks_measured": 53,
+        "picks_open": 6,
+        "hit_rate": 0.11320754716981132,
+        "hit_rate_if_missing_failed": 0.1,
+        "hit_rate_if_missing_succeeded": 0.21666666666666667,
+        "hit_rate_two_years": 0.125,
+        "cost_premium_pts": 1.7232075471698116,
+        "gap_premium_pts": -0.4362578616352202,
+        "three_cheapest_still_expensive": 0.5849056603773585,
+        "rank_correlation": 0.20177347680021898
+      }
+    ]
+  },
+  "headline_minus_others": {
+    "Competitive pricing": {
+      "difference": 0.02275022275022276,
+      "ci95": [
+        -0.02492018070641214,
+        0.07196205277440525
+      ]
+    },
+    "Customer affordability": {
+      "difference": -0.0952580028666985,
+      "ci95": [
+        -0.15443002644382706,
+        -0.04500924345561346
+      ]
+    },
+    "Market expansion": {
+      "difference": 0.2362637362637363,
+      "ci95": [
+        0.1317487918304222,
+        0.3491230341952937
+      ]
+    },
+    "Equal weights": {
+      "difference": 0.10439560439560447,
+      "ci95": [
+        0.036802708875894784,
+        0.18011880428734808
+      ]
+    },
+    "Cost alone": {
+      "difference": -0.08859502079841053,
+      "ci95": [
+        -0.16540215782571652,
+        -0.018851605040068043
+      ]
+    },
+    "Customer gap alone": {
+      "difference": -0.013736263736263687,
+      "ci95": [
+        -0.09833108398888936,
+        0.07446178353314827
+      ]
+    },
+    "Price spread alone": {
+      "difference": 0.18599918599918608,
+      "ci95": [
+        0.08008484510267275,
+        0.28556212956993093
+      ]
+    },
+    "Fewest providers alone": {
+      "difference": 0.5900649058543797,
+      "ci95": [
+        0.48216693164109403,
+        0.6880715694624762
+      ]
+    },
+    "Market size alone": {
+      "difference": 0.5978021978021979,
+      "ci95": [
+        0.4650750676476663,
+        0.7168694146034751
+      ]
+    },
+    "Latest survey's cost": {
+      "difference": -0.11456499301803169,
+      "ci95": [
+        -0.19221773436371517,
+        -0.0419315456611823
+      ]
+    }
+  },
+  "against_cost_alone": [
+    {
+      "rule": "Customer affordability",
+      "difference": 0.00666298206828797,
+      "ci95": [
+        -0.05091349083769591,
+        0.0643329815139307
+      ],
+      "picks_in_common": 152,
+      "if_missing_failed": {
+        "difference": 0.03500000000000003,
+        "ci95": [
+          -0.01811224760528246,
+          0.08965026570890217
+        ]
+      },
+      "if_missing_succeeded": {
+        "difference": 0.0,
+        "ci95": [
+          -0.05285272532921655,
+          0.05208180690007116
+        ]
+      }
+    },
+    {
+      "rule": "Latest survey's cost",
+      "difference": 0.025969972219621162,
+      "ci95": [
+        -0.021318545845971832,
+        0.07478098166365255
+      ],
+      "picks_in_common": 156,
+      "if_missing_failed": {
+        "difference": 0.040000000000000036,
+        "ci95": [
+          -0.005845290922651514,
+          0.09143523689425317
+        ]
+      },
+      "if_missing_succeeded": {
+        "difference": 0.020000000000000018,
+        "ci95": [
+          -0.02187138210485686,
+          0.06378575812542314
+        ]
+      }
+    },
+    {
+      "rule": "Evidence-led",
+      "difference": -0.08859502079841053,
+      "ci95": [
+        -0.16540215782571652,
+        -0.018851605040068043
+      ],
+      "picks_in_common": 118,
+      "if_missing_failed": {
+        "difference": -0.05999999999999994,
+        "ci95": [
+          -0.12716903271051946,
+          0.002371382002858332
+        ]
+      },
+      "if_missing_succeeded": {
+        "difference": -0.08499999999999996,
+        "ci95": [
+          -0.15625728783111772,
+          -0.01981266701376262
+        ]
+      }
+    }
+  ],
+  "changes_over_the_year": [
+    {
+      "measure": "cost",
+      "start_picked": 11.827512500000001,
+      "start_others": 5.047519750519751,
+      "change_picked": -0.819842032967033,
+      "change_others": -0.24786640726329445,
+      "difference_ci95": [
+        -1.1298929913277047,
+        0.12988795225197178
+      ]
+    },
+    {
+      "measure": "best_three",
+      "start_picked": 5.629808333333333,
+      "start_others": 3.100856375606375,
+      "change_picked": -0.32288461538461544,
+      "change_others": -0.22359507854157662,
+      "difference_ci95": [
+        -0.49586342779930037,
+        0.40008554464310436
+      ]
+    },
+    {
+      "measure": "gap",
+      "start_picked": 6.197704166666666,
+      "start_others": 1.9466633749133748,
+      "change_picked": -0.4969574175824177,
+      "change_others": -0.02427132872171781,
+      "difference_ci95": [
+        -0.8610847511893949,
+        -0.058838536744120117
+      ]
+    },
+    {
+      "measure": "fee",
+      "start_picked": 9.374471466774681,
+      "start_others": 4.110165136809463,
+      "change_picked": -0.417291397889336,
+      "change_others": -0.20266951403990593,
+      "difference_ci95": [
+        -0.552440940022777,
+        0.22130421954009996
+      ]
+    },
+    {
+      "measure": "fx",
+      "start_picked": 2.777485167087375,
+      "start_others": 2.060456735151522,
+      "change_picked": 0.009359812878924097,
+      "change_others": -0.0030905413276139364,
+      "difference_ci95": [
+        -0.17651433366071498,
+        0.2214009067971812
+      ]
+    },
+    {
+      "measure": "spread",
+      "start_picked": 9.3212,
+      "start_others": 3.4007655925155924,
+      "change_picked": -0.07966689560439578,
+      "change_others": -0.03022184392563767,
+      "difference_ci95": [
+        -0.746878460769354,
+        0.6059596340929883
+      ]
+    },
+    {
+      "measure": "providers",
+      "start_picked": 8.1575,
+      "start_others": 9.067047817047817,
+      "change_picked": -0.05357142857142857,
+      "change_others": -0.032317336792044966,
+      "difference_ci95": [
+        -0.1973586715570552,
+        0.13227027342625897
+      ]
+    }
+  ],
+  "decision": {
+    "interval_above_zero": false,
+    "ahead_in_holdout": false,
+    "adds_information_beyond_cost": false
+  }
+}

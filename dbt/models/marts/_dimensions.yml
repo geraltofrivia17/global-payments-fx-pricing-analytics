@@ -1,0 +1,204 @@
+version: 2
+models:
+- name: dim_date
+  description: 'Grain: observed quarter. 2011 Q2, 2011 Q4, 2012 Q2, 2012 Q4 and 2025 Q2 were never collected.'
+  columns:
+  - name: period_key
+    description: Primary key, source format such as 2025_3Q.
+    data_tests: &id002
+    - unique
+    - not_null
+  - name: year
+    description: Year.
+    data_tests: &id001
+    - not_null
+  - name: quarter
+    description: Quarter number.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - 1
+          - 2
+          - 3
+          - 4
+  - name: period_label
+    description: Display label.
+    data_tests: *id001
+  - name: quarter_start
+    description: First day of the quarter.
+    data_tests: *id002
+  - name: period_index
+    description: 1 for the first observed quarter, without gaps.
+    data_tests: *id002
+  - name: recency
+    description: 1 for the latest observed quarter.
+    data_tests: *id002
+  - name: quarters_since_previous
+    description: Calendar quarters since the previous observation.
+    data_tests: *id001
+  - name: is_headline_period
+    description: Latest quarter in the source.
+    data_tests: *id001
+  - name: has_payment_detail
+    description: Payment instrument recorded (2016 Q2 onward).
+    data_tests: *id001
+- name: dim_country
+  description: 'Grain: country. Used for both sending and receiving roles.'
+  columns:
+  - name: country_key
+    description: Primary key, ISO alpha-3.
+    data_tests: *id002
+  - name: country_name
+    description: Name.
+    data_tests: *id001
+  - name: region
+    description: World Bank region, Q3 2025; high-income countries filled from the region_supplement seed.
+    data_tests: *id001
+  - name: region_short
+    description: Region for chart labels.
+    data_tests: *id001
+  - name: income_group
+    description: World Bank income group.
+    data_tests: *id001
+  - name: is_g20
+    description: G20 member.
+    data_tests: *id001
+  - name: fatf_status
+    description: FATF listing.
+    data_tests: *id001
+  - name: has_uk_sanctions_regime
+    description: UK country sanctions regime exists.
+    data_tests: *id001
+  - name: inflow_usd_million
+    description: Remittances received from all countries, latest year.
+  - name: inflow_year
+    description: Year of the inflow figure.
+- name: dim_corridor
+  description: 'Grain: sending and receiving country pair.'
+  columns:
+  - name: corridor_key
+    description: Primary key, for example GBR-IND.
+    data_tests: *id002
+  - name: sending_iso3
+    description: Sending country.
+    data_tests: *id001
+  - name: receiving_iso3
+    description: Receiving country.
+    data_tests: *id001
+  - name: corridor_name
+    description: Display name.
+    data_tests: *id001
+  - name: sending_country
+    description: Name.
+    data_tests: *id001
+  - name: receiving_country
+    description: Name.
+    data_tests: *id001
+  - name: sending_region
+    description: Region.
+    data_tests: *id001
+  - name: receiving_region
+    description: Region.
+    data_tests: *id001
+  - name: focus_market
+    description: United Kingdom, Germany or Other.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - United Kingdom
+          - Germany
+          - Other
+  - name: first_period
+    description: First quarter observed.
+    data_tests: *id001
+  - name: last_period
+    description: Last quarter observed.
+    data_tests: *id001
+  - name: observed_quarters
+    description: Quarters observed.
+    data_tests: *id001
+  - name: is_active
+    description: Observed in the latest quarter.
+    data_tests: *id001
+- name: dim_provider
+  description: 'Grain: provider identity.'
+  columns:
+  - name: provider_key
+    description: Primary key.
+    data_tests: *id002
+  - name: provider_name
+    description: Display name.
+    data_tests: *id001
+  - name: main_provider_type
+    description: Most common type; label only.
+    data_tests: *id001
+  - name: main_comparison_group
+    description: Most common comparison group; label only.
+    data_tests: *id001
+  - name: is_digital_only_mto
+    description: In the World Bank's digital-only MTO index.
+    data_tests: *id001
+  - name: first_period
+    description: First quarter observed.
+    data_tests: *id001
+  - name: last_period
+    description: Last quarter observed.
+    data_tests: *id001
+  - name: corridors_ever
+    description: Corridors ever observed.
+    data_tests: *id001
+  - name: corridors_latest
+    description: Corridors in the latest quarter.
+    data_tests: *id001
+  - name: sending_countries_latest
+    description: Sending countries in the latest quarter.
+    data_tests: *id001
+- name: dim_provider_type
+  description: 'Grain: provider type.'
+  columns:
+  - name: provider_type_key
+    description: Primary key.
+    data_tests: *id002
+  - name: provider_type
+    description: Type as classified by the World Bank, spelling standardised.
+    data_tests: *id002
+  - name: comparison_group
+    description: Group used in charts.
+    data_tests: *id001
+- name: dim_service
+  description: 'Grain: combination of payment method, channel, receiving method, speed and digital status.'
+  columns:
+  - name: service_key
+    description: Primary key.
+    data_tests: *id002
+  - name: payment_method
+    description: How the sender pays.
+    data_tests: *id001
+  - name: access_channel
+    description: Where the transfer starts.
+    data_tests: *id001
+  - name: receiving_method
+    description: How the money is received.
+    data_tests: *id001
+  - name: speed
+    description: Stated speed.
+    data_tests: *id001
+  - name: speed_order
+    description: Sort order.
+    data_tests: *id001
+  - name: digital_status
+    description: World Bank definition of a digital transfer.
+    data_tests: *id001
+- name: dim_transfer_amount
+  description: 'Grain: surveyed amount.'
+  columns:
+  - name: amount_usd
+    description: Primary key.
+    data_tests: *id002
+  - name: amount_label
+    description: Display label.
+    data_tests: *id001

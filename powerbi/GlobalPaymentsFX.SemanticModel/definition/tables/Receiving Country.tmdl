@@ -1,0 +1,56 @@
+/// Country role: where the money is received.
+table 'Receiving Country'
+	lineageTag: ff858460-3d81-5020-9b0b-093fcf6e4040
+
+	column 'Receiving key'
+		dataType: string
+		isHidden
+		lineageTag: 0a31f1ba-0b59-57cf-b7c1-e1f359d71e35
+		summarizeBy: none
+		sourceColumn: country_key
+
+		annotation SummarizationSetBy = User
+
+	column 'Receiving country'
+		dataType: string
+		lineageTag: b9d390c9-6330-5429-8103-52648bac75d2
+		summarizeBy: none
+		sourceColumn: country_name
+
+		annotation SummarizationSetBy = User
+
+	column 'Receiving region'
+		dataType: string
+		lineageTag: 271884e9-7f1d-5162-a56e-424ed99f867d
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = User
+
+	column 'Receiving income group'
+		dataType: string
+		lineageTag: b708da13-d2d7-5cb2-b826-88305506d696
+		summarizeBy: none
+		sourceColumn: income_group
+
+		annotation SummarizationSetBy = User
+
+	column 'Inflows from all countries US$m'
+		dataType: double
+		formatString: #,0
+		lineageTag: cc75dd96-1b9c-5aec-9530-3b0f8c2f42ac
+		summarizeBy: none
+		sourceColumn: inflow_usd_million
+
+		annotation SummarizationSetBy = User
+
+	partition 'Receiving Country' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "receiving_country.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

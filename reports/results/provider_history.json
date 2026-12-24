@@ -1,0 +1,2076 @@
+{
+  "minimum_corridors": 20,
+  "base_year": 2017,
+  "latest_gaps": [
+    {
+      "provider": "WorldRemit",
+      "corridors": 108,
+      "gap": -0.8325,
+      "gap_ci95": [
+        -1.1600000000000001,
+        -0.4624999999999999
+      ],
+      "average": -0.840185185185185,
+      "average_without_extremes": -0.8698469387755101,
+      "most_extreme": 16.955
+    },
+    {
+      "provider": "Paysend",
+      "corridors": 29,
+      "gap": -0.81,
+      "gap_ci95": [
+        -1.6949999999999994,
+        -0.3600000000000001
+      ],
+      "average": -0.12999999999999984,
+      "average_without_extremes": -1.1064814814814814,
+      "most_extreme": 30.265
+    },
+    {
+      "provider": "Wise",
+      "corridors": 127,
+      "gap": -0.5800000000000001,
+      "gap_ci95": [
+        -1.09,
+        -0.31999999999999984
+      ],
+      "average": -1.319291338582677,
+      "average_without_extremes": -0.7261739130434784,
+      "most_extreme": -87.34
+    },
+    {
+      "provider": "Walmart2World",
+      "corridors": 38,
+      "gap": -0.4049999999999998,
+      "gap_ci95": [
+        -1.2650000000000001,
+        0.020000000000000018
+      ],
+      "average": -0.4496052631578947,
+      "average_without_extremes": -0.5051388888888888,
+      "most_extreme": 7.75
+    },
+    {
+      "provider": "Remitly",
+      "corridors": 159,
+      "gap": -0.3899999999999997,
+      "gap_ci95": [
+        -0.6399999999999999,
+        -0.1899999999999995
+      ],
+      "average": -0.5151572327044025,
+      "average_without_extremes": -0.4708965517241379,
+      "most_extreme": -8.96
+    },
+    {
+      "provider": "MoneyGram",
+      "corridors": 304,
+      "gap": -0.19999999999999973,
+      "gap_ci95": [
+        -0.4599999999999999,
+        -0.010000000000000009
+      ],
+      "average": -1.300115131578947,
+      "average_without_extremes": -0.5196897810218978,
+      "most_extreme": -100.42999999999999
+    },
+    {
+      "provider": "Western Union",
+      "corridors": 334,
+      "gap": 0.0,
+      "gap_ci95": [
+        0.0,
+        0.029999999999999805
+      ],
+      "average": 0.023023952095808375,
+      "average_without_extremes": 0.09523178807947016,
+      "most_extreme": -70.51
+    },
+    {
+      "provider": "Ria",
+      "corridors": 196,
+      "gap": 0.05249999999999999,
+      "gap_ci95": [
+        0.0,
+        0.3550624999999995
+      ],
+      "average": 0.46801020408163274,
+      "average_without_extremes": 0.4987640449438202,
+      "most_extreme": -13.625
+    },
+    {
+      "provider": "Xoom",
+      "corridors": 58,
+      "gap": 1.4925000000000002,
+      "gap_ci95": [
+        0.9750000000000001,
+        1.7449999999999997
+      ],
+      "average": 1.5023275862068963,
+      "average_without_extremes": 1.5356481481481483,
+      "most_extreme": 6.54
+    }
+  ],
+  "by_year": [
+    {
+      "provider_name": "MoneyGram",
+      "year": 2011,
+      "corridors": 167.0,
+      "senders": 25.0,
+      "gap": 0.2574999999999994,
+      "top_three": 31.893980233602875,
+      "cheapest": 6.431266846361186,
+      "rank": 5.304420485175202,
+      "fee": 6.517857142857142,
+      "fx": 2.01,
+      "surveys": 2
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2012,
+      "corridors": 171.0,
+      "senders": 25.0,
+      "gap": 0.2825000000000004,
+      "top_three": 33.106712564543884,
+      "cheapest": 5.552495697074011,
+      "rank": 5.359259896729776,
+      "fee": 6.0195360195360195,
+      "fx": 2.01,
+      "surveys": 2
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2013,
+      "corridors": 179.0,
+      "senders": 25.0,
+      "gap": 0.41625,
+      "top_three": 32.629525593008744,
+      "cheapest": 7.991573033707864,
+      "rank": 5.229728464419476,
+      "fee": 5.72864010989011,
+      "fx": 1.9949999999999999,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2014,
+      "corridors": 184.0,
+      "senders": 26.0,
+      "gap": 0.11375000000000018,
+      "top_three": 34.29440312419036,
+      "cheapest": 9.337239097877395,
+      "rank": 4.996671779916461,
+      "fee": 5.0,
+      "fx": 1.95,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2015,
+      "corridors": 197.0,
+      "senders": 27.0,
+      "gap": 0.19562499999999983,
+      "top_three": 32.64118785201993,
+      "cheapest": 10.329505855180518,
+      "rank": 5.057848778313546,
+      "fee": 5.0,
+      "fx": 1.6475,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2016,
+      "corridors": 265.0,
+      "senders": 35.0,
+      "gap": 0.10875000000000001,
+      "top_three": 35.22737430008777,
+      "cheapest": 9.066370834456237,
+      "rank": 5.007820108753004,
+      "fee": 5.0,
+      "fx": 1.5225,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2017,
+      "corridors": 278.0,
+      "senders": 38.0,
+      "gap": 0.25875000000000026,
+      "top_three": 31.311922140851294,
+      "cheapest": 6.214705370160097,
+      "rank": 5.358553197260962,
+      "fee": 5.0,
+      "fx": 1.65875,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2018,
+      "corridors": 288.0,
+      "senders": 39.0,
+      "gap": 0.33687500000000015,
+      "top_three": 32.063991519735836,
+      "cheapest": 9.479948210337222,
+      "rank": 5.414302639370716,
+      "fee": 4.438375850340136,
+      "fx": 1.855,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2019,
+      "corridors": 302.0,
+      "senders": 40.0,
+      "gap": -0.175625,
+      "top_three": 44.40589482426998,
+      "cheapest": 17.269882555225273,
+      "rank": 4.783153559771522,
+      "fee": 2.7125,
+      "fx": 1.6475,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2020,
+      "corridors": 300.0,
+      "senders": 39.0,
+      "gap": -0.2925,
+      "top_three": 47.02710810863849,
+      "cheapest": 15.161836113995244,
+      "rank": 4.501940904690375,
+      "fee": 2.495,
+      "fx": 1.6625,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2021,
+      "corridors": 294.0,
+      "senders": 38.0,
+      "gap": -0.18249999999999988,
+      "top_three": 44.941564896630766,
+      "cheapest": 15.916725311462628,
+      "rank": 4.4158297693822615,
+      "fee": 2.495,
+      "fx": 1.2125,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2022,
+      "corridors": 292.0,
+      "senders": 37.0,
+      "gap": -0.3737500000000001,
+      "top_three": 47.1688809373985,
+      "cheapest": 17.038605261139686,
+      "rank": 4.390765597339424,
+      "fee": 2.495,
+      "fx": 1.32375,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2023,
+      "corridors": 289.0,
+      "senders": 37.0,
+      "gap": -0.10125000000000017,
+      "top_three": 43.73493616513543,
+      "cheapest": 13.484071113232313,
+      "rank": 4.472780694427873,
+      "fee": 2.4545833333333333,
+      "fx": 1.6037500000000002,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2024,
+      "corridors": 288.0,
+      "senders": 37.0,
+      "gap": -0.16999999999999993,
+      "top_three": 47.44742054197803,
+      "cheapest": 17.375074755806263,
+      "rank": 4.164660371068727,
+      "fee": 2.36640873015873,
+      "fx": 1.3425,
+      "surveys": 4
+    },
+    {
+      "provider_name": "MoneyGram",
+      "year": 2025,
+      "corridors": 288.0,
+      "senders": 38.0,
+      "gap": -0.15000000000000013,
+      "top_three": 47.394596289017755,
+      "cheapest": 13.713634664769781,
+      "rank": 4.088729609490855,
+      "fee": 2.2973653395784543,
+      "fx": 1.045,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Paysend",
+      "year": 2025,
+      "corridors": 22.0,
+      "senders": 8.0,
+      "gap": -0.885,
+      "top_three": 70.83333333333333,
+      "cheapest": 17.38095238095238,
+      "rank": 3.269047619047619,
+      "fee": 1.00062656641604,
+      "fx": 1.095,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Remitly",
+      "year": 2018,
+      "corridors": 25.0,
+      "senders": 6.0,
+      "gap": -0.8625000000000003,
+      "top_three": 49.621212121212125,
+      "cheapest": 21.58549783549784,
+      "rank": 4.297510822510823,
+      "fee": 2.0301785714285714,
+      "fx": 0.7325,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Remitly",
+      "year": 2019,
+      "corridors": 53.0,
+      "senders": 11.0,
+      "gap": -1.05375,
+      "top_three": 41.58862160911342,
+      "cheapest": 15.679944675846315,
+      "rank": 4.608580020465267,
+      "fee": 2.1357142857142857,
+      "fx": 1.16375,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Remitly",
+      "year": 2020,
+      "corridors": 64.0,
+      "senders": 11.0,
+      "gap": -0.79625,
+      "top_three": 37.76166456494326,
+      "cheapest": 19.457755359394703,
+      "rank": 4.677553593947037,
+      "fee": 2.1357142857142857,
+      "fx": 1.0,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Remitly",
+      "year": 2021,
+      "corridors": 74.0,
+      "senders": 12.0,
+      "gap": -0.18874999999999986,
+      "top_three": 31.06074481074481,
+      "cheapest": 14.532203907203908,
+      "rank": 5.436172161172161,
+      "fee": 2.1357142857142857,
+      "fx": 1.19625,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Remitly",
+      "year": 2022,
+      "corridors": 123.0,
+      "senders": 14.0,
+      "gap": -0.1381250000000001,
+      "top_three": 27.95582706766917,
+      "cheapest": 8.048245614035087,
+      "rank": 5.53140664160401,
+      "fee": 1.9855288461538463,
+      "fx": 1.74,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Remitly",
+      "year": 2023,
+      "corridors": 132.0,
+      "senders": 14.0,
+      "gap": -0.033749999999999836,
+      "top_three": 29.220942275884017,
+      "cheapest": 8.54176123862745,
+      "rank": 5.138464112223654,
+      "fee": 1.9170135746606336,
+      "fx": 1.7737500000000002,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Remitly",
+      "year": 2024,
+      "corridors": 137.0,
+      "senders": 14.0,
+      "gap": -0.17625,
+      "top_three": 39.672959054059376,
+      "cheapest": 11.687224360465091,
+      "rank": 4.617085912736265,
+      "fee": 1.6583333333333334,
+      "fx": 1.6412499999999999,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Remitly",
+      "year": 2025,
+      "corridors": 150.0,
+      "senders": 16.0,
+      "gap": -0.3274999999999999,
+      "top_three": 45.256255854409204,
+      "cheapest": 12.083500602167804,
+      "rank": 4.263281145456979,
+      "fee": 1.5398809523809525,
+      "fx": 1.33,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2011,
+      "corridors": 69.0,
+      "senders": 10.0,
+      "gap": -0.4874999999999998,
+      "top_three": 45.30551415797317,
+      "cheapest": 11.720246966148606,
+      "rank": 4.368426655311901,
+      "fee": 4.083333333333334,
+      "fx": 2.2,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2012,
+      "corridors": 84.0,
+      "senders": 11.0,
+      "gap": -0.5099999999999998,
+      "top_three": 48.29714772243508,
+      "cheapest": 17.922520221370796,
+      "rank": 4.035547041294167,
+      "fee": 4.125,
+      "fx": 2.27,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2013,
+      "corridors": 92.0,
+      "senders": 12.0,
+      "gap": -0.1468750000000002,
+      "top_three": 43.37113102891922,
+      "cheapest": 14.949178323356733,
+      "rank": 4.4720642626486224,
+      "fee": 4.197916666666667,
+      "fx": 2.16375,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2014,
+      "corridors": 89.0,
+      "senders": 12.0,
+      "gap": -0.26125,
+      "top_three": 45.9221494152238,
+      "cheapest": 14.058273590673824,
+      "rank": 4.66385455723406,
+      "fee": 4.0,
+      "fx": 2.1637500000000003,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2015,
+      "corridors": 94.0,
+      "senders": 12.0,
+      "gap": -0.09750000000000003,
+      "top_three": 40.66940143523944,
+      "cheapest": 10.16919238651396,
+      "rank": 4.9653107629250375,
+      "fee": 4.070803571428572,
+      "fx": 1.58125,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2016,
+      "corridors": 131.0,
+      "senders": 14.0,
+      "gap": -0.028750000000000053,
+      "top_three": 38.18005560433129,
+      "cheapest": 11.981818846941762,
+      "rank": 4.984021071115014,
+      "fee": 4.28125,
+      "fx": 1.7037499999999999,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2017,
+      "corridors": 135.0,
+      "senders": 14.0,
+      "gap": 0.0012500000000000844,
+      "top_three": 30.848930481283418,
+      "cheapest": 8.364651416122005,
+      "rank": 5.477811200237671,
+      "fee": 4.285714285714286,
+      "fx": 1.53375,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2018,
+      "corridors": 138.0,
+      "senders": 13.0,
+      "gap": 0.3156249999999998,
+      "top_three": 25.537613387550827,
+      "cheapest": 8.324727685881985,
+      "rank": 6.130773833618527,
+      "fee": 4.339285714285714,
+      "fx": 1.5350000000000001,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2019,
+      "corridors": 161.0,
+      "senders": 14.0,
+      "gap": 0.27500000000000013,
+      "top_three": 23.060297490805265,
+      "cheapest": 4.591286798174205,
+      "rank": 6.16747255420229,
+      "fee": 4.258928571428571,
+      "fx": 1.4849999999999999,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2020,
+      "corridors": 177.0,
+      "senders": 15.0,
+      "gap": 0.14624999999999994,
+      "top_three": 24.954803917350123,
+      "cheapest": 5.943866909675242,
+      "rank": 5.823256177046556,
+      "fee": 3.7857142857142856,
+      "fx": 1.085,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2021,
+      "corridors": 174.0,
+      "senders": 15.0,
+      "gap": 0.18000000000000005,
+      "top_three": 28.468931064678348,
+      "cheapest": 5.462015142471713,
+      "rank": 5.6381067607553845,
+      "fee": 3.1428571428571432,
+      "fx": 1.16,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2022,
+      "corridors": 176.0,
+      "senders": 15.0,
+      "gap": 0.20124999999999993,
+      "top_three": 28.333803641964323,
+      "cheapest": 4.849499797143818,
+      "rank": 5.824766379582293,
+      "fee": 2.894230769230769,
+      "fx": 1.335,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2023,
+      "corridors": 181.0,
+      "senders": 16.0,
+      "gap": 0.3687499999999999,
+      "top_three": 27.304479590391193,
+      "cheapest": 5.795151748190422,
+      "rank": 5.771305290780429,
+      "fee": 2.910714285714286,
+      "fx": 1.4425000000000001,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2024,
+      "corridors": 182.0,
+      "senders": 16.0,
+      "gap": 0.05437500000000001,
+      "top_three": 35.217958836743364,
+      "cheapest": 7.289326695404043,
+      "rank": 4.962502276728796,
+      "fee": 2.7645535714285714,
+      "fx": 1.27375,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Ria",
+      "year": 2025,
+      "corridors": 187.0,
+      "senders": 17.0,
+      "gap": 0.12750000000000017,
+      "top_three": 31.84991273996509,
+      "cheapest": 6.101049981403599,
+      "rank": 5.066474980688353,
+      "fee": 2.458333333333333,
+      "fx": 1.24,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Walmart2World",
+      "year": 2018,
+      "corridors": 38.0,
+      "senders": 1.0,
+      "gap": 0.05999999999999991,
+      "top_three": 39.98613998613999,
+      "cheapest": 13.236313236313237,
+      "rank": 5.171402171402172,
+      "fee": 4.0,
+      "fx": 0.69,
+      "surveys": 3
+    },
+    {
+      "provider_name": "Walmart2World",
+      "year": 2019,
+      "corridors": 40.0,
+      "senders": 1.0,
+      "gap": 0.51875,
+      "top_three": 25.977564102564102,
+      "cheapest": 2.564102564102564,
+      "rank": 6.345833333333333,
+      "fee": 4.0,
+      "fx": 0.7462500000000001,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Walmart2World",
+      "year": 2020,
+      "corridors": 39.0,
+      "senders": 1.0,
+      "gap": 0.4750000000000001,
+      "top_three": 26.425438596491226,
+      "cheapest": 0.0,
+      "rank": 6.064186909581647,
+      "fee": 3.875,
+      "fx": 0.6974999999999999,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Walmart2World",
+      "year": 2021,
+      "corridors": 38.0,
+      "senders": 1.0,
+      "gap": 0.379375,
+      "top_three": 27.30263157894737,
+      "cheapest": 3.289473684210526,
+      "rank": 5.9152046783625725,
+      "fee": 4.0,
+      "fx": 0.5175,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Walmart2World",
+      "year": 2022,
+      "corridors": 37.0,
+      "senders": 1.0,
+      "gap": 0.260625,
+      "top_three": 28.796230440967285,
+      "cheapest": 6.02773826458037,
+      "rank": 5.970177414256362,
+      "fee": 3.62,
+      "fx": 0.5287499999999999,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Walmart2World",
+      "year": 2023,
+      "corridors": 37.0,
+      "senders": 1.0,
+      "gap": 0.11999999999999988,
+      "top_three": 33.10810810810811,
+      "cheapest": 12.162162162162161,
+      "rank": 5.47972972972973,
+      "fee": 2.495,
+      "fx": 0.6775,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Walmart2World",
+      "year": 2024,
+      "corridors": 37.0,
+      "senders": 1.0,
+      "gap": -1.20375,
+      "top_three": 57.24474474474475,
+      "cheapest": 30.762012012012015,
+      "rank": 3.816441441441442,
+      "fee": 2.683125,
+      "fx": 0.1825,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Walmart2World",
+      "year": 2025,
+      "corridors": 37.0,
+      "senders": 1.0,
+      "gap": -0.9674999999999998,
+      "top_three": 63.513513513513516,
+      "cheapest": 33.78378378378378,
+      "rank": 3.3513513513513513,
+      "fee": 2.995,
+      "fx": 0.0,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2011,
+      "corridors": 176.0,
+      "senders": 27.0,
+      "gap": 1.2874999999999999,
+      "top_three": 23.877245508982035,
+      "cheapest": 7.397162197344442,
+      "rank": 5.851422155688622,
+      "fee": 6.157894736842105,
+      "fx": 2.235,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2012,
+      "corridors": 181.0,
+      "senders": 27.0,
+      "gap": 0.8175000000000001,
+      "top_three": 28.121945259042036,
+      "cheapest": 6.934261974584555,
+      "rank": 5.646902492668621,
+      "fee": 5.75,
+      "fx": 2.1125000000000003,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2013,
+      "corridors": 188.0,
+      "senders": 27.0,
+      "gap": 0.03750000000000031,
+      "top_three": 36.927258902613815,
+      "cheapest": 7.174229184262417,
+      "rank": 4.9540795097635035,
+      "fee": 4.9904464285714285,
+      "fx": 2.1412500000000003,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2014,
+      "corridors": 193.0,
+      "senders": 28.0,
+      "gap": 0.0,
+      "top_three": 39.642396907216494,
+      "cheapest": 9.082366838487973,
+      "rank": 4.868865442439862,
+      "fee": 4.604204822954823,
+      "fx": 1.98,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2015,
+      "corridors": 208.0,
+      "senders": 29.0,
+      "gap": 0.013124999999999887,
+      "top_three": 39.47426748874238,
+      "cheapest": 11.3244480166361,
+      "rank": 4.94829036634863,
+      "fee": 4.704083215171925,
+      "fx": 1.665,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2016,
+      "corridors": 288.0,
+      "senders": 37.0,
+      "gap": 0.2224999999999996,
+      "top_three": 34.87400701758639,
+      "cheapest": 9.36812129936498,
+      "rank": 5.197400706248026,
+      "fee": 4.083333333333334,
+      "fx": 1.7725,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2017,
+      "corridors": 307.0,
+      "senders": 41.0,
+      "gap": 0.16750000000000026,
+      "top_three": 33.18396157480929,
+      "cheapest": 9.058624233980574,
+      "rank": 5.466459796767374,
+      "fee": 4.034226190476191,
+      "fx": 2.03125,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2018,
+      "corridors": 313.0,
+      "senders": 42.0,
+      "gap": 0.004999999999999893,
+      "top_three": 38.08239678603689,
+      "cheapest": 12.9863225048049,
+      "rank": 5.110816199111438,
+      "fee": 3.4074589793767878,
+      "fx": 1.9412500000000001,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2019,
+      "corridors": 323.0,
+      "senders": 41.0,
+      "gap": -0.1524999999999999,
+      "top_three": 44.30690791536589,
+      "cheapest": 17.06175358003494,
+      "rank": 4.643775122112402,
+      "fee": 2.642857142857143,
+      "fx": 1.76875,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2020,
+      "corridors": 319.0,
+      "senders": 41.0,
+      "gap": -0.21187500000000015,
+      "top_three": 47.16844650768826,
+      "cheapest": 17.7843025258843,
+      "rank": 4.491481778487913,
+      "fee": 2.415,
+      "fx": 1.46625,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2021,
+      "corridors": 312.0,
+      "senders": 40.0,
+      "gap": -0.07437499999999991,
+      "top_three": 43.44794965942587,
+      "cheapest": 16.576481116847614,
+      "rank": 4.526672822404956,
+      "fee": 2.1479166666666667,
+      "fx": 1.4862499999999998,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2022,
+      "corridors": 314.0,
+      "senders": 39.0,
+      "gap": -0.2893750000000001,
+      "top_three": 45.781860788102776,
+      "cheapest": 19.94483644695742,
+      "rank": 4.379699175277573,
+      "fee": 1.3476890756302522,
+      "fx": 1.5825,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2023,
+      "corridors": 310.0,
+      "senders": 39.0,
+      "gap": -0.08437500000000014,
+      "top_three": 45.887597769638774,
+      "cheapest": 16.289118345362258,
+      "rank": 4.302431019556781,
+      "fee": 2.1247086966241895,
+      "fx": 1.41625,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2024,
+      "corridors": 308.0,
+      "senders": 39.0,
+      "gap": -0.06124999999999997,
+      "top_three": 42.57783877389333,
+      "cheapest": 14.791475343286592,
+      "rank": 4.298317434244183,
+      "fee": 2.2634859490791692,
+      "fx": 1.3675,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Western Union",
+      "year": 2025,
+      "corridors": 307.0,
+      "senders": 38.0,
+      "gap": -0.05499999999999994,
+      "top_three": 41.71680195235821,
+      "cheapest": 15.970077988222187,
+      "rank": 4.2589845615151996,
+      "fee": 2.2178571428571425,
+      "fx": 1.23,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2016,
+      "corridors": 39.0,
+      "senders": 10.0,
+      "gap": -3.229375,
+      "top_three": 85.75044563279857,
+      "cheapest": 58.02852049910874,
+      "rank": 2.1276114081996433,
+      "fee": 1.7388392857142858,
+      "fx": 0.08,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2017,
+      "corridors": 54.0,
+      "senders": 12.0,
+      "gap": -3.3012500000000005,
+      "top_three": 82.55227269827905,
+      "cheapest": 44.56781736767576,
+      "rank": 2.4600970186382947,
+      "fee": 1.8984243697478993,
+      "fx": 0.001249999999999999,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2018,
+      "corridors": 59.0,
+      "senders": 13.0,
+      "gap": -3.006875,
+      "top_three": 78.48870056497175,
+      "cheapest": 32.514124293785315,
+      "rank": 2.813912429378531,
+      "fee": 1.8041053921568626,
+      "fx": 0.06,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2019,
+      "corridors": 63.0,
+      "senders": 13.0,
+      "gap": -2.381875,
+      "top_three": 72.8677908113392,
+      "cheapest": 26.829178885630498,
+      "rank": 2.979508797653959,
+      "fee": 1.7540245906054732,
+      "fx": 0.01875,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2020,
+      "corridors": 74.0,
+      "senders": 15.0,
+      "gap": -1.71375,
+      "top_three": 70.88856669428336,
+      "cheapest": 20.095277547638776,
+      "rank": 3.174053142383714,
+      "fee": 1.705364010989011,
+      "fx": 0.0775,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2021,
+      "corridors": 90.0,
+      "senders": 18.0,
+      "gap": -1.648125,
+      "top_three": 71.6067612942613,
+      "cheapest": 30.69697480881692,
+      "rank": 3.0354435768909456,
+      "fee": 1.855891502061102,
+      "fx": 0.01625,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2022,
+      "corridors": 128.0,
+      "senders": 22.0,
+      "gap": -1.46375,
+      "top_three": 70.82135416666665,
+      "cheapest": 26.310842803030305,
+      "rank": 3.099237215909091,
+      "fee": 1.7256513466042156,
+      "fx": -0.0025,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2023,
+      "corridors": 126.0,
+      "senders": 22.0,
+      "gap": -1.34,
+      "top_three": 72.65442033000268,
+      "cheapest": 29.691037672006193,
+      "rank": 2.9223743082759284,
+      "fee": 1.6980117162249515,
+      "fx": 0.005,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2024,
+      "corridors": 120.0,
+      "senders": 22.0,
+      "gap": -0.9225,
+      "top_three": 60.072560015741836,
+      "cheapest": 21.598403824339655,
+      "rank": 3.836029845822627,
+      "fee": 2.090310924369748,
+      "fx": 0.005,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Wise",
+      "year": 2025,
+      "corridors": 120.0,
+      "senders": 22.0,
+      "gap": -0.7825000000000002,
+      "top_three": 59.41746219775625,
+      "cheapest": 19.37844052679256,
+      "rank": 3.602222841613825,
+      "fee": 1.9957142857142858,
+      "fx": 0.015,
+      "surveys": 2
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2013,
+      "corridors": 26.0,
+      "senders": 6.0,
+      "gap": -1.654375,
+      "top_three": 65.06808408982323,
+      "cheapest": 28.419135212613476,
+      "rank": 4.021350931677018,
+      "fee": 4.2785714285714285,
+      "fx": 2.27625,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2014,
+      "corridors": 31.0,
+      "senders": 8.0,
+      "gap": -0.7281250000000004,
+      "top_three": 52.164538530465954,
+      "cheapest": 13.866487455197134,
+      "rank": 4.899100209080048,
+      "fee": 4.2785714285714285,
+      "fx": 2.02875,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2015,
+      "corridors": 45.0,
+      "senders": 10.0,
+      "gap": -0.9675000000000005,
+      "top_three": 49.655432595573444,
+      "cheapest": 13.094818913480886,
+      "rank": 4.877665995975855,
+      "fee": 4.2785714285714285,
+      "fx": 1.9775,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2016,
+      "corridors": 86.0,
+      "senders": 13.0,
+      "gap": -0.6268750000000001,
+      "top_three": 44.769632213185766,
+      "cheapest": 11.868785637630753,
+      "rank": 4.837591801243842,
+      "fee": 4.257085622710623,
+      "fx": 2.1637500000000003,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2017,
+      "corridors": 147.0,
+      "senders": 18.0,
+      "gap": -0.958125,
+      "top_three": 51.642440048072075,
+      "cheapest": 19.840857012252187,
+      "rank": 4.30296685378573,
+      "fee": 3.6647252747252748,
+      "fx": 2.0425,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2018,
+      "corridors": 172.0,
+      "senders": 21.0,
+      "gap": -0.7331250000000001,
+      "top_three": 52.52934089087803,
+      "cheapest": 15.490665811090938,
+      "rank": 4.3894187214711,
+      "fee": 3.1456451612903225,
+      "fx": 1.7737500000000002,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2019,
+      "corridors": 181.0,
+      "senders": 21.0,
+      "gap": -0.4324999999999999,
+      "top_three": 39.30223604573122,
+      "cheapest": 7.035421907601604,
+      "rank": 5.135039462438456,
+      "fee": 3.0875000000000004,
+      "fx": 1.9637499999999999,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2020,
+      "corridors": 173.0,
+      "senders": 20.0,
+      "gap": -0.2825000000000002,
+      "top_three": 36.11988151432067,
+      "cheapest": 6.233751727619315,
+      "rank": 5.201526767667516,
+      "fee": 2.4863392857142856,
+      "fx": 1.91125,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2021,
+      "corridors": 163.0,
+      "senders": 22.0,
+      "gap": -0.08125000000000004,
+      "top_three": 35.04241381274991,
+      "cheapest": 9.735853357941819,
+      "rank": 5.376790377397255,
+      "fee": 1.9108333333333334,
+      "fx": 2.195,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2022,
+      "corridors": 156.0,
+      "senders": 22.0,
+      "gap": -0.17749999999999985,
+      "top_three": 35.46027610220624,
+      "cheapest": 10.532524343384944,
+      "rank": 5.190460477150204,
+      "fee": 1.599107142857143,
+      "fx": 2.2800000000000002,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2023,
+      "corridors": 147.0,
+      "senders": 21.0,
+      "gap": -0.76,
+      "top_three": 49.73455598455598,
+      "cheapest": 14.767190660047802,
+      "rank": 4.099007170435741,
+      "fee": 1.4214285714285715,
+      "fx": 2.0175,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2024,
+      "corridors": 120.0,
+      "senders": 19.0,
+      "gap": -0.38625000000000015,
+      "top_three": 42.86810601039376,
+      "cheapest": 12.3868855884799,
+      "rank": 4.600628949901424,
+      "fee": 1.2419380252100842,
+      "fx": 2.45375,
+      "surveys": 4
+    },
+    {
+      "provider_name": "WorldRemit",
+      "year": 2025,
+      "corridors": 105.0,
+      "senders": 18.0,
+      "gap": -0.7999999999999999,
+      "top_three": 54.08882783882784,
+      "cheapest": 18.658424908424905,
+      "rank": 3.7556776556776557,
+      "fee": 0.9099999999999999,
+      "fx": 1.9300000000000002,
+      "surveys": 2
+    },
+    {
+      "provider_name": "Xoom",
+      "year": 2019,
+      "corridors": 45.0,
+      "senders": 2.0,
+      "gap": 0.0,
+      "top_three": 36.66666666666667,
+      "cheapest": 9.444444444444443,
+      "rank": 5.4,
+      "fee": 2.495,
+      "fx": 2.35,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Xoom",
+      "year": 2020,
+      "corridors": 45.0,
+      "senders": 2.0,
+      "gap": 0.24249999999999994,
+      "top_three": 23.88888888888889,
+      "cheapest": 5.555555555555555,
+      "rank": 5.466666666666667,
+      "fee": 2.495,
+      "fx": 2.2824999999999998,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Xoom",
+      "year": 2021,
+      "corridors": 43.0,
+      "senders": 2.0,
+      "gap": 0.5687500000000002,
+      "top_three": 15.240863787375416,
+      "cheapest": 1.7580287929125138,
+      "rank": 6.037098560354375,
+      "fee": 2.495,
+      "fx": 2.9437499999999996,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Xoom",
+      "year": 2022,
+      "corridors": 43.0,
+      "senders": 2.0,
+      "gap": 0.8531250000000001,
+      "top_three": 6.492248062015504,
+      "cheapest": 1.1766334440753046,
+      "rank": 6.988095238095238,
+      "fee": 2.495,
+      "fx": 2.86125,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Xoom",
+      "year": 2023,
+      "corridors": 42.0,
+      "senders": 2.0,
+      "gap": 1.049375,
+      "top_three": 9.672619047619047,
+      "cheapest": 1.8154761904761905,
+      "rank": 6.946428571428571,
+      "fee": 2.495,
+      "fx": 2.905,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Xoom",
+      "year": 2024,
+      "corridors": 42.0,
+      "senders": 3.0,
+      "gap": 0.42937499999999984,
+      "top_three": 16.93181818181818,
+      "cheapest": 2.9987373737373737,
+      "rank": 5.952714646464646,
+      "fee": 2.4868750000000004,
+      "fx": 2.7162500000000005,
+      "surveys": 4
+    },
+    {
+      "provider_name": "Xoom",
+      "year": 2025,
+      "corridors": 51.0,
+      "senders": 6.0,
+      "gap": 0.9624999999999999,
+      "top_three": 18.128654970760234,
+      "cheapest": 7.953216374269006,
+      "rank": 6.068421052631579,
+      "fee": 2.493333333333333,
+      "fx": 2.8600000000000003,
+      "surveys": 2
+    }
+  ],
+  "matched_change": [
+    {
+      "provider": "Wise",
+      "corridors_before": 59,
+      "corridors_now": 109,
+      "matched": 32,
+      "gap_change": 1.6837499999999999,
+      "gap_ci95": [
+        0.47750000000000004,
+        2.5417656249999743
+      ],
+      "price_change": -0.29125,
+      "price_ci95": [
+        -0.6125,
+        0.1445624999999881
+      ],
+      "market_change": -1.231875,
+      "market_ci95": [
+        -2.1537499999999996,
+        -0.6816666666666675
+      ],
+      "fee_change": -0.34687500000000027,
+      "fee_ci95": [
+        -0.6764423076923076,
+        0.026785714285714413
+      ],
+      "fx_change": 0.00375,
+      "fx_ci95": [
+        -0.056249999999999994,
+        0.0925
+      ],
+      "gap_before": -3.3060416666666663,
+      "gap_now": -1.069375
+    },
+    {
+      "provider": "WorldRemit",
+      "corridors_before": 180,
+      "corridors_now": 86,
+      "matched": 79,
+      "gap_change": 0.42541666666666633,
+      "gap_ci95": [
+        0.07088541666666731,
+        0.8587500000000001
+      ],
+      "price_change": -1.9300000000000002,
+      "price_ci95": [
+        -2.7625,
+        -1.0999999999999996
+      ],
+      "market_change": -2.32,
+      "market_ci95": [
+        -2.8725,
+        -1.9112500000000008
+      ],
+      "fee_change": -2.1428571428571432,
+      "fee_ci95": [
+        -2.8571428571428568,
+        -1.4285714285714286
+      ],
+      "fx_change": 0.0625,
+      "fx_ci95": [
+        -0.07000000000000006,
+        0.5266666666666666
+      ],
+      "gap_before": -1.0537499999999997,
+      "gap_now": -0.79125
+    },
+    {
+      "provider": "Western Union",
+      "corridors_before": 297,
+      "corridors_now": 262,
+      "matched": 245,
+      "gap_change": -0.5387500000000003,
+      "gap_ci95": [
+        -0.9112500000000001,
+        -0.2675000000000002
+      ],
+      "price_change": -2.1700000000000004,
+      "price_ci95": [
+        -2.5475000000000003,
+        -1.786666666666667
+      ],
+      "market_change": -1.5337500000000004,
+      "market_ci95": [
+        -1.8937499999999994,
+        -1.22375
+      ],
+      "fee_change": -1.6291666666666669,
+      "fee_ci95": [
+        -1.9696428571428575,
+        -1.258503401360544
+      ],
+      "fx_change": -0.4741666666666662,
+      "fx_ci95": [
+        -0.7725,
+        -0.23250000000000015
+      ],
+      "gap_before": 0.5525,
+      "gap_now": -0.20000000000000007
+    },
+    {
+      "provider": "MoneyGram",
+      "corridors_before": 270,
+      "corridors_now": 249,
+      "matched": 227,
+      "gap_change": -1.0112499999999995,
+      "gap_ci95": [
+        -1.2524999999999997,
+        -0.6725000000000002
+      ],
+      "price_change": -2.8725,
+      "price_ci95": [
+        -3.392499999999999,
+        -2.1775
+      ],
+      "market_change": -1.66125,
+      "market_ci95": [
+        -1.9862499999999992,
+        -1.3474687500000002
+      ],
+      "fee_change": -2.328571428571428,
+      "fee_ci95": [
+        -2.63,
+        -2.0
+      ],
+      "fx_change": -0.29916666666666636,
+      "fx_ci95": [
+        -0.5100000000000002,
+        -0.14500000000000046
+      ],
+      "gap_before": 0.4500000000000002,
+      "gap_now": -0.17500000000000016
+    },
+    {
+      "provider": "Xoom",
+      "corridors_before": 16,
+      "corridors_now": 57,
+      "matched": 16,
+      "gap_change": 0.22937500000000005,
+      "gap_ci95": [
+        -0.39749999999999996,
+        1.4975
+      ],
+      "price_change": -0.2212499999999995,
+      "price_ci95": [
+        -0.75,
+        0.9299999999999988
+      ],
+      "market_change": -0.4356250000000004,
+      "market_ci95": [
+        -0.6999999999999993,
+        -0.24875000000000025
+      ],
+      "fee_change": -0.30000000000000027,
+      "fee_ci95": [
+        -0.75,
+        0.0
+      ],
+      "fx_change": 0.08250000000000013,
+      "fx_ci95": [
+        0.0,
+        1.0475
+      ],
+      "gap_before": 0.1468750000000001,
+      "gap_now": 0.27812499999999996
+    },
+    {
+      "provider": "Ria",
+      "corridors_before": 141,
+      "corridors_now": 175,
+      "matched": 124,
+      "gap_change": 0.5093749999999999,
+      "gap_ci95": [
+        0.02562500000000023,
+        0.8587499999999992
+      ],
+      "price_change": -1.58375,
+      "price_ci95": [
+        -2.1989062499999994,
+        -1.0674999999999994
+      ],
+      "market_change": -1.909375,
+      "market_ci95": [
+        -2.219999999999999,
+        -1.5375000000000005
+      ],
+      "fee_change": -1.1607371794871795,
+      "fee_ci95": [
+        -1.4330357142857144,
+        -0.7857142857142856
+      ],
+      "fx_change": -0.13374999999999998,
+      "fx_ci95": [
+        -0.6200000000000001,
+        0.0
+      ],
+      "gap_before": 0.022499999999999964,
+      "gap_now": 0.294375
+    },
+    {
+      "provider": "Paysend",
+      "corridors_before": 0,
+      "corridors_now": 25,
+      "matched": 0
+    },
+    {
+      "provider": "Remitly",
+      "corridors_before": 12,
+      "corridors_now": 146,
+      "matched": 12
+    },
+    {
+      "provider": "Walmart2World",
+      "corridors_before": 0,
+      "corridors_now": 37,
+      "matched": 0
+    }
+  ],
+  "staying_cheap": {
+    "pairs": 76975,
+    "top_three_kept": 63.587929240374606,
+    "top_three_kept_ci95": [
+      62.276569770896565,
+      64.8907025445411
+    ],
+    "reached_from_outside": 15.340887629839472,
+    "cheapest_kept": 43.84457087519671,
+    "gap_rank_correlation": 0.6890736120525509,
+    "not_observed_a_year_later": 10.95803257449565,
+    "not_observed_if_top_three": 11.578521217474513,
+    "not_observed_otherwise": 10.673617085884914
+  },
+  "fee_cuts": {
+    "threshold_pts": 0.25,
+    "service_pairs": 108299,
+    "fee_cuts": 6957,
+    "fee_rises": 6920,
+    "margin_up_after_cut": {
+      "share": 32.37027454362513,
+      "ci95": [
+        31.034470239466383,
+        33.74420719466433
+      ]
+    },
+    "margin_up_when_fee_same": {
+      "share": 30.50772065832115,
+      "ci95": [
+        29.673166196117798,
+        31.367815063668623
+      ]
+    },
+    "margin_up_after_rise": {
+      "share": 33.67052023121387,
+      "ci95": [
+        32.0752075987452,
+        35.261914656362286
+      ]
+    },
+    "margin_down_after_cut": {
+      "share": 34.81385654736237,
+      "ci95": [
+        33.48848209014488,
+        36.162656588314626
+      ]
+    },
+    "margin_down_after_rise": {
+      "share": 32.55780346820809,
+      "ci95": [
+        31.13446616666991,
+        33.97800829327752
+      ]
+    },
+    "cut_and_up_median_fee_move": -1.4811274509803922,
+    "cut_and_up_median_margin_move": 0.93,
+    "cut_and_up_total_cost_not_lower": 38.676731793960926,
+    "by_year": [
+      {
+        "year": 2016,
+        "share": 0.41735537190082644,
+        "count": 242
+      },
+      {
+        "year": 2017,
+        "share": 0.36348949919224555,
+        "count": 619
+      },
+      {
+        "year": 2018,
+        "share": 0.32661870503597124,
+        "count": 695
+      },
+      {
+        "year": 2019,
+        "share": 0.36304909560723514,
+        "count": 774
+      },
+      {
+        "year": 2020,
+        "share": 0.3690078037904125,
+        "count": 897
+      },
+      {
+        "year": 2021,
+        "share": 0.35318704284221525,
+        "count": 957
+      },
+      {
+        "year": 2022,
+        "share": 0.2794292508917955,
+        "count": 841
+      },
+      {
+        "year": 2023,
+        "share": 0.2755102040816326,
+        "count": 686
+      },
+      {
+        "year": 2024,
+        "share": 0.28081321473951715,
+        "count": 787
+      },
+      {
+        "year": 2025,
+        "share": 0.22657952069716775,
+        "count": 459
+      }
+    ]
+  },
+  "types_and_markets": {
+    "by_year": [
+      {
+        "year": 2011,
+        "bank_gap": 2.7692518426427526,
+        "bank_corridors": 136,
+        "digital_gap": null,
+        "digital_corridors": 0
+      },
+      {
+        "year": 2012,
+        "bank_gap": 3.2572351448093126,
+        "bank_corridors": 130,
+        "digital_gap": null,
+        "digital_corridors": 0
+      },
+      {
+        "year": 2013,
+        "bank_gap": 3.107105702124466,
+        "bank_corridors": 133,
+        "digital_gap": null,
+        "digital_corridors": 0
+      },
+      {
+        "year": 2014,
+        "bank_gap": 2.911019987282328,
+        "bank_corridors": 120,
+        "digital_gap": null,
+        "digital_corridors": 0
+      },
+      {
+        "year": 2015,
+        "bank_gap": 3.09840294797792,
+        "bank_corridors": 145,
+        "digital_gap": null,
+        "digital_corridors": 0
+      },
+      {
+        "year": 2016,
+        "bank_gap": 3.009210462661233,
+        "bank_corridors": 167,
+        "digital_gap": -2.751023375338488,
+        "digital_corridors": 193
+      },
+      {
+        "year": 2017,
+        "bank_gap": 2.7212577728210188,
+        "bank_corridors": 171,
+        "digital_gap": -2.4584017511187577,
+        "digital_corridors": 209
+      },
+      {
+        "year": 2018,
+        "bank_gap": 1.8567194532756992,
+        "bank_corridors": 202,
+        "digital_gap": -2.1638596699880175,
+        "digital_corridors": 220
+      },
+      {
+        "year": 2019,
+        "bank_gap": 2.5417703682569526,
+        "bank_corridors": 181,
+        "digital_gap": -2.081801842369581,
+        "digital_corridors": 223
+      },
+      {
+        "year": 2020,
+        "bank_gap": 2.4643968384928785,
+        "bank_corridors": 193,
+        "digital_gap": -2.4784085065913355,
+        "digital_corridors": 231
+      },
+      {
+        "year": 2021,
+        "bank_gap": 2.9428060921993295,
+        "bank_corridors": 210,
+        "digital_gap": -2.0207049549148355,
+        "digital_corridors": 283
+      },
+      {
+        "year": 2022,
+        "bank_gap": 4.0161215329538065,
+        "bank_corridors": 169,
+        "digital_gap": -1.6408113928658705,
+        "digital_corridors": 250
+      },
+      {
+        "year": 2023,
+        "bank_gap": 4.336386323441597,
+        "bank_corridors": 167,
+        "digital_gap": -1.5516994340558283,
+        "digital_corridors": 236
+      },
+      {
+        "year": 2024,
+        "bank_gap": 5.408517834827707,
+        "bank_corridors": 170,
+        "digital_gap": -1.7810124523251745,
+        "digital_corridors": 234
+      },
+      {
+        "year": 2025,
+        "bank_gap": 6.917284637591139,
+        "bank_corridors": 155,
+        "digital_gap": -2.0580061441921176,
+        "digital_corridors": 239
+      }
+    ],
+    "bank_gap_matched": {
+      "corridors": 124,
+      "before": 1.7956511560464445,
+      "now": 6.539381224329261,
+      "change": 4.743730068282816,
+      "ci95": [
+        3.3599339551200376,
+        6.162447864735015
+      ],
+      "without_italy": {
+        "corridors": 114,
+        "before": 1.8381929353400672,
+        "now": 5.247773332446329
+      }
+    },
+    "same_service_change_since_base": {
+      "Bank": {
+        "change": 2.357099284812598,
+        "fewest_services_in_a_year": 498
+      },
+      "Money transfer operator": {
+        "change": -0.4811852966245637,
+        "fewest_services_in_a_year": 2860
+      }
+    },
+    "markets": [
+      {
+        "focus_market": "Germany",
+        "year": 2016,
+        "typical": 6.882078651685391,
+        "best_three": 4.30134831460674,
+        "fee": 6.680261473077486,
+        "fx": 1.8002219902444627,
+        "providers": 7.213483146067416,
+        "corridors": 23
+      },
+      {
+        "focus_market": "Germany",
+        "year": 2017,
+        "typical": 6.748956043956042,
+        "best_three": 4.043589743589743,
+        "fee": 6.133525944773002,
+        "fx": 1.852222951499051,
+        "providers": 7.65934065934066,
+        "corridors": 23
+      },
+      {
+        "focus_market": "Germany",
+        "year": 2018,
+        "typical": 6.644886363636362,
+        "best_three": 3.8015151515151513,
+        "fee": 5.621105723672774,
+        "fx": 2.263102931468236,
+        "providers": 7.795454545454546,
+        "corridors": 23
+      },
+      {
+        "focus_market": "Germany",
+        "year": 2019,
+        "typical": 5.94967391304348,
+        "best_three": 3.3260507246376814,
+        "fee": 5.240513672941308,
+        "fx": 2.563104736891957,
+        "providers": 8.543478260869565,
+        "corridors": 23
+      },
+      {
+        "focus_market": "Germany",
+        "year": 2020,
+        "typical": 5.66679347826087,
+        "best_three": 3.1681521739130445,
+        "fee": 5.086801742603197,
+        "fx": 2.3451735245970657,
+        "providers": 8.478260869565217,
+        "corridors": 23
+      },
+      {
+        "focus_market": "Germany",
+        "year": 2021,
+        "typical": 4.686149425287356,
+        "best_three": 2.433563218390805,
+        "fee": 4.56989136191089,
+        "fx": 1.8915532986422579,
+        "providers": 8.413793103448276,
+        "corridors": 23
+      },
+      {
+        "focus_market": "Germany",
+        "year": 2022,
+        "typical": 4.700180722891567,
+        "best_three": 1.987871485943775,
+        "fee": 4.589508498033637,
+        "fx": 1.7507560696654068,
+        "providers": 8.216867469879517,
+        "corridors": 22
+      },
+      {
+        "focus_market": "Germany",
+        "year": 2023,
+        "typical": 4.7878750000000005,
+        "best_three": 1.9449166666666666,
+        "fee": 4.454726231032416,
+        "fx": 1.4777175579919282,
+        "providers": 7.5125,
+        "corridors": 20
+      },
+      {
+        "focus_market": "Germany",
+        "year": 2024,
+        "typical": 4.7416883116883115,
+        "best_three": 2.763419913419913,
+        "fee": 4.32370431023632,
+        "fx": 1.7914551598215906,
+        "providers": 6.961038961038961,
+        "corridors": 20
+      },
+      {
+        "focus_market": "Germany",
+        "year": 2025,
+        "typical": 3.9893589743589737,
+        "best_three": 2.4780341880341874,
+        "fee": 3.798385669559116,
+        "fx": 1.7087392933536574,
+        "providers": 6.948717948717949,
+        "corridors": 20
+      },
+      {
+        "focus_market": "Other",
+        "year": 2016,
+        "typical": 6.531038251366116,
+        "best_three": 4.217442622950821,
+        "fee": 5.2699696788041805,
+        "fx": 1.8736890979845517,
+        "providers": 8.79672131147541,
+        "corridors": 244
+      },
+      {
+        "focus_market": "Other",
+        "year": 2017,
+        "typical": 6.44539215686275,
+        "best_three": 4.030165118679049,
+        "fee": 5.071255376483701,
+        "fx": 1.9571392858144379,
+        "providers": 9.014447884416924,
+        "corridors": 251
+      },
+      {
+        "focus_market": "Other",
+        "year": 2018,
+        "typical": 6.092007150153222,
+        "best_three": 3.7852945182158635,
+        "fee": 4.755882555674814,
+        "fx": 2.0817681053338686,
+        "providers": 9.19305413687436,
+        "corridors": 255
+      },
+      {
+        "focus_market": "Other",
+        "year": 2019,
+        "typical": 5.615623678646928,
+        "best_three": 3.281606765327693,
+        "fee": 4.402429777424365,
+        "fx": 2.0950544128749806,
+        "providers": 9.623678646934462,
+        "corridors": 240
+      },
+      {
+        "focus_market": "Other",
+        "year": 2020,
+        "typical": 5.303416844349674,
+        "best_three": 2.9560980810234554,
+        "fee": 4.164375705172688,
+        "fx": 2.1007355674709407,
+        "providers": 9.369936034115138,
+        "corridors": 241
+      },
+      {
+        "focus_market": "Other",
+        "year": 2021,
+        "typical": 4.911721393034822,
+        "best_three": 2.7106268656716423,
+        "fee": 3.9700886240191258,
+        "fx": 2.0741495810797104,
+        "providers": 9.037810945273632,
+        "corridors": 258
+      },
+      {
+        "focus_market": "Other",
+        "year": 2022,
+        "typical": 4.820637311703357,
+        "best_three": 2.7537195828505223,
+        "fee": 3.9022437675560253,
+        "fx": 2.117183112474877,
+        "providers": 8.691772885283893,
+        "corridors": 222
+      },
+      {
+        "focus_market": "Other",
+        "year": 2023,
+        "typical": 4.616343373493974,
+        "best_three": 2.8622128514056224,
+        "fee": 3.4891023442393503,
+        "fx": 2.1397045241454116,
+        "providers": 8.436144578313254,
+        "corridors": 208
+      },
+      {
+        "focus_market": "Other",
+        "year": 2024,
+        "typical": 4.715798525798526,
+        "best_three": 2.8050081900081865,
+        "fee": 3.889925817982058,
+        "fx": 2.0440046595714803,
+        "providers": 8.2002457002457,
+        "corridors": 210
+      },
+      {
+        "focus_market": "Other",
+        "year": 2025,
+        "typical": 4.556702127659574,
+        "best_three": 2.6896847911741535,
+        "fee": 3.9903961092612503,
+        "fx": 1.7141561252014843,
+        "providers": 8.217494089834515,
+        "corridors": 216
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2016,
+        "typical": 6.379478260869565,
+        "best_three": 3.843478260869565,
+        "fee": 5.07455578356364,
+        "fx": 2.821629333068788,
+        "providers": 8.91304347826087,
+        "corridors": 30
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2017,
+        "typical": 6.385176991150442,
+        "best_three": 3.7476106194690266,
+        "fee": 5.034970140776652,
+        "fx": 2.9318150064272004,
+        "providers": 9.212389380530974,
+        "corridors": 29
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2018,
+        "typical": 5.709390243902443,
+        "best_three": 3.4885365853658543,
+        "fee": 4.698770038932272,
+        "fx": 2.9803313313575774,
+        "providers": 9.05691056910569,
+        "corridors": 32
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2019,
+        "typical": 5.594062500000002,
+        "best_three": 3.3822395833333316,
+        "fee": 4.6397042363997585,
+        "fx": 3.142381542754973,
+        "providers": 8.7578125,
+        "corridors": 32
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2020,
+        "typical": 5.228253968253969,
+        "best_three": 3.0617460317460323,
+        "fee": 4.232181430472114,
+        "fx": 3.1619388957336243,
+        "providers": 8.96031746031746,
+        "corridors": 32
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2021,
+        "typical": 4.562605042016808,
+        "best_three": 2.841428571428571,
+        "fee": 3.295760152786025,
+        "fx": 3.1383556074487675,
+        "providers": 9.260504201680673,
+        "corridors": 32
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2022,
+        "typical": 4.309098360655739,
+        "best_three": 2.4313934426229507,
+        "fee": 3.1760718329412576,
+        "fx": 3.1704169330641254,
+        "providers": 9.60655737704918,
+        "corridors": 32
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2023,
+        "typical": 4.383593750000001,
+        "best_three": 2.8008593750000017,
+        "fee": 3.0011022027862273,
+        "fx": 3.21992452840771,
+        "providers": 8.609375,
+        "corridors": 32
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2024,
+        "typical": 4.32984126984127,
+        "best_three": 2.822301587301587,
+        "fee": 2.7055760709121164,
+        "fx": 3.2729980473925226,
+        "providers": 7.650793650793651,
+        "corridors": 32
+      },
+      {
+        "focus_market": "United Kingdom",
+        "year": 2025,
+        "typical": 3.834285714285715,
+        "best_three": 2.3724867724867713,
+        "fee": 2.370198603590463,
+        "fx": 2.728198304043693,
+        "providers": 7.587301587301587,
+        "corridors": 32
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+/// Sending and receiving country pairs.
+table Corridor
+	lineageTag: c761aedb-5bde-5758-bf52-4343e1d9752f
+
+	column 'Corridor key'
+		dataType: string
+		isHidden
+		lineageTag: ece8ce97-2296-5d09-8914-ce67c1cc1814
+		summarizeBy: none
+		sourceColumn: corridor_key
+
+		annotation SummarizationSetBy = User
+
+	column Corridor
+		dataType: string
+		lineageTag: b976a296-d546-5bcd-89e9-c253f5c93562
+		summarizeBy: none
+		sourceColumn: corridor_name
+
+		annotation SummarizationSetBy = User
+
+	column From
+		dataType: string
+		lineageTag: d59e59e6-8adf-55a8-8965-6f5c3675115f
+		summarizeBy: none
+		sourceColumn: sending_country
+
+		annotation SummarizationSetBy = User
+
+	column To
+		dataType: string
+		lineageTag: 04c910e6-6b8d-514f-8e48-a9accfd4a141
+		summarizeBy: none
+		sourceColumn: receiving_country
+
+		annotation SummarizationSetBy = User
+
+	column 'From region'
+		dataType: string
+		lineageTag: 51ca46dc-7f66-57b7-8685-f696b243c8d9
+		summarizeBy: none
+		sourceColumn: sending_region
+
+		annotation SummarizationSetBy = User
+
+	column 'To region'
+		dataType: string
+		lineageTag: 480bd3d5-b4bd-58ed-9c81-43294b3dd8ae
+		summarizeBy: none
+		sourceColumn: receiving_region
+
+		annotation SummarizationSetBy = User
+
+	column 'Focus market'
+		dataType: string
+		lineageTag: 5e399e4a-d0ad-541e-8e1a-28a32abdb5a3
+		summarizeBy: none
+		sourceColumn: focus_market
+
+		annotation SummarizationSetBy = User
+
+	column 'Quarters observed'
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a8e7905-f9ee-5e46-8e36-c0db6326d77b
+		summarizeBy: none
+		sourceColumn: observed_quarters
+
+		annotation SummarizationSetBy = User
+
+	column 'Is active'
+		dataType: boolean
+		isHidden
+		lineageTag: 32fc3647-3da5-5961-a890-5e20b2db7b17
+		summarizeBy: none
+		sourceColumn: is_active
+
+		annotation SummarizationSetBy = User
+
+	partition Corridor = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "corridor.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

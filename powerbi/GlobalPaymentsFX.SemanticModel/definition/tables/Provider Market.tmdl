@@ -1,0 +1,196 @@
+/// Grain: quarter, corridor, amount, provider. Cheapest offer and ranks.
+table 'Provider Market'
+	lineageTag: 67f9cf28-9ba4-5b1f-9a96-d5cea81ec442
+
+	column 'Period key'
+		dataType: string
+		isHidden
+		lineageTag: 62a43a38-e546-5e14-9057-fb568d0f7a00
+		summarizeBy: none
+		sourceColumn: period_key
+
+		annotation SummarizationSetBy = User
+
+	column 'Corridor key'
+		dataType: string
+		isHidden
+		lineageTag: 3e98c2d6-02f7-54ff-8624-67621f595e57
+		summarizeBy: none
+		sourceColumn: corridor_key
+
+		annotation SummarizationSetBy = User
+
+	column 'Sending ISO3'
+		dataType: string
+		isHidden
+		lineageTag: 71b94269-15b2-5bee-81fa-a5593d0d3164
+		summarizeBy: none
+		sourceColumn: sending_iso3
+
+		annotation SummarizationSetBy = User
+
+	column 'Receiving ISO3'
+		dataType: string
+		isHidden
+		lineageTag: bded1db6-52b4-5dc0-9115-001aa0d414c4
+		summarizeBy: none
+		sourceColumn: receiving_iso3
+
+		annotation SummarizationSetBy = User
+
+	column 'Provider key'
+		dataType: string
+		isHidden
+		lineageTag: 45b1ae4b-4e9c-590e-b077-0aab613d96d7
+		summarizeBy: none
+		sourceColumn: provider_key
+
+		annotation SummarizationSetBy = User
+
+	column 'Amount US$'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9923067c-faa7-5aa3-8525-f630365f124c
+		summarizeBy: none
+		sourceColumn: amount_usd
+
+		annotation SummarizationSetBy = User
+
+	column 'Provider count'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a61577d4-1fa8-5d5a-a319-9e0647ccbe65
+		summarizeBy: none
+		sourceColumn: provider_count
+
+		annotation SummarizationSetBy = User
+
+	column 'Best cost %'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 1704ca92-a8f3-54b6-a07f-1f7c84ca3920
+		summarizeBy: none
+		sourceColumn: best_total_cost_pct
+
+		annotation SummarizationSetBy = User
+
+	column 'Lowest fee %'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 70980c86-031d-55c7-b767-6547a55856c2
+		summarizeBy: none
+		sourceColumn: lowest_fee_pct
+
+		annotation SummarizationSetBy = User
+
+	column 'Best offer FX margin %'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 4f090537-d113-5d8b-8a79-d9fb796763b1
+		summarizeBy: none
+		sourceColumn: best_offer_fx_margin_pct
+
+		annotation SummarizationSetBy = User
+
+	column 'Premium to median pts'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 25155a28-67f8-5dbc-82f7-67641c7a144a
+		summarizeBy: none
+		sourceColumn: premium_to_median_pts
+
+		annotation SummarizationSetBy = User
+
+	column 'Premium to lowest pts'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 7baa468d-42d9-5f9f-a078-630b713c97b2
+		summarizeBy: none
+		sourceColumn: premium_to_lowest_pts
+
+		annotation SummarizationSetBy = User
+
+	column 'Rank on fee'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d394bdbc-78d2-5b0a-a96f-0de2575181db
+		summarizeBy: none
+		sourceColumn: rank_on_fee
+
+		annotation SummarizationSetBy = User
+
+	column 'Rank on total'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e9d2a2ee-ebfc-561d-bac5-7bb3ca8e666a
+		summarizeBy: none
+		sourceColumn: rank_on_total
+
+		annotation SummarizationSetBy = User
+
+	column 'Places lost after FX'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 861eda4d-4e87-550e-b676-6bda57196af9
+		summarizeBy: none
+		sourceColumn: places_lost_after_fx
+
+		annotation SummarizationSetBy = User
+
+	column 'Is cheapest'
+		dataType: boolean
+		isHidden
+		lineageTag: ed4dc225-43fe-54cb-b2e0-0359e637d0cb
+		summarizeBy: none
+		sourceColumn: is_cheapest
+
+		annotation SummarizationSetBy = User
+
+	column 'Is top three'
+		dataType: boolean
+		isHidden
+		lineageTag: 560dcde8-772f-5cbe-b7b2-701f9db38819
+		summarizeBy: none
+		sourceColumn: is_top_three
+
+		annotation SummarizationSetBy = User
+
+	column 'Has conversion'
+		dataType: boolean
+		isHidden
+		lineageTag: abaf2e94-b212-5c69-a8bf-3d6ced0fbbf9
+		summarizeBy: none
+		sourceColumn: has_conversion
+
+		annotation SummarizationSetBy = User
+
+	column 'Rolling volatility pts'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 7614f277-af74-582e-8439-aa7849bd3726
+		summarizeBy: none
+		sourceColumn: rolling_8_stddev_pts
+
+		annotation SummarizationSetBy = User
+
+	partition 'Provider Market' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "provider_market.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

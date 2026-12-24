@@ -1,0 +1,19 @@
+version: 2
+seeds:
+- name: provider_aliases
+  description: Reviewed provider merges that automatic matching cannot make, each with a reason.
+- name: provider_types
+  description: World Bank provider types, standardised, with the published groups each counts in.
+- name: digital_only_mtos
+  description: Members of the World Bank's digital-only MTO index.
+- name: region_supplement
+  description: Geographic regions for high-income countries, which the RPW list leaves blank.
+- name: jurisdiction_screen
+  description: FATF lists of 30 October 2026 and countries with a UK sanctions regime (GOV.UK, March 2026). A screening
+    aid, not legal advice.
+- name: flow_country_aliases
+  description: Country spellings in the inflows file that differ from the RPW list.
+- name: published_benchmarks
+  description: Figures published in World Bank RPW reports, used only for reconciliation.
+- name: scoring_weights
+  description: Hypothetical weights for each strategy scenario.

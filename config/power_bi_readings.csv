@@ -1,0 +1,39 @@
+check_id,value,where_read
+corridors,348,Overview: coverage line
+senders,46,Overview: coverage line
+receivers,97,Overview: coverage line
+providers,398,Overview: coverage line
+avg_200,6.36,Overview: Average cost
+median_200,4.13,Overview: Median cost
+avg_500,4.09,Overview with US$500 selected: Average cost
+median_500,2.80,Overview with US$500 selected: Median cost
+fee_200,4.44,True cost: US$200 column
+fx_200,1.93,True cost: US$200 column
+fx_share_200,30.3,Overview: Exchange rate's share
+change_2011,-2.64,Overview: Change since 2011 Q1
+bank_avg,15.40,Overview: Bank bar
+germany_avg,4.49,Overview with Germany selected: Average cost
+wise_markets,127,Providers: Wise row
+wise_premium,-0.58,Providers: Wise row
+wise_rank,3.9,Providers: Wise row
+xoom_premium,1.49,Providers: Xoom row
+fee_misleads,32.1,True cost: Lowest fee is not the cheapest
+china_typical,8.23,Overview: Germany to China row
+china_best,5.36,Overview: Germany to China row
+china_score,83.9,Opportunities: Germany to China row
+scenario_price,2.50,Opportunities: Scenario price, US$5.00 on US$200
+scenario_contribution,2.50,Opportunities: Contribution per transfer
+scenario_operating,15000,Opportunities: Contribution a month
+scenario_break_even,24000,Opportunities: sentence under the prices
+evidence_led_open,74,Evidence: first chart
+evidence_cost_open,82,Evidence: first chart
+evidence_chance_open,18,Evidence: first chart
+evidence_wise_2017,-3.31,Evidence: Wise row
+evidence_wise_now,-1.07,Evidence: Wise row
+evidence_moneygram_now,-0.18,Evidence: MoneyGram row
+evidence_western_2017,0.55,Evidence: Western Union row
+evidence_western_matched,245,Evidence: Western Union row
+benchmark_200,4.38,Opportunities: benchmark sentence
+benchmark_500,2.84,Opportunities with US$500 selected: benchmark sentence
+evidence_affordability_open,83,Evidence: first chart
+like_for_like,5.51,Overview: Like-for-like cost

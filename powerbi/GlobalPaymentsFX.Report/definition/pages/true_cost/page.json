@@ -1,0 +1,170 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "true_cost",
+  "displayName": "True cost",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "true_cost_quarter",
+      "target": "true_cost_history",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_amount",
+      "target": "true_cost_amounts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_band",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_nav_overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_nav_corridors",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_nav_providers",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_nav_true_cost",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_nav_opportunities",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_nav_evidence",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_nav_methodology",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_quarter",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_amount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_from",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_to",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_type",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_reset",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_reading_panel",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_period",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_headline",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_money",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_note0_16",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_note1_16",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_note2_16",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_traps",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_note0_768",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_note1_768",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_bridge",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_population",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_history",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_amounts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "true_cost_compare",
+      "target": "true_cost_relation",
+      "type": "NoFilter"
+    }
+  ]
+}

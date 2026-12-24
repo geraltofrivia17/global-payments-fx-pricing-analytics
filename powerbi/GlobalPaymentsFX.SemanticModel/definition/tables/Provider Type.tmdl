@@ -1,0 +1,40 @@
+/// World Bank provider classification of each service.
+table 'Provider Type'
+	lineageTag: c4cc825d-059e-5762-8535-29ce24998864
+
+	column 'Provider type id'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 536b7b3c-9840-545e-9deb-22dfa354f18f
+		summarizeBy: none
+		sourceColumn: provider_type_id
+
+		annotation SummarizationSetBy = User
+
+	column 'Detailed type'
+		dataType: string
+		lineageTag: 497bef01-b27e-50d2-90ad-f74076313c9c
+		summarizeBy: none
+		sourceColumn: provider_type
+
+		annotation SummarizationSetBy = User
+
+	column 'Provider type'
+		dataType: string
+		lineageTag: 08310891-c5b4-5ded-bd95-a3b46fdd194c
+		summarizeBy: none
+		sourceColumn: comparison_group
+
+		annotation SummarizationSetBy = User
+
+	partition 'Provider Type' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "provider_type.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

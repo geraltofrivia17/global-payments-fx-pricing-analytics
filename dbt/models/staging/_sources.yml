@@ -1,0 +1,18 @@
+version: 2
+sources:
+  - name: raw
+    description: Source files loaded as text by payments_pricing.ingest. Never modified after loading.
+    schema: raw
+    tables:
+      - name: rpw_to_2016q1
+        description: RPW workbook, sheet "Dataset (up to Q1 2016)".
+      - name: rpw_from_2016q2
+        description: RPW workbook, sheet "Dataset (from Q2 2016)".
+      - name: rpw_countries
+        description: RPW workbook, sheet "Countries" (World Bank classification, Q3 2025).
+      - name: remittance_inflows
+        description: World Bank country-level remittance inflows, long format. Country totals, not corridors.
+      - name: wdi_exchange_rates
+        description: WDI PA.NUS.FCRF, local currency per US$, annual average.
+      - name: source_files
+        description: One row per loaded file with URL, size, SHA-256, licence and load time.

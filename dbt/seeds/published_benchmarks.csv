@@ -1,0 +1,53 @@
+benchmark_id,report_issue,period,amount_usd,metric,segment,published_pct
+g_2021q2,39,2021_2Q,200,global_average,Global,6.30
+g_2021q3,39,2021_3Q,200,global_average,Global,6.30
+g_2022q3,44,2022_3Q,200,global_average,Global,6.30
+g_2022q4,44,2022_4Q,200,global_average,Global,6.24
+g_2023q4,49,2023_4Q,200,global_average,Global,6.39
+g_2024q1,49,2024_1Q,200,global_average,Global,6.35
+g_2024q2,50,2024_2Q,200,global_average,Global,6.65
+g_2024q3,52,2024_3Q,200,global_average,Global,6.62
+g_2024q4,52,2024_4Q,200,global_average,Global,6.26
+g_2025q1,53,2025_1Q,200,global_average,Global,6.49
+g_2025q3,54,2025_3Q,200,global_average,Global,6.36
+g500_2024q4,53,2024_4Q,500,global_average,Global,4.11
+g500_2025q1,53,2025_1Q,500,global_average,Global,4.26
+r_eap,53,2025_1Q,200,receiving_region,East Asia & Pacific,5.76
+r_eca,53,2025_1Q,200,receiving_region,Europe & Central Asia,7.94
+r_lac,53,2025_1Q,200,receiving_region,Latin America & Caribbean,5.72
+r_mena,53,2025_1Q,200,receiving_region,Middle East & North Africa,6.25
+r_sa,53,2025_1Q,200,receiving_region,South Asia,4.80
+r_ssa,53,2025_1Q,200,receiving_region,Sub-Saharan Africa,8.78
+t_bank,53,2025_1Q,200,provider_type,Bank,14.55
+t_mto,53,2025_1Q,200,provider_type,MTO,5.04
+t_post,53,2025_1Q,200,provider_type,Post office,7.71
+t_mobile,53,2025_1Q,200,provider_type,Mobile operator,4.97
+d_digital,53,2025_1Q,200,digital,Digital,4.85
+d_nondigital,53,2025_1Q,200,digital,Not digital,7.16
+p_cash,53,2025_1Q,200,payment_instrument,Cash,6.92
+p_bank,53,2025_1Q,200,payment_instrument,Bank account,8.81
+p_card,53,2025_1Q,200,payment_instrument,Card,4.68
+p_mobile,53,2025_1Q,200,payment_instrument,Mobile money,3.63
+s_can,53,2025_1Q,200,sending_country,CAN,5.98
+s_fra,53,2025_1Q,200,sending_country,FRA,5.14
+s_deu,53,2025_1Q,200,sending_country,DEU,6.02
+s_ita,53,2025_1Q,200,sending_country,ITA,8.45
+s_jpn,53,2025_1Q,200,sending_country,JPN,7.11
+s_gbr,53,2025_1Q,200,sending_country,GBR,5.20
+s_usa,53,2025_1Q,200,sending_country,USA,5.56
+s_aus,53,2025_1Q,200,sending_country,AUS,5.11
+s_bra,53,2025_1Q,200,sending_country,BRA,9.96
+s_kor,53,2025_1Q,200,sending_country,KOR,5.60
+s_sau,53,2025_1Q,200,sending_country,SAU,5.23
+s_zaf,53,2025_1Q,200,sending_country,ZAF,15.23
+s500_deu,53,2025_1Q,500,sending_country,DEU,4.10
+s500_gbr,53,2025_1Q,500,sending_country,GBR,3.93
+s500_usa,53,2025_1Q,500,sending_country,USA,3.81
+d_bra,53,2025_1Q,200,receiving_country,BRA,6.59
+d_chn,53,2025_1Q,200,receiving_country,CHN,6.72
+d_ind,53,2025_1Q,200,receiving_country,IND,5.12
+d_idn,53,2025_1Q,200,receiving_country,IDN,5.57
+d_mex,53,2025_1Q,200,receiving_country,MEX,4.98
+d_zaf,53,2025_1Q,200,receiving_country,ZAF,6.95
+d_tur,53,2025_1Q,200,receiving_country,TUR,5.31
+i_mto,53,2025_1Q,200,international_mto_index,Western Union and MoneyGram,5.91

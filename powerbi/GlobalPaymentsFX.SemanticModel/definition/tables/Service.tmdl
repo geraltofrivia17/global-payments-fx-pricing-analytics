@@ -1,0 +1,75 @@
+/// How a transfer is paid for, started, received and timed.
+table Service
+	lineageTag: edb2c7c9-3a1f-5b7b-b55e-0cb4c3aa695e
+
+	column 'Service id'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c23b2efa-eae2-5aa5-9cbc-ea491bac0e0a
+		summarizeBy: none
+		sourceColumn: service_id
+
+		annotation SummarizationSetBy = User
+
+	column 'Payment method'
+		dataType: string
+		lineageTag: cd3ce93d-92bb-547c-b9d4-575434c0dc0b
+		summarizeBy: none
+		sourceColumn: payment_method
+
+		annotation SummarizationSetBy = User
+
+	column 'Access channel'
+		dataType: string
+		lineageTag: ca908584-681f-5fbc-89c6-a2ceaf5ebf10
+		summarizeBy: none
+		sourceColumn: access_channel
+
+		annotation SummarizationSetBy = User
+
+	column 'Receiving method'
+		dataType: string
+		lineageTag: 0bae2d3d-6eae-57b8-8f3c-af4c94bc7e60
+		summarizeBy: none
+		sourceColumn: receiving_method
+
+		annotation SummarizationSetBy = User
+
+	column Speed
+		dataType: string
+		lineageTag: 5f1bf568-d41b-5dde-a01d-6c89e2eb511f
+		summarizeBy: none
+		sourceColumn: speed
+		sortByColumn: 'Speed order'
+
+		annotation SummarizationSetBy = User
+
+	column 'Speed order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ccc8dfbf-e517-58e8-a327-95f79d5957ea
+		summarizeBy: none
+		sourceColumn: speed_order
+
+		annotation SummarizationSetBy = User
+
+	column 'Digital status'
+		dataType: string
+		lineageTag: 3ed6978b-d976-5cb4-9316-68dd5ae22f42
+		summarizeBy: none
+		sourceColumn: digital_status
+
+		annotation SummarizationSetBy = User
+
+	partition Service = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "service.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

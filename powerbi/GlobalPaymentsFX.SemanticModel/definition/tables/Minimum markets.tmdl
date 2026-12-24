@@ -1,0 +1,17 @@
+table 'Minimum markets'
+	lineageTag: 8d9748eb-d3e0-5081-9379-4f287a2024f4
+
+	column 'Minimum markets'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8eb17570-af13-5e4f-85c3-70e56fca856b
+		summarizeBy: none
+		sourceColumn: [Minimum markets]
+
+		annotation SummarizationSetBy = User
+
+	partition 'Minimum markets' = calculated
+		mode: import
+		source =
+				DATATABLE ( "Minimum markets", INTEGER, { { 5 }, { 10 }, { 20 }, { 40 }, { 80 } } )
+

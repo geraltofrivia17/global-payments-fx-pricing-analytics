@@ -1,0 +1,105 @@
+{
+  "by_income_group": [
+    {
+      "income_group": "Low income",
+      "corridors": 48,
+      "comparable": 25,
+      "average_published_basis": 10.177309741773321,
+      "average": 7.156177767836627,
+      "average_ci95": [
+        5.195789705601776,
+        9.686149182281243
+      ],
+      "typical_provider": 6.7822000000000005,
+      "three_cheapest": 4.885466666666667,
+      "share_of_corridors_above_5pct": 60.0,
+      "share_where_three_cheapest_below_3pct": 52.0,
+      "providers": 5.88
+    },
+    {
+      "income_group": "Lower middle income",
+      "corridors": 178,
+      "comparable": 142,
+      "average_published_basis": 6.238641300344937,
+      "average": 4.9821486908637755,
+      "average_ci95": [
+        4.593909424356123,
+        5.389921515980759
+      ],
+      "typical_provider": 3.9905281690140844,
+      "three_cheapest": 2.317089201877934,
+      "share_of_corridors_above_5pct": 42.25352112676056,
+      "share_where_three_cheapest_below_3pct": 76.05633802816901,
+      "providers": 8.30281690140845
+    },
+    {
+      "income_group": "Upper middle income",
+      "corridors": 102,
+      "comparable": 79,
+      "average_published_basis": 6.791529733376038,
+      "average": 6.140315738862717,
+      "average_ci95": [
+        5.575760796339124,
+        6.757205743162611
+      ],
+      "typical_provider": 4.659367088607595,
+      "three_cheapest": 2.604810126582279,
+      "share_of_corridors_above_5pct": 56.9620253164557,
+      "share_where_three_cheapest_below_3pct": 73.41772151898735,
+      "providers": 8.746835443037975
+    },
+    {
+      "income_group": "High income",
+      "corridors": 20,
+      "comparable": 18,
+      "average_published_basis": 10.367215579147263,
+      "average": 4.727041422252254,
+      "average_ci95": [
+        3.9733485068016923,
+        5.553918997923089
+      ],
+      "typical_provider": 3.1230555555555557,
+      "three_cheapest": 1.9748148148148148,
+      "share_of_corridors_above_5pct": 27.77777777777778,
+      "share_where_three_cheapest_below_3pct": 66.66666666666666,
+      "providers": 7.222222222222222
+    }
+  ],
+  "same_sender_against_lower_middle": {
+    "observations": 264,
+    "clusters": 31,
+    "coefficients": {
+      "Low income": {
+        "estimate": 2.012966519956107,
+        "std_error": 1.3915203269818952,
+        "ci95": [
+          -0.8288971162223095,
+          4.854830156134524
+        ],
+        "p_value": 0.1583787345953136
+      },
+      "Upper middle income": {
+        "estimate": 1.0194242679047556,
+        "std_error": 0.4511538321444221,
+        "ci95": [
+          0.09804522296145035,
+          1.9408033128480608
+        ],
+        "p_value": 0.031268741888193084
+      },
+      "High income": {
+        "estimate": -0.03484267240340324,
+        "std_error": 0.45174106666486885,
+        "ci95": [
+          -0.9574210102332061,
+          0.8877356654263997
+        ],
+        "p_value": 0.9390324494120005
+      }
+    }
+  },
+  "corridors_above_5pct": 186,
+  "corridors": 348,
+  "comparable_above_5pct": 125,
+  "comparable": 264
+}

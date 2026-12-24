@@ -1,0 +1,42 @@
+model Model
+	culture: en-GB
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-GB
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Period","Amount","Corridor","Sending Country","Receiving Country","Provider","Provider Type","Service","Prices","Provider Market","Corridor Quarter","Opportunity","Backtest","Same Service","Provider Shift","Quality Check","Published Check","DataFolder"]
+
+ref table Period
+ref table Amount
+ref table Corridor
+ref table 'Sending Country'
+ref table 'Receiving Country'
+ref table Provider
+ref table 'Provider Type'
+ref table Service
+ref table Prices
+ref table 'Provider Market'
+ref table 'Corridor Quarter'
+ref table Opportunity
+ref table Backtest
+ref table 'Same Service'
+ref table 'Provider Shift'
+ref table 'Quality Check'
+ref table 'Published Check'
+ref table 'Key Measures'
+ref table Strategy
+ref table 'Minimum markets'
+ref table 'Volume axis'
+ref table 'Cost bridge'
+ref table 'Compare by'
+ref table 'Fee US$'
+ref table 'FX margin %'
+ref table 'Processing cost US$'
+ref table 'Variable cost %'
+ref table 'Fixed cost US$'
+ref table 'Monthly transfers'

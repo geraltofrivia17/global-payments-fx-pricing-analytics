@@ -1,0 +1,9 @@
+provider_key_source,provider_key,reason
+transferwise,wise,TransferWise renamed itself Wise in 2021; the two names never overlap in the data
+moneybookers,skrill,Moneybookers was rebranded Skrill; the two names never overlap in the data
+xpressmoney,xpressmoney,Keeps the two-word spelling as the display name
+pnbphilippinenationalbank,pnbphilippinesnationalbank,Same bank with a misspelt name
+kenyacommercialbankkcb,kcbbank,KCB Bank is the current trading name of Kenya Commercial Bank
+ecobankrapidcash,ecobankrapidtransfer,Same Ecobank remittance product under its earlier name
+smallworldfslcc,smallworld,Small World Financial Services brand recorded with its acquired LCC unit
+smallworldfschoice,smallworld,Small World Financial Services brand recorded with its acquired Choice unit

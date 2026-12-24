@@ -1,0 +1,56 @@
+table 'Compare by'
+	lineageTag: e63ab7e5-92e7-5f6d-b3dd-7f28a277c448
+
+	column 'Compare by'
+		dataType: string
+		lineageTag: 9e4c9060-611e-50d9-9e4a-feaa7bdbe77d
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Compare by Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Compare by Fields'
+
+		annotation SummarizationSetBy = User
+
+	column 'Compare by Fields'
+		dataType: string
+		isHidden
+		lineageTag: aed5ee7b-58a2-5213-a52b-62a8049bd779
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Compare by Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = User
+
+	column 'Compare by Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 135c12bb-2cf4-5169-9d74-9663f9baef9d
+		summarizeBy: none
+		sourceColumn: [Value3]
+
+		annotation Role = Order
+
+		annotation SummarizationSetBy = User
+
+	partition 'Compare by' = calculated
+		mode: import
+		source =
+				{
+					("Provider type", NAMEOF ( 'Provider Type'[Provider type] ), 0),
+					("Receiving region", NAMEOF ( 'Receiving Country'[Receiving region] ), 1),
+					("Sending region", NAMEOF ( 'Sending Country'[Sending region] ), 2),
+					("Payment method", NAMEOF ( 'Service'[Payment method] ), 3),
+					("Receiving method", NAMEOF ( 'Service'[Receiving method] ), 4),
+					("Speed", NAMEOF ( 'Service'[Speed] ), 5),
+					("Digital status", NAMEOF ( 'Service'[Digital status] ), 6)
+				}
+

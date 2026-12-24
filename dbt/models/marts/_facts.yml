@@ -1,0 +1,521 @@
+version: 2
+models:
+- name: fct_transfer_pricing
+  description: 'Grain: one surveyed service at one transfer amount (two rows per source row). The only fact at source
+    detail; every price measure derives from it.'
+  columns:
+  - name: quote_key
+    description: 'Primary key: hash of service_id and amount.'
+    data_tests: &id002
+    - unique
+    - not_null
+  - name: service_id
+    description: Quarter plus World Bank service id.
+    data_tests: &id001
+    - not_null
+  - name: period_key
+    description: Quarter surveyed.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_date')
+          field: period_key
+  - name: corridor_key
+    description: Sending-receiving country pair.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_corridor')
+          field: corridor_key
+  - name: sending_iso3
+    description: Sending country, ISO 3166-1 alpha-3.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_country')
+          field: country_key
+  - name: receiving_iso3
+    description: Receiving country.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_country')
+          field: country_key
+  - name: provider_key
+    description: Provider identity after name matching.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_provider')
+          field: provider_key
+  - name: provider_type_key
+    description: Provider type recorded for this service.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_provider_type')
+          field: provider_type_key
+  - name: service_key
+    description: Payment, access, receiving method and speed.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_service')
+          field: service_key
+  - name: amount_usd
+    description: Nominal survey amount, 200 or 500.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_transfer_amount')
+          field: amount_usd
+  - name: sending_currency
+    description: Currency of amount_lcu and fee_lcu.
+  - name: amount_lcu
+    description: Amount sent in the sending currency, as fixed by the survey.
+  - name: fee_lcu
+    description: Explicit fee in the sending currency.
+  - name: applied_rate
+    description: 'Exchange rate the provider applied: receiving currency per unit of sending currency.'
+  - name: interbank_rate
+    description: Interbank rate recorded by the World Bank, same direction.
+  - name: fx_status
+    description: Converted, No conversion (payout in the sending currency) or Not disclosed.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - Converted
+          - No conversion
+          - Not disclosed
+  - name: fee_pct
+    description: 100 x fee_lcu / amount_lcu.
+  - name: fx_margin_pct
+    description: 'Published FX margin: 100 x (interbank - applied) / interbank.'
+  - name: total_cost_pct
+    description: Published total cost as a percentage of the amount sent.
+  - name: amount_real_usd
+    description: US$ value of amount_lcu at the official average rate for the year.
+  - name: total_cost_usd
+    description: Total cost on the nominal amount, in US$.
+  - name: is_headline
+    description: 'World Bank basis: total present, rate disclosed, not sent from Russia.'
+    data_tests: *id001
+  - name: is_amount_comparable
+    description: Real amount within 30% of the nominal tier.
+    data_tests: *id001
+  - name: is_real_200
+    description: Real amount within 30% of US$200, whichever tier.
+    data_tests: *id001
+  - name: is_comparable
+    description: Headline, comparable amount, undistorted rate and intact cost identity. Basis for cross-corridor
+      comparison.
+    data_tests: *id001
+  - name: is_rate_distorted
+    description: 'FX margin below -5%: the official rate differs from the market rate.'
+    data_tests: *id001
+  - name: is_cost_identity_broken
+    description: Fee plus margin differs from the published total by more than 0.05 points.
+    data_tests: *id001
+  - name: is_currency_label_suspect
+    description: US$ amount stored with a local currency code.
+    data_tests: *id001
+  - name: is_repeat_offer
+    description: Identical to an earlier row in the same quarter.
+    data_tests: *id001
+  - name: headline_status
+    description: Included, or the single reason for exclusion.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - Included
+          - Total cost missing
+          - Exchange rate not disclosed
+          - Sent from Russia
+  - name: collected_on
+    description: Date the price was collected.
+    data_tests: *id001
+- name: fct_provider_performance
+  description: 'Grain: quarter, corridor, amount, provider. A provider''s cheapest offer, ranked against others
+    in the same market.'
+  columns:
+  - name: performance_key
+    description: Primary key.
+    data_tests: *id002
+  - name: period_key
+    description: Quarter.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_date')
+          field: period_key
+  - name: corridor_key
+    description: Corridor.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_corridor')
+          field: corridor_key
+  - name: provider_key
+    description: Provider.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_provider')
+          field: provider_key
+  - name: amount_usd
+    description: 200 or 500.
+    data_tests: *id001
+  - name: offer_count
+    description: Services the provider had in this market.
+    data_tests: *id001
+  - name: provider_count
+    description: Providers in this market.
+    data_tests: *id001
+  - name: best_total_cost_pct
+    description: Provider's lowest total cost.
+    data_tests: *id001
+  - name: avg_total_cost_pct
+    description: Average of the provider's offers.
+    data_tests: *id001
+  - name: best_offer_fee_pct
+    description: Fee part of the cheapest offer.
+  - name: best_offer_fx_margin_pct
+    description: FX margin part of the cheapest offer.
+  - name: lowest_fee_pct
+    description: 'Lowest fee on any offer: what an advert would show.'
+  - name: market_median_cost_pct
+    description: Median provider's cost in this market.
+    data_tests: *id001
+  - name: market_lowest_cost_pct
+    description: Lowest cost in this market.
+    data_tests: *id001
+  - name: premium_to_median_pts
+    description: Points above the median provider.
+    data_tests: *id001
+  - name: premium_to_lowest_pts
+    description: Points above the cheapest provider.
+    data_tests: *id001
+  - name: rank_on_fee
+    description: Rank by lowest fee.
+    data_tests: *id001
+  - name: rank_on_total
+    description: Rank by lowest total cost.
+    data_tests: *id001
+  - name: places_lost_after_fx
+    description: 'rank_on_total minus rank_on_fee. Positive: looks cheaper on fees than it is.'
+    data_tests: *id001
+  - name: is_cheapest
+    description: Ranked first on total cost.
+    data_tests: *id001
+  - name: is_top_three
+    description: Ranked first to third on total cost.
+    data_tests: *id001
+  - name: has_conversion
+    description: At least one offer converts currency.
+    data_tests: *id001
+  - name: change_pts
+    description: Change in cost since last observed here.
+  - name: rank_change
+    description: Change in rank since last observed here.
+  - name: rolling_8_stddev_pts
+    description: Standard deviation of cost over the last 8 observations.
+- name: fct_corridor_summary
+  description: 'Grain: quarter, corridor, amount. Headline population.'
+  columns:
+  - name: corridor_summary_key
+    description: Primary key.
+    data_tests: *id002
+  - name: period_key
+    description: Quarter.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_date')
+          field: period_key
+  - name: corridor_key
+    description: Corridor.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_corridor')
+          field: corridor_key
+  - name: amount_usd
+    description: 200 or 500.
+    data_tests: *id001
+  - name: service_count
+    description: Services averaged.
+    data_tests: *id001
+  - name: avg_total_cost_pct
+    description: Simple average across services (World Bank basis).
+    data_tests: *id001
+  - name: median_total_cost_pct
+    description: Median service.
+    data_tests: *id001
+  - name: min_total_cost_pct
+    description: Cheapest service.
+    data_tests: *id001
+  - name: max_total_cost_pct
+    description: Most expensive service.
+    data_tests: *id001
+  - name: stddev_total_cost_pts
+    description: Standard deviation across services.
+  - name: iqr_total_cost_pts
+    description: Interquartile range.
+  - name: avg_fee_pct
+    description: Average fee.
+  - name: avg_fx_margin_pct
+    description: Average FX margin.
+  - name: converted_share
+    description: Share of services that convert currency.
+  - name: distorted_share
+    description: Share of services with a distorted official rate.
+  - name: is_amount_comparable
+    description: Surveyed amount still near its nominal value.
+    data_tests: *id001
+  - name: amount_real_usd
+    description: Real US$ value of the surveyed amount.
+  - name: provider_count
+    description: Distinct providers.
+    data_tests: *id001
+  - name: is_rankable
+    description: Amount comparable, at least four providers and no distorted official rate.
+    data_tests:
+    - not_null
+  - name: median_provider_cost_pct
+    description: Median of provider cheapest offers.
+    data_tests: *id001
+  - name: best_three_cost_pct
+    description: Average of the three cheapest providers.
+    data_tests: *id001
+  - name: customer_gap_pts
+    description: 'Median provider minus best three: a potential, not realised, saving.'
+    data_tests: *id001
+  - name: all_corridor_median_pct
+    description: Median corridor in that quarter.
+    data_tests: *id001
+  - name: premium_to_corridor_median_pts
+    description: Corridor average minus the median corridor.
+    data_tests: *id001
+  - name: change_pts
+    description: Change since the previous observed quarter.
+  - name: moving_avg_4_pct
+    description: Average of the last four observed quarters.
+    data_tests: *id001
+  - name: rank_most_expensive
+    description: 1 is the most expensive corridor.
+    data_tests: *id001
+  - name: cost_quartile
+    description: 4 is the most expensive quartile.
+    data_tests: *id001
+- name: fct_market_trends
+  description: 'Grain: quarter, amount, segment type, segment. Published World Bank averaging basis.'
+  columns:
+  - name: trend_key
+    description: Primary key.
+    data_tests: *id002
+  - name: period_key
+    description: Quarter.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_date')
+          field: period_key
+  - name: amount_usd
+    description: 200 or 500.
+    data_tests: *id001
+  - name: segment_type
+    description: Which cut of the market.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - Global
+          - Receiving region
+          - Sending country
+          - Provider type
+          - Digital
+  - name: segment
+    description: Segment name.
+    data_tests: *id001
+  - name: service_count
+    description: Services averaged.
+    data_tests: *id001
+  - name: corridor_count
+    description: Corridors covered.
+    data_tests: *id001
+  - name: avg_total_cost_pct
+    description: Average total cost.
+    data_tests: *id001
+  - name: median_total_cost_pct
+    description: Median total cost.
+    data_tests: *id001
+  - name: avg_fee_pct
+    description: Average fee.
+  - name: avg_fx_margin_pct
+    description: Average FX margin.
+  - name: avg_comparable_cost_pct
+    description: Average over services whose amount is still comparable.
+  - name: change_pts
+    description: Change since the previous observed quarter.
+  - name: change_since_start_pts
+    description: Change since the first observed quarter.
+  - name: moving_avg_4_pct
+    description: Four-observation moving average.
+    data_tests: *id001
+  - name: gap_to_sdg_target_pts
+    description: Average minus the 3% UN SDG 10.c target.
+    data_tests: *id001
+- name: fct_pricing_opportunity
+  description: 'Grain: eligible corridor and strategy scenario. A screening score under hypothetical weights, not
+    a forecast of demand or profit.'
+  columns:
+  - name: opportunity_key
+    description: Primary key.
+    data_tests: *id002
+  - name: corridor_key
+    description: Corridor.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_corridor')
+          field: corridor_key
+  - name: scenario
+    description: Strategy scenario.
+    data_tests: *id001
+  - name: opportunity_score
+    description: Weighted sum of component percentiles, 0 to 100.
+    data_tests: *id001
+  - name: scenario_rank
+    description: Rank within the scenario.
+    data_tests: *id001
+  - name: score_cost_level
+    description: Percentile of cost level.
+    data_tests: *id001
+  - name: score_persistence
+    description: Percentile of persistence.
+    data_tests: *id001
+  - name: score_customer_gap
+    description: Percentile of the customer gap.
+    data_tests: *id001
+  - name: score_low_competition
+    description: Percentile of fewest providers.
+    data_tests: *id001
+  - name: score_market_size
+    description: Percentile of receiving-country inflows.
+    data_tests: *id001
+  - name: cost_level_pct
+    description: Median provider cost, four-quarter average.
+    data_tests: *id001
+  - name: avg_total_cost_pct
+    description: Service average, four quarters.
+    data_tests: *id001
+  - name: best_three_cost_pct
+    description: Best-three cost, four quarters.
+    data_tests: *id001
+  - name: customer_gap_pts
+    description: Median provider minus best three.
+    data_tests: *id001
+  - name: provider_count
+    description: Average providers observed.
+    data_tests: *id001
+  - name: persistence_share
+    description: Share of the last 12 observed quarters above the median corridor.
+    data_tests: *id001
+  - name: fx_margin_pct
+    description: Average FX margin, four quarters.
+  - name: receiving_inflow_usd_million
+    description: Total remittances received by the country from everywhere. Not a corridor volume.
+    data_tests: *id001
+  - name: service_observations
+    description: Service prices behind the score.
+    data_tests: *id001
+  - name: fatf_status
+    description: FATF listing on 30 October 2026.
+    data_tests: *id001
+  - name: has_uk_sanctions_regime
+    description: A UK country sanctions regime exists.
+    data_tests: *id001
+  - name: compliance_route
+    description: Whether compliance review comes before commercial work.
+    data_tests: *id001
+- name: fct_data_quality
+  description: 'Grain: quarter and check.'
+  columns:
+  - name: quality_key
+    description: Primary key.
+    data_tests: *id002
+  - name: period_key
+    description: Quarter.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_date')
+          field: period_key
+  - name: check_name
+    description: Check.
+    data_tests: *id001
+  - name: dimension
+    description: Quality dimension.
+    data_tests: *id001
+  - name: rows_flagged
+    description: Rows failing.
+    data_tests: *id001
+  - name: rows_tested
+    description: Rows the check applies to.
+    data_tests: *id001
+  - name: flagged_share
+    description: rows_flagged / rows_tested.
+- name: rpt_published_reconciliation
+  description: 'Grain: one figure from a World Bank RPW report, rebuilt from source rows.'
+  columns:
+  - name: benchmark_id
+    description: Primary key.
+    data_tests: *id002
+  - name: report_issue
+    description: RPW report issue.
+    data_tests: *id001
+  - name: period_key
+    description: Quarter.
+    data_tests: *id001
+  - name: amount_usd
+    description: 200 or 500.
+    data_tests: *id001
+  - name: metric
+    description: Type of figure.
+    data_tests: *id001
+  - name: segment
+    description: Segment.
+    data_tests: *id001
+  - name: published_pct
+    description: Published value.
+    data_tests: *id001
+  - name: rebuilt_pct
+    description: Value rebuilt here.
+  - name: service_count
+    description: Services averaged.
+  - name: difference_pts
+    description: Rebuilt minus published.
+  - name: status
+    description: Matches when equal to two decimals, the precision published.
+    data_tests: *id001

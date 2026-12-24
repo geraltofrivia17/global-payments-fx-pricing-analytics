@@ -1,0 +1,18 @@
+table 'Volume axis'
+	isHidden
+	lineageTag: 1235aad2-7882-5366-a868-72fd14afa5ae
+
+	column Transfers
+		dataType: int64
+		formatString: #,0
+		lineageTag: d14d35ec-5a4e-56e2-968e-7534288210bc
+		summarizeBy: none
+		sourceColumn: [Transfers]
+
+		annotation SummarizationSetBy = User
+
+	partition 'Volume axis' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 100000, 5000 ), "Transfers", [Value] )
+

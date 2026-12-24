@@ -1,0 +1,81 @@
+/// Observed quarters. 2011 Q2, 2011 Q4, 2012 Q2, 2012 Q4 and 2025 Q2 were not collected.
+table Period
+	lineageTag: 5f4116c6-8429-53f9-b88b-e778d31f542e
+
+	column 'Period key'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 27bfbf14-0c04-5071-bec2-2fd28735f112
+		summarizeBy: none
+		sourceColumn: period_key
+
+		annotation SummarizationSetBy = User
+
+	column Quarter
+		dataType: string
+		lineageTag: 52735050-3b20-5f66-a07c-366b56da6d33
+		summarizeBy: none
+		sourceColumn: period_label
+		sortByColumn: 'Period index'
+
+		annotation SummarizationSetBy = User
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: db7b4a98-3782-50d0-9b5f-7e56f84386a9
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = User
+
+	column 'Quarter number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 00acca61-41c5-56ed-9b75-be8957375c98
+		summarizeBy: none
+		sourceColumn: quarter
+
+		annotation SummarizationSetBy = User
+
+	column 'Quarter start'
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: f08b014f-c84d-516d-b03a-6b0daa58719d
+		summarizeBy: none
+		sourceColumn: quarter_start
+
+		annotation SummarizationSetBy = User
+
+	column 'Period index'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9728a3d5-230f-5904-a6cd-e19ec7a6f9e9
+		summarizeBy: none
+		sourceColumn: period_index
+
+		annotation SummarizationSetBy = User
+
+	column Recency
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 42528cc2-bac2-54c1-8929-9c1959f65adb
+		summarizeBy: none
+		sourceColumn: recency
+
+		annotation SummarizationSetBy = User
+
+	partition Period = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "period.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,39 @@
+Metric,Definition,Filter,SQL (dbt),Independent Python,Power BI,Excel,Web page,Largest difference,Tolerance,Status
+Source rows,Rows in both dataset sheets,All quarters,"253,960","253,960",,,,0.0e+00,0,Pass
+Prices in headline figures,"Disclosed rate, total present, not sent from Russia","All quarters, both amounts","485,365","485,365",,,,0.0e+00,0,Pass
+Corridors,Distinct sending-receiving pairs,"2025 Q3, US$200",348,348,348,,348,0.0e+00,0,Pass
+Sending countries,Distinct,"2025 Q3, US$200",46,46,46,,,0.0e+00,0,Pass
+Receiving countries,Distinct,"2025 Q3, US$200",97,97,97,,,0.0e+00,0,Pass
+Providers,Distinct after name matching,"2025 Q3, US$200",398,398,398,,,0.0e+00,0,Pass
+Average cost %,Simple average across services,"2025 Q3, US$200",6.3630,6.3630,6.36,,6.3630,0.0e+00,1e-06,Pass
+Median cost %,Median service,"2025 Q3, US$200",4.1300,4.1300,4.13,,4.1300,0.0e+00,1e-06,Pass
+Average cost %,Simple average across services,"2025 Q3, US$500",4.0850,4.0850,4.09,,4.0850,0.0e+00,1e-06,Pass
+Median cost %,Median service,"2025 Q3, US$500",2.8000,2.8000,2.80,,2.8000,0.0e+00,1e-06,Pass
+Like-for-like average %,"Prices really worth US$140 to US$260, from either amount",2025 Q3,5.5066,5.5066,5.51,,5.5100,6.2e-15,1e-06,Pass
+Average fee %,100 x fee / amount,"2025 Q3, US$200",4.4358,4.4358,4.44,,4.4358,0.0e+00,1e-06,Pass
+Average FX margin %,Published margin,"2025 Q3, US$200",1.9264,1.9264,1.93,,1.9264,4.4e-16,1e-06,Pass
+FX share of cost %,Average margin / average cost,"2025 Q3, US$200",30.2757,30.2757,30.3,,,3.6e-15,1e-06,Pass
+Change since 2011 Q1 (pts),Average now minus average then,US$200,-2.6394,-2.6394,-2.64,,,3.6e-15,1e-06,Pass
+Bank average cost %,Provider type Bank only,"2025 Q3, US$200",15.4004,15.4004,15.40,,15.4004,5.3e-15,1e-06,Pass
+Digital average cost %,"Online, not paid or received in cash","2025 Q3, US$200",4.5930,4.5930,,,4.5930,1.8e-15,1e-06,Pass
+UK average cost %,Average across services sent from the UK,"2025 Q3, US$200",4.6136,4.6136,,,,0.0e+00,1e-06,Pass
+Germany average cost %,Average across services sent from Germany,"2025 Q3, US$200",4.4858,4.4858,4.49,,,0.0e+00,1e-06,Pass
+Germany to China average cost %,Average across services,"2025 Q3, US$200",9.3769,9.3769,,9.3769,9.3769,0.0e+00,1e-06,Pass
+Wise: corridors observed,Corridors with at least one offer,"2025 Q3, US$200",127,127,127,,127,0.0e+00,0,Pass
+Wise: premium to median (pts),"Cheapest offer minus median provider, middle corridor","2025 Q3, US$200",-0.5800,-0.5800,-0.58,,-0.5800,0.0e+00,1e-06,Pass
+Wise: average rank on total cost,Rank within corridor,"2025 Q3, US$200",3.9213,3.9213,3.9,,3.9213,0.0e+00,1e-06,Pass
+Xoom: premium to median (pts),"Cheapest offer minus median provider, middle corridor","2025 Q3, US$200",1.4925,1.4925,1.49,,1.4925,0.0e+00,1e-06,Pass
+Corridors where the lowest fee is not cheapest %,At least 4 providers,"2025 Q3, US$200",32.1000,32.0755,32.1,,,2.5e-02,0.05,Pass
+Germany to China: typical provider %,"Median provider, one survey","2025 Q3, US$200",8.5100,8.5100,,8.5100,8.5100,0.0e+00,1e-06,Pass
+Germany to China: typical provider %,"Median provider, four-survey average",US$200,8.2250,8.2250,8.23,,8.2250,0.0e+00,1e-06,Pass
+Germany to China: three cheapest %,"Average of three cheapest, four surveys",US$200,5.3608,5.3608,5.36,,5.3608,3.3e-10,1e-06,Pass
+UK to Rwanda: typical provider %,"Median provider, four-survey average",US$200,6.2988,6.2988,,,,0.0e+00,1e-06,Pass
+UK to Rwanda: three cheapest %,"Average of three cheapest, four surveys",US$200,3.3708,3.3708,,,,3.3e-10,1e-06,Pass
+Germany to China: opportunity score,Evidence-led weights,Eligible corridors,83.9431,83.9431,83.9,,,0.0e+00,0.001,Pass
+Scenario benchmark %,"Median provider, four-survey average, scored corridors",US$200,4.3844,4.3844,4.38,,,3.4e-11,1e-06,Pass
+Scenario benchmark %,"Median provider, four-survey average, scored corridors",US$500,2.8435,2.8435,2.84,,,3.3e-11,1e-06,Pass
+Scenario: proposed price %,(Fee + amount x margin) / amount,Base case,,2.5000,2.50,2.5000,,0.0e+00,1e-06,Pass
+Scenario: contribution per transfer US$,Price minus variable cost,Base case,,2.5000,2.50,2.5000,,0.0e+00,1e-06,Pass
+Scenario: operating contribution US$,Contribution minus fixed cost,Base case,,"15,000","15,000","15,000",,0.0e+00,1e-06,Pass
+Scenario: break-even transfers,"Fixed cost / contribution, rounded up",Base case,,"24,000","24,000","24,000",,0.0e+00,0,Pass
+Scenario: extra volume needed %,Current / proposed contribution - 1,Base case,,80,,80,,0.0e+00,1e-06,Pass

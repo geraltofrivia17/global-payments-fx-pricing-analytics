@@ -1,0 +1,34 @@
+/// Surveyed transfer amounts.
+table Amount
+	lineageTag: 5454f568-6a57-52cd-9cfe-9cab0548c81f
+
+	column 'Amount US$'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 56655a87-cfcf-57b5-9e72-518fe13614ee
+		summarizeBy: none
+		sourceColumn: amount_usd
+
+		annotation SummarizationSetBy = User
+
+	column 'Transfer amount'
+		dataType: string
+		lineageTag: 9fa418dc-595e-5cf1-a109-2cd0c2c2095a
+		summarizeBy: none
+		sourceColumn: amount_label
+		sortByColumn: 'Amount US$'
+
+		annotation SummarizationSetBy = User
+
+	partition Amount = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "amount.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

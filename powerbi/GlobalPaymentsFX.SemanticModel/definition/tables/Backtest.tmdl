@@ -1,0 +1,59 @@
+/// Grain: ranking rule and starting year. Top 20 corridors picked then, checked four surveys later.
+table Backtest
+	lineageTag: 754274da-8d64-59fe-82e6-f5e719b00240
+
+	column 'Ranking rule'
+		dataType: string
+		lineageTag: 7a2ccb69-4794-56a4-bf73-f01e009d5b8b
+		summarizeBy: none
+		sourceColumn: rule
+
+		annotation SummarizationSetBy = User
+
+	column 'Starting year'
+		dataType: int64
+		formatString: 0
+		lineageTag: e603d673-9915-5b57-bdc9-06ad551352c9
+		summarizeBy: none
+		sourceColumn: start_year
+
+		annotation SummarizationSetBy = User
+
+	column 'Held back'
+		dataType: boolean
+		lineageTag: 49d62990-6932-565a-8bc1-1c271ee05a43
+		summarizeBy: none
+		sourceColumn: held_back
+
+		annotation SummarizationSetBy = User
+
+	column 'Corridors measured'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 6f8771c7-cead-5071-bd96-f6fa3d3ad536
+		summarizeBy: none
+		sourceColumn: measured
+
+		annotation SummarizationSetBy = User
+
+	column 'Corridors still open'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: f525b281-8fda-5d95-af3c-804759608c02
+		summarizeBy: none
+		sourceColumn: still_open
+
+		annotation SummarizationSetBy = User
+
+	partition Backtest = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "backtest.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

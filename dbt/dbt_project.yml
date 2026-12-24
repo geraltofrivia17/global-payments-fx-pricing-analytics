@@ -1,0 +1,50 @@
+name: payments_pricing
+version: "1.0.0"
+config-version: 2
+profile: payments_pricing
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target"]
+
+vars:
+  headline_period: "2025_3Q"
+  # A surveyed amount counts as "about US$200/500" when its real value is within this band.
+  # 30% keeps sterling and euro senders in throughout: at 25% they drop out in 2022 only because
+  # the dollar was strong (GBP 120 was worth US$148). See docs/decision_log.md.
+  amount_band: 0.30
+  # FX margins below this are almost always an official rate that differs from the market rate.
+  distorted_margin_floor: -5
+  # Tolerances, in percentage points
+  cost_identity_tolerance: 0.05
+  margin_recalc_tolerance: 0.5
+  # UN SDG target 10.c for remittance cost, in percent
+  sdg_target_pct: 3
+  # Opportunity scoring looks at the latest four observed quarters (2024 Q3 to 2025 Q3)
+  opportunity_window: 4
+  persistence_window: 12
+  min_providers: 4
+  # CI builds on a small synthetic fixture where published figures cannot be reproduced
+  full_source: true
+
+models:
+  payments_pricing:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: table
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  payments_pricing:
+    +schema: seeds
+
+flags:
+  send_anonymous_usage_stats: false

@@ -1,0 +1,30 @@
+table Strategy
+	lineageTag: 836a8fa6-4a6a-53d3-ba3f-2c5abe806d78
+
+	column Strategy
+		dataType: string
+		lineageTag: ecdc0152-a6f4-5f20-999f-34d88bd77b57
+		summarizeBy: none
+		sourceColumn: [Strategy]
+		sortByColumn: 'Strategy order'
+
+		annotation SummarizationSetBy = User
+
+	column 'Strategy order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1e078762-d1a9-5acd-9ae8-d1d86b6f0b0e
+		summarizeBy: none
+		sourceColumn: [Strategy order]
+
+		annotation SummarizationSetBy = User
+
+	partition Strategy = calculated
+		mode: import
+		source =
+				DATATABLE (
+					"Strategy", STRING, "Strategy order", INTEGER,
+					{ { "Evidence-led", 1 }, { "Customer affordability", 2 }, { "Competitive pricing", 3 }, { "Market expansion", 4 } }
+				)
+

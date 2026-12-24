@@ -1,0 +1,59 @@
+/// Grain: quarter and check.
+table 'Quality Check'
+	lineageTag: a39242c7-11c7-5aca-8ad6-f0938dc8753e
+
+	column 'Period key'
+		dataType: string
+		isHidden
+		lineageTag: 7b384625-8c65-581f-bcbe-19e3bdd979c4
+		summarizeBy: none
+		sourceColumn: period_key
+
+		annotation SummarizationSetBy = User
+
+	column Check
+		dataType: string
+		lineageTag: 9867cd84-b34d-51d0-b5e0-f3a4fdeb0736
+		summarizeBy: none
+		sourceColumn: check_name
+
+		annotation SummarizationSetBy = User
+
+	column 'Quality dimension'
+		dataType: string
+		lineageTag: 9acc4f95-0bde-5b2f-9dbb-f8e31d0e2047
+		summarizeBy: none
+		sourceColumn: dimension
+
+		annotation SummarizationSetBy = User
+
+	column 'Rows flagged count'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 21213ef1-8682-5d46-868f-353d5d337d3a
+		summarizeBy: none
+		sourceColumn: rows_flagged
+
+		annotation SummarizationSetBy = User
+
+	column 'Rows tested count'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 878ccdc2-71f7-533b-aa56-2203dbb0f73f
+		summarizeBy: none
+		sourceColumn: rows_tested
+
+		annotation SummarizationSetBy = User
+
+	partition 'Quality Check' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "quality_check.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

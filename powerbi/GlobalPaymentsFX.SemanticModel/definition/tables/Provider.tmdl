@@ -1,0 +1,56 @@
+/// Provider identities after name matching.
+table Provider
+	lineageTag: 269c834d-1e2e-5148-8f94-5c9abb4b7049
+
+	column 'Provider key'
+		dataType: string
+		isHidden
+		lineageTag: b02ba422-dd1d-58a5-8796-640d732ab3bd
+		summarizeBy: none
+		sourceColumn: provider_key
+
+		annotation SummarizationSetBy = User
+
+	column Provider
+		dataType: string
+		lineageTag: f7a68e4b-1b73-5410-a4ba-06ef672b270e
+		summarizeBy: none
+		sourceColumn: provider_name
+
+		annotation SummarizationSetBy = User
+
+	column 'Provider main type'
+		dataType: string
+		lineageTag: a7e9e185-81c3-50f7-98e6-0bc35cdede59
+		summarizeBy: none
+		sourceColumn: provider_group
+
+		annotation SummarizationSetBy = User
+
+	column 'Is digital-only MTO'
+		dataType: boolean
+		lineageTag: 23a561eb-dc79-5adb-b296-2d5bae73a944
+		summarizeBy: none
+		sourceColumn: is_digital_only_mto
+
+		annotation SummarizationSetBy = User
+
+	column 'Corridors in latest quarter'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 6d251125-fd4e-57c2-942a-fd9c2ab1cac2
+		summarizeBy: none
+		sourceColumn: corridors_latest
+
+		annotation SummarizationSetBy = User
+
+	partition Provider = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "provider.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

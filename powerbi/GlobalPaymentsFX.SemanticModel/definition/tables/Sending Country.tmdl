@@ -1,0 +1,47 @@
+/// Country role: where the money is sent from.
+table 'Sending Country'
+	lineageTag: 636d7d21-9b54-5c04-9cfa-4257c4a746c9
+
+	column 'Sending key'
+		dataType: string
+		isHidden
+		lineageTag: 13290d71-a2d9-51f9-8ff6-5c678e3e93d7
+		summarizeBy: none
+		sourceColumn: country_key
+
+		annotation SummarizationSetBy = User
+
+	column 'Sending country'
+		dataType: string
+		lineageTag: 907e2acd-e8ec-5007-a51e-1107c49eb73d
+		summarizeBy: none
+		sourceColumn: country_name
+
+		annotation SummarizationSetBy = User
+
+	column 'Sending region'
+		dataType: string
+		lineageTag: e09a0948-94bb-540a-b0c8-0e4057459b7c
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = User
+
+	column 'Sending income group'
+		dataType: string
+		lineageTag: c5c05e83-095e-568c-9f7a-f135e343826f
+		summarizeBy: none
+		sourceColumn: income_group
+
+		annotation SummarizationSetBy = User
+
+	partition 'Sending Country' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "sending_country.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

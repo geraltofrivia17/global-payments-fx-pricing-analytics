@@ -1,0 +1,24 @@
+table 'Variable cost %'
+	lineageTag: d44076fd-ba8b-51b8-be8e-c74d01ebd59b
+
+	/// Selected Variable cost %. ASSUMPTION, default 0.5.
+	measure 'Variable cost % value' =
+			SELECTEDVALUE ( 'Variable cost %'[Variable cost %], 0.5 )
+		formatString: 0.00"%"
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 7431b756-09bb-5584-93ac-253265300afd
+
+	column 'Variable cost %'
+		dataType: double
+		formatString: 0.00"%"
+		lineageTag: faa2d990-8efd-527c-98f3-bb9960737009
+		summarizeBy: none
+		sourceColumn: [Variable cost %]
+
+		annotation SummarizationSetBy = User
+
+	partition 'Variable cost %' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 3, 0.05 ), "Variable cost %", [Value] )
+

@@ -1,0 +1,72 @@
+/// Grain: provider. Only corridors where it was surveyed in 2017 and in the latest four surveys.
+table 'Provider Shift'
+	lineageTag: ebf3d3c7-5fea-53b9-b754-3bf1fef9ff09
+
+	column 'Provider name'
+		dataType: string
+		lineageTag: 26e5c30e-320c-5a2e-8185-3a36b639135f
+		summarizeBy: none
+		sourceColumn: provider
+
+		annotation SummarizationSetBy = User
+
+	column 'Matched corridors count'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: df7164ce-59fc-5375-8c70-c84cffe66220
+		summarizeBy: none
+		sourceColumn: matched
+
+		annotation SummarizationSetBy = User
+
+	column 'Gap before'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 809177c1-6074-5984-b5a3-63c8dc4f08bd
+		summarizeBy: none
+		sourceColumn: gap_before
+
+		annotation SummarizationSetBy = User
+
+	column 'Gap now'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: c8bed7b1-eab4-5208-b163-c6be12cbea94
+		summarizeBy: none
+		sourceColumn: gap_now
+
+		annotation SummarizationSetBy = User
+
+	column 'Price change'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: bbc29ca6-cd41-5f92-92b0-92114dafebe6
+		summarizeBy: none
+		sourceColumn: price_change
+
+		annotation SummarizationSetBy = User
+
+	column 'Market change'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 58e0ada6-2c96-5ba9-9fa9-dd2ec87dd926
+		summarizeBy: none
+		sourceColumn: market_change
+
+		annotation SummarizationSetBy = User
+
+	partition 'Provider Shift' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "provider_shift.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

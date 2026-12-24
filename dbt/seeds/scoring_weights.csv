@@ -1,0 +1,21 @@
+scenario,component,weight
+Customer affordability,cost_level,0.40
+Customer affordability,persistence,0.25
+Customer affordability,customer_gap,0.25
+Customer affordability,low_competition,0.05
+Customer affordability,market_size,0.05
+Competitive pricing,cost_level,0.15
+Competitive pricing,persistence,0.10
+Competitive pricing,customer_gap,0.45
+Competitive pricing,low_competition,0.25
+Competitive pricing,market_size,0.05
+Market expansion,cost_level,0.20
+Market expansion,persistence,0.10
+Market expansion,customer_gap,0.15
+Market expansion,low_competition,0.15
+Market expansion,market_size,0.40
+Evidence-led,cost_level,0.20
+Evidence-led,persistence,0.40
+Evidence-led,customer_gap,0.20
+Evidence-led,low_competition,0.10
+Evidence-led,market_size,0.10

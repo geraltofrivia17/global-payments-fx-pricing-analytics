@@ -1,0 +1,24 @@
+table 'Monthly transfers'
+	lineageTag: 54aa6e45-4514-569e-9c56-b570747af14e
+
+	/// Selected Monthly transfers. ASSUMPTION, default 30,000.
+	measure 'Monthly transfers value' =
+			SELECTEDVALUE ( 'Monthly transfers'[Monthly transfers], 30000 )
+		formatString: #,0
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: b6606463-cc10-531b-9f95-16476cfd45ea
+
+	column 'Monthly transfers'
+		dataType: double
+		formatString: #,0
+		lineageTag: 1db97cd3-88b6-54b8-b2a5-fb93e2e0c816
+		summarizeBy: none
+		sourceColumn: [Monthly transfers]
+
+		annotation SummarizationSetBy = User
+
+	partition 'Monthly transfers' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 200000, 1000 ), "Monthly transfers", [Value] )
+

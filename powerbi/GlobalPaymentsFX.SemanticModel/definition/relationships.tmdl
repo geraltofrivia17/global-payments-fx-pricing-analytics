@@ -1,0 +1,99 @@
+relationship f270d96a-4489-5e28-bc10-6aed02caedf2
+	fromColumn: Prices.'Corridor key'
+	toColumn: Corridor.'Corridor key'
+
+relationship cd59bc33-8278-58ad-823a-f1dcc492f695
+	fromColumn: Prices.'Sending ISO3'
+	toColumn: 'Sending Country'.'Sending key'
+
+relationship 45ccff4b-9c9b-566c-8354-d342dc42c366
+	fromColumn: Prices.'Receiving ISO3'
+	toColumn: 'Receiving Country'.'Receiving key'
+
+relationship 1dea3e46-7cb5-5671-be41-adf13236739d
+	fromColumn: 'Provider Market'.'Corridor key'
+	toColumn: Corridor.'Corridor key'
+
+relationship 8da5215e-5510-5ccc-8a22-8bdfe26a63cc
+	fromColumn: 'Provider Market'.'Sending ISO3'
+	toColumn: 'Sending Country'.'Sending key'
+
+relationship 0e26efb1-c2ce-59db-9a8b-55eb4553aca1
+	fromColumn: 'Provider Market'.'Receiving ISO3'
+	toColumn: 'Receiving Country'.'Receiving key'
+
+relationship f98be52b-f092-5d53-bb83-07db42d90560
+	fromColumn: 'Corridor Quarter'.'Corridor key'
+	toColumn: Corridor.'Corridor key'
+
+relationship 94cd2b5d-b142-500a-a75b-6f240259225a
+	fromColumn: 'Corridor Quarter'.'Sending ISO3'
+	toColumn: 'Sending Country'.'Sending key'
+
+relationship 1c1bac19-7d86-57d4-93f7-2cb80c7de5d7
+	fromColumn: 'Corridor Quarter'.'Receiving ISO3'
+	toColumn: 'Receiving Country'.'Receiving key'
+
+relationship f1718331-f297-5496-a5b4-c3a4096b9e6f
+	fromColumn: Opportunity.'Corridor key'
+	toColumn: Corridor.'Corridor key'
+
+relationship 01394217-a98f-540c-8163-038946529be2
+	fromColumn: Opportunity.'Sending ISO3'
+	toColumn: 'Sending Country'.'Sending key'
+
+relationship edcd7cbe-823c-556f-80a3-6b6737f8ca41
+	fromColumn: Opportunity.'Receiving ISO3'
+	toColumn: 'Receiving Country'.'Receiving key'
+
+relationship f6bffa3a-a15b-5f5f-8d86-37e07bc9efca
+	fromColumn: Prices.'Period key'
+	toColumn: Period.'Period key'
+
+relationship d2ab908f-b89f-578d-989a-2039c16e70fe
+	fromColumn: Prices.'Amount US$'
+	toColumn: Amount.'Amount US$'
+
+relationship 18e410a7-a5c7-5db1-9d26-f7a2108dd189
+	fromColumn: 'Provider Market'.'Period key'
+	toColumn: Period.'Period key'
+
+relationship 0014c1dc-000b-5b18-a50b-4319650b03e8
+	fromColumn: 'Provider Market'.'Amount US$'
+	toColumn: Amount.'Amount US$'
+
+relationship 08aa0a50-f621-5e37-9880-fe200ce74bcf
+	fromColumn: 'Corridor Quarter'.'Period key'
+	toColumn: Period.'Period key'
+
+relationship 0d862b33-b430-5bf4-84ef-c2496e2d1b91
+	fromColumn: 'Corridor Quarter'.'Amount US$'
+	toColumn: Amount.'Amount US$'
+
+relationship a75dbf88-05d1-5a35-a4bd-783d61e3cd4c
+	fromColumn: Prices.'Provider key'
+	toColumn: Provider.'Provider key'
+
+relationship f0a1e5c9-7c5e-56a0-8667-b6d33e9b48f3
+	fromColumn: 'Provider Market'.'Provider key'
+	toColumn: Provider.'Provider key'
+
+relationship dbc22121-a59e-5336-9eb1-f8bfa375e9c1
+	fromColumn: Prices.'Provider type id'
+	toColumn: 'Provider Type'.'Provider type id'
+
+relationship e448db9d-184a-55a2-9302-4ff085e82ddb
+	fromColumn: Prices.'Service id'
+	toColumn: Service.'Service id'
+
+relationship 0cb1fe1b-e2be-56b5-9954-1b9fb2289633
+	fromColumn: 'Quality Check'.'Period key'
+	toColumn: Period.'Period key'
+
+relationship ce3303d6-db49-5100-bd2f-1f5d4b359808
+	fromColumn: 'Same Service'.'Period key'
+	toColumn: Period.'Period key'
+
+relationship 73bf6d52-c0fa-520e-81ed-c43b267a05e5
+	fromColumn: Opportunity.'Strategy key'
+	toColumn: Strategy.Strategy

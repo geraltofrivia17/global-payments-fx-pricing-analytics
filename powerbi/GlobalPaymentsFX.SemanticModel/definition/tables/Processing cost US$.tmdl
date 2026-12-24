@@ -1,0 +1,24 @@
+table 'Processing cost US$'
+	lineageTag: 64288ac3-f5ca-5772-b1b4-9b67f5754fa1
+
+	/// Selected Processing cost US$. ASSUMPTION, default 1.5.
+	measure 'Processing cost US$ value' =
+			SELECTEDVALUE ( 'Processing cost US$'[Processing cost US$], 1.5 )
+		formatString: \U\S$0.00
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 57872fa5-680f-5081-bb5d-95a1673c325b
+
+	column 'Processing cost US$'
+		dataType: double
+		formatString: \U\S$0.00
+		lineageTag: 2d1e2efd-f624-5504-aab8-af1029b90b1b
+		summarizeBy: none
+		sourceColumn: [Processing cost US$]
+
+		annotation SummarizationSetBy = User
+
+	partition 'Processing cost US$' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 10, 0.25 ), "Processing cost US$", [Value] )
+

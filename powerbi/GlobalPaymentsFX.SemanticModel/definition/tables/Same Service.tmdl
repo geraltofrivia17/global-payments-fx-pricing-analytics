@@ -1,0 +1,41 @@
+/// Grain: quarter and basis. Change in the cost of US$200 since 2016 Q2.
+table 'Same Service'
+	lineageTag: 6412636e-b9e1-5599-a5d4-588bf4deb095
+
+	column 'Period key'
+		dataType: string
+		isHidden
+		lineageTag: f8a4cb6a-f30e-5374-ad14-48c9068630d5
+		summarizeBy: none
+		sourceColumn: period_key
+
+		annotation SummarizationSetBy = User
+
+	column Basis
+		dataType: string
+		lineageTag: cac159c4-2769-5f75-8bad-a947768fe004
+		summarizeBy: none
+		sourceColumn: basis
+
+		annotation SummarizationSetBy = User
+
+	column 'Change pts'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 3df04df6-0e45-52d2-95d0-996017542259
+		summarizeBy: none
+		sourceColumn: change_pts
+
+		annotation SummarizationSetBy = User
+
+	partition 'Same Service' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "same_service.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

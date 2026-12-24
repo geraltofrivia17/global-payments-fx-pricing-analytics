@@ -1,0 +1,102 @@
+corridor_key,corridor_name,eligibility,recent_quarters,provider_count,cost_level_pct,amount_real_usd
+MYS-MMR,Malaysia to Myanmar,Excluded: FATF call for action,4,4.0000,7.3600,137.8340
+SAU-MMR,Saudi Arabia to Myanmar,Excluded: FATF call for action,4,3.0000,11.4800,200.0000
+THA-MMR,Thailand to Myanmar,Excluded: FATF call for action,4,9.0000,15.8112,208.5441
+GBR-ERI,United Kingdom to Eritrea,Excluded: no market size,4,5.7500,6.5412,155.6877
+JOR-SYR,Jordan to Syria,Excluded: no market size,4,9.0000,8.9025,197.1831
+ARE-SDN,United Arab Emirates to Sudan,Excluded: official rate differs from market rate,4,4.0000,9.8438,200.1361
+ESP-BOL,Spain to Bolivia,Excluded: official rate differs from market rate,4,6.7500,6.8463,154.8655
+AGO-NAM,Angola to Namibia,Excluded: surveyed amount no longer near US$200,4,1.7500,12.7925,37.0611
+AUS-CHN,Australia to China,Excluded: surveyed amount no longer near US$200,4,9.5000,2.6488,130.4241
+AUS-FJI,Australia to Fiji,Excluded: surveyed amount no longer near US$200,4,10.7500,3.7237,130.4241
+AUS-IDN,Australia to Indonesia,Excluded: surveyed amount no longer near US$200,4,12.0000,2.5562,130.4241
+AUS-IND,Australia to India,Excluded: surveyed amount no longer near US$200,4,20.5000,2.2925,130.4241
+AUS-LBN,Australia to Lebanon,Excluded: surveyed amount no longer near US$200,4,14.2500,4.8987,130.4241
+AUS-LKA,Australia to Sri Lanka,Excluded: surveyed amount no longer near US$200,4,11.0000,2.8575,130.4241
+AUS-MYS,Australia to Malaysia,Excluded: surveyed amount no longer near US$200,4,9.0000,2.6875,130.4241
+AUS-PAK,Australia to Pakistan,Excluded: surveyed amount no longer near US$200,4,9.0000,1.8100,130.4241
+AUS-PHL,Australia to Philippines,Excluded: surveyed amount no longer near US$200,4,14.2500,2.8312,130.4241
+AUS-SOM,Australia to Somalia,Excluded: surveyed amount no longer near US$200,4,4.2500,4.2525,130.4241
+AUS-THA,Australia to Thailand,Excluded: surveyed amount no longer near US$200,4,9.0000,3.9400,130.4241
+AUS-TON,Australia to Tonga,Excluded: surveyed amount no longer near US$200,4,9.0000,5.7525,130.4241
+AUS-VNM,Australia to Vietnam,Excluded: surveyed amount no longer near US$200,4,11.0000,3.0325,130.4241
+AUS-VUT,Australia to Vanuatu,Excluded: surveyed amount no longer near US$200,4,6.2500,6.8300,130.4241
+AUS-WSM,Australia to Samoa,Excluded: surveyed amount no longer near US$200,4,8.0000,5.6513,130.4241
+AUS-ZWE,Australia to Zimbabwe,Excluded: surveyed amount no longer near US$200,4,8.0000,4.8300,130.4241
+BRA-BOL,Brazil to Bolivia,Excluded: surveyed amount no longer near US$200,4,4.5000,10.6450,67.4405
+BRA-PER,Brazil to Peru,Excluded: surveyed amount no longer near US$200,4,4.2500,7.9612,67.4405
+BRA-PRY,Brazil to Paraguay,Excluded: surveyed amount no longer near US$200,4,4.0000,6.4413,67.4405
+CHL-PER,Chile to Peru,Excluded: surveyed amount no longer near US$200,4,7.0000,4.7825,118.7417
+GHA-NGA,Ghana to Nigeria,Excluded: surveyed amount no longer near US$200,4,3.0000,11.9775,22.5225
+JPN-BRA,Japan to Brazil,Excluded: surveyed amount no longer near US$200,4,8.0000,7.4512,112.9514
+JPN-CHN,Japan to China,Excluded: surveyed amount no longer near US$200,4,8.2500,8.4025,112.9514
+JPN-IDN,Japan to Indonesia,Excluded: surveyed amount no longer near US$200,4,13.0000,5.2500,112.9514
+JPN-IND,Japan to India,Excluded: surveyed amount no longer near US$200,4,12.7500,5.6025,112.9514
+JPN-PHL,Japan to Philippines,Excluded: surveyed amount no longer near US$200,4,17.0000,5.3925,112.9514
+JPN-THA,Japan to Thailand,Excluded: surveyed amount no longer near US$200,4,9.0000,6.5700,112.9514
+JPN-VNM,Japan to Vietnam,Excluded: surveyed amount no longer near US$200,4,11.0000,3.0200,112.9514
+KEN-RWA,Kenya to Rwanda,Excluded: surveyed amount no longer near US$200,4,6.0000,5.3975,136.3586
+KEN-SSD,Kenya to South Sudan,Excluded: surveyed amount no longer near US$200,4,10.0000,12.2538,136.3586
+KEN-TZA,Kenya to Tanzania,Excluded: surveyed amount no longer near US$200,4,11.0000,11.7800,136.3586
+KEN-UGA,Kenya to Uganda,Excluded: surveyed amount no longer near US$200,4,12.0000,9.1150,136.3586
+MYS-BGD,Malaysia to Bangladesh,Excluded: surveyed amount no longer near US$200,4,19.0000,5.6588,137.8340
+MYS-CHN,Malaysia to China,Excluded: surveyed amount no longer near US$200,4,8.5000,3.8375,137.8340
+MYS-IDN,Malaysia to Indonesia,Excluded: surveyed amount no longer near US$200,4,23.5000,3.6288,137.8340
+MYS-IND,Malaysia to India,Excluded: surveyed amount no longer near US$200,4,13.5000,2.2325,137.8340
+MYS-NPL,Malaysia to Nepal,Excluded: surveyed amount no longer near US$200,4,10.2500,2.6675,137.8340
+MYS-PHL,Malaysia to Philippines,Excluded: surveyed amount no longer near US$200,4,21.0000,2.7625,137.8340
+MYS-THA,Malaysia to Thailand,Excluded: surveyed amount no longer near US$200,4,9.5000,3.7200,137.8340
+MYS-VNM,Malaysia to Vietnam,Excluded: surveyed amount no longer near US$200,4,7.5000,2.9325,137.8340
+NOR-PAK,Norway to Pakistan,Excluded: surveyed amount no longer near US$200,4,11.7500,1.6213,117.3361
+NOR-POL,Norway to Poland,Excluded: surveyed amount no longer near US$200,4,10.7500,2.3625,117.3361
+RWA-KEN,Rwanda to Kenya,Excluded: surveyed amount no longer near US$200,4,5.5000,6.7838,120.9765
+TUR-BGR,Türkiye to Bulgaria,Excluded: surveyed amount no longer near US$200,4,8.7500,63.1613,15.9109
+TZA-KEN,Tanzania to Kenya,Excluded: surveyed amount no longer near US$200,4,7.2500,64.1787,124.9086
+TZA-RWA,Tanzania to Rwanda,Excluded: surveyed amount no longer near US$200,4,5.0000,11.2875,124.9086
+TZA-UGA,Tanzania to Uganda,Excluded: surveyed amount no longer near US$200,4,6.0000,70.5475,124.9086
+ZAF-AGO,South Africa to Angola,Excluded: surveyed amount no longer near US$200,4,8.5000,16.6762,75.6654
+ZAF-BWA,South Africa to Botswana,Excluded: surveyed amount no longer near US$200,4,10.7500,15.5213,75.6654
+ZAF-CHN,South Africa to China,Excluded: surveyed amount no longer near US$200,4,5.2500,22.2063,75.6654
+ZAF-IND,South Africa to India,Excluded: surveyed amount no longer near US$200,4,7.5000,6.4363,75.6654
+ZAF-KEN,South Africa to Kenya,Excluded: surveyed amount no longer near US$200,4,10.0000,7.1562,75.6654
+ZAF-LSO,South Africa to Lesotho,Excluded: surveyed amount no longer near US$200,4,7.0000,10.8600,75.6654
+ZAF-MOZ,South Africa to Mozambique,Excluded: surveyed amount no longer near US$200,4,10.5000,8.4362,75.6654
+ZAF-MWI,South Africa to Malawi,Excluded: surveyed amount no longer near US$200,4,12.7500,21.6248,75.6654
+ZAF-NGA,South Africa to Nigeria,Excluded: surveyed amount no longer near US$200,4,8.7500,10.3950,75.6654
+ZAF-SWZ,South Africa to Eswatini,Excluded: surveyed amount no longer near US$200,4,6.0000,11.5625,75.6654
+ZAF-TZA,South Africa to Tanzania,Excluded: surveyed amount no longer near US$200,4,7.0000,15.6625,75.6654
+ZAF-ZMB,South Africa to Zambia,Excluded: surveyed amount no longer near US$200,4,12.7500,12.7713,75.6654
+ZAF-ZWE,South Africa to Zimbabwe,Excluded: surveyed amount no longer near US$200,4,13.7500,10.3987,75.6654
+ARE-SSD,United Arab Emirates to South Sudan,Excluded: too few providers observed,4,2.0000,2.6787,200.1361
+BEL-DZA,Belgium to Algeria,Excluded: too few providers observed,4,1.2500,2.1437,154.8655
+CHE-SRB,Switzerland to Serbia,Excluded: too few providers observed,4,3.0000,4.8100,187.0919
+CMR-NGA,Cameroon to Nigeria,Excluded: too few providers observed,4,2.0000,4.6125,156.5957
+DEU-AFG,Germany to Afghanistan,Excluded: too few providers observed,4,2.0000,6.7387,154.8655
+DEU-ALB,Germany to Albania,Excluded: too few providers observed,4,3.0000,4.3275,154.8655
+DEU-LBN,Germany to Lebanon,Excluded: too few providers observed,4,2.0000,5.7912,154.8655
+DEU-MKD,Germany to North Macedonia,Excluded: too few providers observed,4,3.0000,3.5600,154.8655
+DEU-TJK,Germany to Tajikistan,Excluded: too few providers observed,4,1.7500,2.8700,154.8655
+DOM-HTI,Dominican Republic to Haiti,Excluded: too few providers observed,4,3.0000,7.6225,187.2448
+FRA-DZA,France to Algeria,Excluded: too few providers observed,4,1.0000,13.1475,154.8655
+GBR-AFG,United Kingdom to Afghanistan,Excluded: too few providers observed,4,2.0000,10.3675,155.6877
+GBR-SSD,United Kingdom to South Sudan,Excluded: too few providers observed,4,3.2500,7.9525,155.6877
+ISR-MAR,Israel to Morocco,Excluded: too few providers observed,4,3.0000,13.7850,200.0000
+NLD-SOM,Netherlands to Somalia,Excluded: too few providers observed,4,2.0000,5.7075,154.8655
+OMN-JOR,Oman to Jordan,Excluded: too few providers observed,4,3.0000,2.9025,195.0585
+PRT-BRA,Portugal to Brazil,Excluded: too few providers observed,4,3.2500,3.3575,154.8655
+PRT-CPV,Portugal to Cabo Verde,Excluded: too few providers observed,4,2.2500,3.1175,154.8655
+PRT-MOZ,Portugal to Mozambique,Excluded: too few providers observed,4,3.2500,2.1963,154.8655
+QAT-EGY,Qatar to Egypt,Excluded: too few providers observed,4,3.7500,6.1375,200.5495
+QAT-PAK,Qatar to Pakistan,Excluded: too few providers observed,4,3.7500,0.2762,200.5495
+QAT-SDN,Qatar to Sudan,Excluded: too few providers observed,4,2.2500,4.3700,200.5495
+SAU-AFG,Saudi Arabia to Afghanistan,Excluded: too few providers observed,4,2.0000,5.6050,200.0000
+SAU-ETH,Saudi Arabia to Ethiopia,Excluded: too few providers observed,4,3.0000,9.0950,200.0000
+SAU-LBN,Saudi Arabia to Lebanon,Excluded: too few providers observed,4,2.0000,5.3563,200.0000
+SAU-SDN,Saudi Arabia to Sudan,Excluded: too few providers observed,4,2.0000,-0.1150,200.0000
+SAU-SSD,Saudi Arabia to South Sudan,Excluded: too few providers observed,4,1.0000,4.0075,200.0000
+SAU-SYR,Saudi Arabia to Syria,Excluded: too few providers observed,4,1.0000,14.5125,200.0000
+SWE-LBN,Sweden to Lebanon,Excluded: too few providers observed,4,3.7500,5.2012,166.9861
+SWE-SOM,Sweden to Somalia,Excluded: too few providers observed,4,2.7500,6.8400,166.9861
+USA-AFG,United States to Afghanistan,Excluded: too few providers observed,4,3.0000,8.7325,200.0000
+USA-CUB,United States to Cuba,Excluded: too few providers observed,4,3.0000,12.5300,200.0000
+USA-ERI,United States to Eritrea,Excluded: too few providers observed,4,3.0000,4.9000,200.0000

@@ -1,0 +1,51 @@
+version: 2
+models:
+- name: int_providers
+  description: Source provider names mapped to one identity each.
+  columns:
+  - name: provider_name_source
+    description: Name as written.
+    data_tests: &id002
+    - unique
+    - not_null
+  - name: provider_key
+    description: Identity after matching.
+    data_tests: &id001
+    - not_null
+  - name: provider_name
+    description: Display name.
+    data_tests: *id001
+- name: int_transfer_quotes
+  description: 'Grain: service and amount. Recomputes cost parts and sets quality flags. No rows are removed.'
+  columns:
+  - name: quote_key
+    description: Primary key.
+    data_tests: *id002
+  - name: fee_pct
+    description: 100 x fee / amount.
+  - name: fx_margin_recalculated_pct
+    description: Margin recomputed from the two rates.
+  - name: exclusion_reason
+    description: Why the row is outside the headline population.
+- name: int_provider_offers
+  description: 'Grain: quarter, corridor, amount, provider. Cheapest offer and both rankings.'
+  columns:
+  - name: best_total_cost_pct
+    description: Cheapest offer.
+    data_tests: *id001
+  - name: rank_on_fee
+    description: Rank on fee.
+    data_tests: *id001
+  - name: rank_on_total
+    description: Rank on total.
+    data_tests: *id001
+- name: int_opportunity_factors
+  description: 'Grain: corridor. Scoring evidence and eligibility, including corridors that were screened out and
+    why.'
+  columns:
+  - name: corridor_key
+    description: Primary key.
+    data_tests: *id002
+  - name: eligibility
+    description: Eligible, or the first reason it was excluded.
+    data_tests: *id001

@@ -1,0 +1,11 @@
+provider_type_source,provider_type,comparison_group,counts_as_bank,counts_as_mto,counts_as_post
+money transfer operator,Money transfer operator,Money transfer operator,false,true,false
+bank,Bank,Bank,true,false,false
+post office,Post office,Post office or partnership,false,false,true
+money transfer operator / post office,MTO with post office,Post office or partnership,false,true,false
+bank / post office,Bank with post office,Post office or partnership,true,false,false
+bank / money transfer operator,Bank with MTO,Bank and MTO partnership,true,true,false
+mobile operator,Mobile operator,Mobile operator,false,false,false
+non-bank fi,Other non-bank,Other non-bank,false,false,false
+credit union,Other non-bank,Other non-bank,false,false,false
+money transfer operator / building society,Other non-bank,Other non-bank,false,true,false

@@ -1,0 +1,450 @@
+{
+  "seed": 20251,
+  "bootstrap_draws": 5000,
+  "distribution_latest_quarter": {
+    "services": 6469,
+    "mean": 6.363005101252125,
+    "mean_ci95_cluster_bootstrap": [
+      5.811392971594019,
+      7.032005103125604
+    ],
+    "median": 4.13,
+    "std_dev": 9.682787008492403,
+    "skewness": 10.580183348990117,
+    "percentiles": {
+      "5": 0.92,
+      "10": 1.5,
+      "25": 2.63,
+      "50": 4.13,
+      "75": 6.53,
+      "90": 12.345999999999995,
+      "95": 19.34,
+      "99": 35.89
+    },
+    "mean_without_top_5pct": 4.814395049666178,
+    "share_at_or_below_3pct": 0.33235430514762715,
+    "share_above_10pct": 0.1289225537177307,
+    "negative_cost_services": 67
+  },
+  "change_since_2011": {
+    "all_matched_corridors": {
+      "corridors": 176,
+      "average_2011q1": 9.204734030552167,
+      "average_2025q3": 7.094987646755499,
+      "change_pts": {
+        "total": -2.109746383796668,
+        "fee": -2.090002733936658,
+        "fx": -0.022134005584122384
+      },
+      "change_ci95": {
+        "total": [
+          -3.0222973424822244,
+          -1.04152239542233
+        ],
+        "fee": [
+          -2.8196650503655714,
+          -1.2433221005616781
+        ],
+        "fx": [
+          -0.4614188998351834,
+          0.4633301915678934
+        ]
+      },
+      "corridors_cheaper_now": 0.8238636363636364
+    },
+    "matched_and_amount_still_comparable": {
+      "corridors": 148,
+      "average_2011q1": 7.942343073479844,
+      "average_2025q3": 5.419416660271583,
+      "change_pts": {
+        "total": -2.52292641320826,
+        "fee": -2.1388597373609435,
+        "fx": -0.3902092460754953
+      },
+      "change_ci95": {
+        "total": [
+          -3.159700381385951,
+          -1.7152099526132998
+        ],
+        "fee": [
+          -2.7691180557100794,
+          -1.3526219946527591
+        ],
+        "fx": [
+          -0.6554284895940622,
+          -0.09158570223948964
+        ]
+      },
+      "corridors_cheaper_now": 0.8513513513513513
+    }
+  },
+  "paired_comparisons": {
+    "bank_minus_mto_at_200": {
+      "corridors": 180,
+      "mean_gap_pts": 5.724029038608617,
+      "mean_ci95": [
+        4.657057430028012,
+        6.788463986531023
+      ],
+      "median_gap_pts": 4.039759811947311,
+      "median_ci95": [
+        2.640324900793651,
+        5.570567230481936
+      ],
+      "share_of_corridors_positive": 0.8055555555555556,
+      "wilcoxon_p": 8.726423354775322e-20,
+      "wilcoxon_p_holm": 1.7452846709550644e-19
+    },
+    "digital_minus_not_digital_at_200": {
+      "corridors": 240,
+      "mean_gap_pts": -2.02694902088552,
+      "mean_ci95": [
+        -2.415687898359295,
+        -1.6606428625937095
+      ],
+      "median_gap_pts": -1.9473000296272356,
+      "median_ci95": [
+        -2.225512663398693,
+        -1.6158974358974367
+      ],
+      "share_of_corridors_positive": 0.1875,
+      "wilcoxon_p": 6.801493924781374e-23,
+      "wilcoxon_p_holm": 2.7205975699125494e-22
+    },
+    "bank_minus_mto_at_500": {
+      "corridors": 180,
+      "mean_gap_pts": 1.6590493571340112,
+      "mean_ci95": [
+        1.1699289834170208,
+        2.1470269596164226
+      ],
+      "median_gap_pts": 1.0378571354275015,
+      "median_ci95": [
+        0.41374700733792463,
+        1.9900444444444456
+      ],
+      "share_of_corridors_positive": 0.6611111111111111,
+      "wilcoxon_p": 3.930178696145169e-10,
+      "wilcoxon_p_holm": 3.930178696145169e-10
+    },
+    "digital_minus_not_digital_at_500": {
+      "corridors": 240,
+      "mean_gap_pts": -1.2430040036068588,
+      "mean_ci95": [
+        -1.474718496521067,
+        -1.0158192018280008
+      ],
+      "median_gap_pts": -1.1100678104575166,
+      "median_ci95": [
+        -1.3617979016167872,
+        -0.8956201923076925
+      ],
+      "share_of_corridors_positive": 0.225,
+      "wilcoxon_p": 1.745179882214661e-21,
+      "wilcoxon_p_holm": 5.235539646643983e-21
+    },
+    "cost_at_500_minus_200": {
+      "corridors": 296,
+      "mean_gap_pts": -1.8836413763434452,
+      "mean_ci95": [
+        -2.0369662205580807,
+        -1.7407833447223597
+      ],
+      "median_gap_pts": -1.5803231292517004,
+      "median_ci95": [
+        -1.676875,
+        -1.4951557533375714
+      ],
+      "share_of_corridors_positive": 0.0033783783783783786,
+      "wilcoxon_p": 2.887701540358655e-50,
+      "wilcoxon_p_holm": 1.4438507701793276e-49
+    }
+  },
+  "service_regression": {
+    "ols": {
+      "observations": 21853,
+      "clusters": 296,
+      "coefficients": {
+        "bank": {
+          "estimate": 5.137665769110655,
+          "std_error": 0.5135022973235939,
+          "ci95": [
+            4.127073675894004,
+            6.1482578623273065
+          ],
+          "p_value": 1.7561655877985683e-20
+        },
+        "post_office": {
+          "estimate": -1.7983116124995822,
+          "std_error": 0.44313727582862256,
+          "ci95": [
+            -2.6704226614590425,
+            -0.9262005635401218
+          ],
+          "p_value": 6.340271339991518e-05
+        },
+        "started_online": {
+          "estimate": -2.3199732082932663,
+          "std_error": 0.3186776032581361,
+          "ci95": [
+            -2.9471428778672215,
+            -1.692803538719311
+          ],
+          "p_value": 3.04528448836608e-12
+        },
+        "paid_in_cash": {
+          "estimate": 0.07360397908960487,
+          "std_error": 0.36307883984468886,
+          "ci95": [
+            -0.6409490164349554,
+            0.788156974614165
+          ],
+          "p_value": 0.8394922639105029
+        },
+        "paid_by_card": {
+          "estimate": 0.05902031979872554,
+          "std_error": 0.17981203800999956,
+          "ci95": [
+            -0.29485662452108746,
+            0.4128972641185385
+          ],
+          "p_value": 0.742968035429433
+        },
+        "received_in_cash": {
+          "estimate": 0.5976817301795896,
+          "std_error": 0.15789278553329802,
+          "ci95": [
+            0.28694271018383255,
+            0.9084207501753466
+          ],
+          "p_value": 0.00018592332474809758
+        },
+        "received_in_mobile_wallet": {
+          "estimate": -0.7645154515378565,
+          "std_error": 0.25528605376697844,
+          "ci95": [
+            -1.2669281355512478,
+            -0.26210276752446515
+          ],
+          "p_value": 0.0029795983786110925
+        },
+        "takes_two_days_or_more": {
+          "estimate": 1.3317969595554562,
+          "std_error": 0.29171668797335615,
+          "ci95": [
+            0.757687398874281,
+            1.9059065202366314
+          ],
+          "p_value": 7.3289200510874395e-06
+        }
+      }
+    },
+    "winsorised_1_99": {
+      "observations": 21853,
+      "clusters": 296,
+      "coefficients": {
+        "bank": {
+          "estimate": 4.841342079929509,
+          "std_error": 0.4610148832570288,
+          "ci95": [
+            3.9340472181478967,
+            5.748636941711122
+          ],
+          "p_value": 3.982206699690507e-22
+        },
+        "post_office": {
+          "estimate": -1.5518483114571051,
+          "std_error": 0.40271728868389417,
+          "ci95": [
+            -2.3444112851123573,
+            -0.759285337801853
+          ],
+          "p_value": 0.0001429428272267653
+        },
+        "started_online": {
+          "estimate": -2.2151824172522203,
+          "std_error": 0.30563012324706257,
+          "ci95": [
+            -2.8166741488611113,
+            -1.6136906856433293
+          ],
+          "p_value": 3.7242660148994276e-12
+        },
+        "paid_in_cash": {
+          "estimate": 0.10602095041181567,
+          "std_error": 0.35270062021971754,
+          "ci95": [
+            -0.5881073133260967,
+            0.8001492141497281
+          ],
+          "p_value": 0.7639331179691338
+        },
+        "paid_by_card": {
+          "estimate": 0.06866528604435249,
+          "std_error": 0.16706428934471818,
+          "ci95": [
+            -0.26012360302314264,
+            0.39745417511184755
+          ],
+          "p_value": 0.681362761733572
+        },
+        "received_in_cash": {
+          "estimate": 0.6344790440078953,
+          "std_error": 0.15056760933923682,
+          "ci95": [
+            0.33815624996033905,
+            0.9308018380554517
+          ],
+          "p_value": 3.3394684442102074e-05
+        },
+        "received_in_mobile_wallet": {
+          "estimate": -0.7840996641615487,
+          "std_error": 0.24211429499137585,
+          "ci95": [
+            -1.2605898248644112,
+            -0.3076095034586864
+          ],
+          "p_value": 0.0013384922282768416
+        },
+        "takes_two_days_or_more": {
+          "estimate": 1.2340841120272676,
+          "std_error": 0.2657090975271722,
+          "ci95": [
+            0.7111584806206438,
+            1.7570097434338914
+          ],
+          "p_value": 5.140954079706803e-06
+        }
+      }
+    }
+  },
+  "provider_count_regression": {
+    "between_corridors": {
+      "observations": 11748,
+      "clusters": 338,
+      "coefficients": {
+        "log_providers": {
+          "estimate": -1.3496539965101109,
+          "std_error": 0.26831359781206615,
+          "ci95": [
+            -1.8774344325677972,
+            -0.8218735604524244
+          ],
+          "p_value": 7.984951601273005e-07
+        }
+      }
+    },
+    "within_corridor_over_time": {
+      "observations": 11748,
+      "clusters": 338,
+      "coefficients": {
+        "log_providers": {
+          "estimate": -0.46637823898311165,
+          "std_error": 0.28540083547969963,
+          "ci95": [
+            -1.0277697548398979,
+            0.0950132768736745
+          ],
+          "p_value": 0.10316815927388562
+        }
+      }
+    },
+    "reading": "Coefficient on ln(providers). Multiply by 0.693 for a doubling."
+  },
+  "receiving_regions": [
+    {
+      "region": "Latin America & Caribbean",
+      "corridors": 36,
+      "median_cost_pct": 5.757864996693122,
+      "median_elsewhere_pct": 5.312508234519104,
+      "p_value": 0.20674133315795729,
+      "p_value_holm": 1.0
+    },
+    {
+      "region": "Sub-Saharan Africa",
+      "corridors": 60,
+      "median_cost_pct": 5.5314668944191965,
+      "median_elsewhere_pct": 5.268923076923078,
+      "p_value": 0.43889386924529117,
+      "p_value_holm": 1.0
+    },
+    {
+      "region": "East Asia & Pacific",
+      "corridors": 57,
+      "median_cost_pct": 5.4787633298933605,
+      "median_elsewhere_pct": 5.344422348484848,
+      "p_value": 0.4269997118464547,
+      "p_value_holm": 1.0
+    },
+    {
+      "region": "Europe & Central Asia",
+      "corridors": 44,
+      "median_cost_pct": 5.334511217948718,
+      "median_elsewhere_pct": 5.356249999999999,
+      "p_value": 0.43495251987410166,
+      "p_value_holm": 1.0
+    },
+    {
+      "region": "MENA, Afghanistan & Pakistan",
+      "corridors": 52,
+      "median_cost_pct": 5.29071565572109,
+      "median_elsewhere_pct": 5.386578947368422,
+      "p_value": 0.5360127245672326,
+      "p_value_holm": 1.0
+    },
+    {
+      "region": "South Asia",
+      "corridors": 46,
+      "median_cost_pct": 4.918840302786693,
+      "median_elsewhere_pct": 5.477666666666666,
+      "p_value": 0.0028733168299197925,
+      "p_value_holm": 0.017239900979518753
+    }
+  ],
+  "persistence": {
+    "spearman_lag_1": {
+      "average": 0.910838561874219,
+      "quarter_pairs": 37
+    },
+    "spearman_lag_4": {
+      "average": 0.8376415885445194,
+      "quarter_pairs": 34
+    },
+    "spearman_lag_8": {
+      "average": 0.7656925507597957,
+      "quarter_pairs": 30
+    }
+  },
+  "amount_band_sensitivity": [
+    {
+      "band": 0.15,
+      "services": 2395,
+      "average_pct": 5.785327766179541,
+      "sub_saharan_africa_pct": 7.788592436974791
+    },
+    {
+      "band": 0.2,
+      "services": 2471,
+      "average_pct": 5.843310400647511,
+      "sub_saharan_africa_pct": 7.788592436974791
+    },
+    {
+      "band": 0.25,
+      "services": 5312,
+      "average_pct": 5.552673192771084,
+      "sub_saharan_africa_pct": 6.075175585284281
+    },
+    {
+      "band": 0.3,
+      "services": 5758,
+      "average_pct": 5.506571726293852,
+      "sub_saharan_africa_pct": 6.027227414330218
+    },
+    {
+      "band": 0.35,
+      "services": 5853,
+      "average_pct": 5.6199128651973345,
+      "sub_saharan_africa_pct": 6.472422044960117
+    }
+  ]
+}

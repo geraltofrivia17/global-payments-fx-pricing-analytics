@@ -1,0 +1,1142 @@
+table 'Key Measures'
+	lineageTag: 285ebdd3-7522-527e-b24f-d052236001f7
+
+	/// Simple average of total cost across services, the World Bank's published basis. Latest quarter in view.
+	measure 'Average cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Prices'[Total cost %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 1 Price level
+		lineageTag: a07561b6-9bf7-51cc-a3f8-f09e45474c56
+
+	/// Half of services cost less than this.
+	measure 'Median cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					MEDIAN ( 'Prices'[Total cost %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 1 Price level
+		lineageTag: 795b07c4-664a-5256-8535-b5e98a27eaee
+
+	/// Average over services whose amount is really worth US$140 to US$260 today. Ignores the amount slicer.
+	measure 'Like-for-like cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Prices'[Total cost %] ),
+					'Period'[Period index] = _period,
+					REMOVEFILTERS ( 'Amount' ),
+					'Prices'[Is headline] = TRUE (),
+					'Prices'[Is real US$200] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 1 Price level
+		lineageTag: c2f9e189-64a6-522f-916e-a67bc2eebd86
+
+	/// Lowest service cost.
+	measure 'Cheapest cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					MIN ( 'Prices'[Total cost %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 1 Price level
+		lineageTag: c9da2a30-58ae-53c3-878a-4579caa6c9f8
+
+	/// Highest service cost.
+	measure 'Highest cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					MAX ( 'Prices'[Total cost %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 1 Price level
+		lineageTag: f1a2e577-45fa-5f6b-a89a-c8ab33590c4c
+
+	/// A quarter of services cost less than this.
+	measure 'Lower quartile %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					PERCENTILE.INC ( 'Prices'[Total cost %], 0.25 ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 1 Price level
+		lineageTag: 3e8d4fee-9f28-50ae-a1da-3cdb54264c25
+
+	/// A quarter of services cost more than this.
+	measure 'Upper quartile %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					PERCENTILE.INC ( 'Prices'[Total cost %], 0.75 ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 1 Price level
+		lineageTag: 9d9e08d4-4365-59d7-a7cf-eb1c4d20d9eb
+
+	/// Interquartile range: the spread of the middle half of prices.
+	measure 'Price spread (pts)' =
+			[Upper quartile %] - [Lower quartile %]
+		formatString: 0.00
+		displayFolder: 1 Price level
+		lineageTag: 95bb0562-5afc-54d5-ba07-7ee257ad0904
+
+	/// Average cost in money terms on the nominal survey amount.
+	measure 'Cost per transfer US$' =
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				[Average cost %] / 100 * _amount
+		formatString: \U\S$#,0.00
+		displayFolder: 1 Price level
+		lineageTag: 883c069c-cbbe-5402-8f7a-ff5741b4763c
+
+	/// UN Sustainable Development Goal 10.c: remittance cost below 3% by 2030.
+	measure 'SDG target %' =
+			3
+		formatString: 0.00"%"
+		displayFolder: 1 Price level
+		lineageTag: 406deec5-d53e-5e5c-9286-f0a558f1a507
+
+	/// Average cost minus the 3% target.
+	measure 'Gap to 3% target (pts)' =
+			IF ( NOT ISBLANK ( [Average cost %] ), [Average cost %] - [SDG target %] )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 1 Price level
+		lineageTag: 816390b7-bd00-5ff9-9bb2-b99f08c2a2d2
+
+	/// Explicit fee as a share of the amount sent.
+	measure 'Average fee %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Prices'[Fee %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 2 Fee and FX margin
+		lineageTag: 3d0d47e1-f0c9-563b-a972-7ad2428fca29
+
+	/// Gap between the interbank rate and the customer's rate. Zero where no currency is converted.
+	measure 'Average FX margin %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Prices'[FX margin %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 2 Fee and FX margin
+		lineageTag: a2de8ec8-5a14-5a51-8bba-906aa68d0c38
+
+	/// FX margin over services that convert currency.
+	measure 'FX margin % where converted' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Prices'[FX margin %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE (),
+					'Prices'[FX status] = "Converted"
+				)
+		formatString: 0.00"%"
+		displayFolder: 2 Fee and FX margin
+		lineageTag: 1e0732df-e4b3-5bbd-9c9f-0046670872b5
+
+	/// Average FX margin divided by average total cost.
+	measure 'FX share of cost' =
+			DIVIDE ( [Average FX margin %], [Average cost %] )
+		formatString: 0.0%
+		displayFolder: 2 Fee and FX margin
+		lineageTag: ad0f7aca-1b43-533e-aac7-bec12c71fd7e
+
+	/// Average fee divided by average total cost.
+	measure 'Fee share of cost' =
+			DIVIDE ( [Average fee %], [Average cost %] )
+		formatString: 0.0%
+		displayFolder: 2 Fee and FX margin
+		lineageTag: 5862abdb-4c85-5470-b04c-564dd883b0ed
+
+	/// Average fee on the nominal amount.
+	measure 'Fee per transfer US$' =
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				[Average fee %] / 100 * _amount
+		formatString: \U\S$#,0.00
+		displayFolder: 2 Fee and FX margin
+		lineageTag: dbaf1323-03ad-5550-af2b-ee3fb36fc0fb
+
+	/// Average FX margin on the nominal amount.
+	measure 'FX cost per transfer US$' =
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				[Average FX margin %] / 100 * _amount
+		formatString: \U\S$#,0.00
+		displayFolder: 2 Fee and FX margin
+		lineageTag: b5446907-01a3-5cd5-927f-a8b2ee651fed
+
+	/// Services with a fee of 1% or less and an FX margin above 2%.
+	measure 'Low-fee, high-margin services' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					COUNTROWS ( 'Prices' ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE (),
+					'Prices'[Fee %] <= 1,
+					'Prices'[FX margin %] > 2
+				)
+		formatString: #,0
+		displayFolder: 2 Fee and FX margin
+		lineageTag: f752fb7c-6eb1-5b77-b4a7-81bf2ddb146d
+
+	/// Of services with a fee of 1% or less, the share whose FX margin is above 2%.
+	measure 'Low-fee services with a high margin' =
+			DIVIDE ( [Low-fee, high-margin services], 
+				VAR _period = MAX ( 'Period'[Period index] )
+				VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+				RETURN
+					CALCULATE (
+						COUNTROWS ( 'Prices' ),
+						'Period'[Period index] = _period,
+						'Amount'[Amount US$] = _amount,
+						'Prices'[Is headline] = TRUE (),
+						'Prices'[Fee %] <= 1
+					)
+			)
+		formatString: 0.0%
+		displayFolder: 2 Fee and FX margin
+		lineageTag: 3ed3607f-ba74-5a62-8e7d-0091e0bd2b1f
+
+	/// Against the previous observed quarter. 2025 Q2 was not collected.
+	measure 'Change on previous quarter (pts)' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _before =
+				CALCULATE ( [Average cost %], REMOVEFILTERS ( 'Period' ), 'Period'[Period index] = _period - 1 )
+			RETURN
+				IF ( NOT ISBLANK ( _before ) && NOT ISBLANK ( [Average cost %] ), [Average cost %] - _before )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 3 Change over time
+		lineageTag: bf7a6df9-bbca-56b4-9211-e0160714a3a9
+
+	/// Against the same quarter one year before.
+	measure 'Change on a year earlier (pts)' =
+			VAR _start = MAX ( 'Period'[Quarter start] )
+			VAR _before =
+				CALCULATE ( [Average cost %], REMOVEFILTERS ( 'Period' ), 'Period'[Quarter start] = EDATE ( _start, -12 ) )
+			RETURN
+				IF ( NOT ISBLANK ( _before ) && NOT ISBLANK ( [Average cost %] ), [Average cost %] - _before )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 3 Change over time
+		lineageTag: a8d3d177-ae6e-5baa-af1e-d7ec3fffafe9
+
+	/// Against 2011 Q1, the first quarter in the file.
+	measure 'Change since 2011 (pts)' =
+			VAR _before =
+				CALCULATE ( [Average cost %], REMOVEFILTERS ( 'Period' ), 'Period'[Period index] = 1 )
+			RETURN
+				IF ( NOT ISBLANK ( _before ) && NOT ISBLANK ( [Average cost %] ), [Average cost %] - _before )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 3 Change over time
+		lineageTag: 2013587e-5a25-52ad-8557-895bba6bf51d
+
+	/// Change in the average fee since 2011 Q1.
+	measure 'Fee change since 2011 (pts)' =
+			[Average fee %] - CALCULATE ( [Average fee %], REMOVEFILTERS ( 'Period' ), 'Period'[Period index] = 1 )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 3 Change over time
+		lineageTag: bfeabd48-1f6e-5489-ba42-48d4d9a8505f
+
+	/// Change in the average FX margin since 2011 Q1.
+	measure 'FX change since 2011 (pts)' =
+			[Average FX margin %] - CALCULATE ( [Average FX margin %], REMOVEFILTERS ( 'Period' ), 'Period'[Period index] = 1 )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 3 Change over time
+		lineageTag: 8986d2ad-5c8f-561b-a94a-a3981392a2e0
+
+	/// Steps from the 2011 Q1 average to the average now.
+	measure 'Cost bridge (pts)' =
+			SWITCH (
+				SELECTEDVALUE ( 'Cost bridge'[Step order] ),
+				1, CALCULATE ( [Average cost %], REMOVEFILTERS ( 'Period' ), 'Period'[Period index] = 1 ),
+				2, [Fee change since 2011 (pts)],
+				3, [FX change since 2011 (pts)]
+			)
+		formatString: 0.00;-0.00;0.00
+		displayFolder: 3 Change over time
+		lineageTag: f72c0613-09f6-5d94-aca7-b8372e7d485f
+
+	/// Average of the last four observed quarters.
+	measure 'Cost, 4-quarter average %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			RETURN
+				AVERAGEX (
+					FILTER ( ALL ( 'Period'[Period index] ), 'Period'[Period index] <= _period && 'Period'[Period index] > _period - 4 ),
+					VAR _index = 'Period'[Period index]
+					RETURN CALCULATE ( [Average cost %], REMOVEFILTERS ( 'Period' ), 'Period'[Period index] = _index )
+				)
+		formatString: 0.00"%"
+		displayFolder: 3 Change over time
+		lineageTag: 487e93de-330c-5491-b84d-638446ce70de
+
+	/// Service prices behind the averages.
+	measure 'Services priced' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					COUNTROWS ( 'Prices' ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: #,0
+		displayFolder: 4 Coverage
+		lineageTag: e8e248ee-9380-5966-b341-d9a11cff2163
+
+	/// Sending-receiving country pairs observed.
+	measure Corridors =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					DISTINCTCOUNT ( 'Prices'[Corridor key] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: #,0
+		displayFolder: 4 Coverage
+		lineageTag: 65dcb801-bab9-5f27-87f7-df96ab13156a
+
+	/// Sending countries observed.
+	measure 'Sending countries' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					DISTINCTCOUNT ( 'Prices'[Sending ISO3] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: #,0
+		displayFolder: 4 Coverage
+		lineageTag: 6f301281-cad1-5afd-88b3-07c3da0ff9b6
+
+	/// Receiving countries observed.
+	measure 'Receiving countries' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					DISTINCTCOUNT ( 'Prices'[Receiving ISO3] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: #,0
+		displayFolder: 4 Coverage
+		lineageTag: 45602554-68d8-56c5-9101-73aa2d5b413b
+
+	/// Provider identities observed. Coverage in the survey, not market share.
+	measure Providers =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					DISTINCTCOUNT ( 'Prices'[Provider key] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Prices'[Is headline] = TRUE ()
+				)
+		formatString: #,0
+		displayFolder: 4 Coverage
+		lineageTag: 96d34b3d-4644-54e3-b000-b7bf3aa54554
+
+	/// Average of corridor averages: each corridor counts once.
+	measure 'Corridor average cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Corridor Quarter'[Average cost %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.00"%"
+		displayFolder: 5 Corridors
+		lineageTag: fe844a9a-b45b-5ffe-baea-f9f8ce2d5911
+
+	/// Average of corridor average fees: each corridor counts once.
+	measure 'Corridor average fee %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Corridor Quarter'[Average fee %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.00"%"
+		displayFolder: 5 Corridors
+		lineageTag: 9bbba29d-19ba-585a-bdc8-782143edd999
+
+	/// Average of corridor average FX margins: each corridor counts once.
+	measure 'Corridor average FX margin %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Corridor Quarter'[Average FX margin %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.00"%"
+		displayFolder: 5 Corridors
+		lineageTag: 1097d09e-f601-589d-a25f-348d1badbae5
+
+	/// Number of providers in the corridor. Over several corridors, the average, shown as a whole number.
+	measure 'Providers observed' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Corridor Quarter'[Provider count] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: #,0
+		displayFolder: 5 Corridors
+		lineageTag: 214773f3-6c8e-566c-90f4-32d08f9288eb
+
+	/// Median provider's cheapest offer, averaged over corridors.
+	measure 'Typical provider cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Corridor Quarter'[Median provider cost %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.00"%"
+		displayFolder: 5 Corridors
+		lineageTag: 88bf57fb-1d3c-5d00-894e-62206291a15e
+
+	/// Average of the three cheapest providers.
+	measure 'Best three providers cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Corridor Quarter'[Best three cost %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.00"%"
+		displayFolder: 5 Corridors
+		lineageTag: b286a531-c164-5205-ab3b-65312dadd02c
+
+	/// Typical provider minus best three. Not a realised saving.
+	measure 'Potential saving (pts)' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Corridor Quarter'[Customer gap pts] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.00
+		displayFolder: 5 Corridors
+		lineageTag: fdb95356-a185-5885-aca1-b2669e0957a9
+
+	/// Potential saving on one transfer of the selected amount.
+	measure 'Potential saving US$' =
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				[Potential saving (pts)] / 100 * _amount
+		formatString: \U\S$#,0.00
+		displayFolder: 5 Corridors
+		lineageTag: 920bd0f4-4b0d-50a2-96d1-859ea7588b1b
+
+	/// What the surveyed local amount is worth today.
+	measure 'Real value of amount US$' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Corridor Quarter'[Real amount US$] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: \U\S$#,0
+		displayFolder: 5 Corridors
+		lineageTag: 494fda59-04de-5ebc-a4d5-a80c38df3d5d
+
+	/// Corridors where fewer than four providers were observed.
+	measure 'Corridors with under 4 providers' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					COUNTROWS ( 'Corridor Quarter' ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Corridor Quarter'[Provider count] < 4
+				)
+		formatString: #,0
+		displayFolder: 5 Corridors
+		lineageTag: 863178d0-b156-57d0-a7b4-ba1b5c97d0a2
+
+	/// Corridor average, blank where the surveyed amount has drifted, under 4 providers are observed, or the official exchange rate is distorted. Used for rankings.
+	measure 'Comparable corridor cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Corridor Quarter'[Average cost %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount,
+					'Corridor Quarter'[Is rankable] = TRUE ()
+				)
+		formatString: 0.00"%"
+		displayFolder: 5 Corridors
+		lineageTag: a463556c-57e9-569b-8c4f-53b347a5a361
+
+	/// 1 is the most expensive comparable corridor in the current selection.
+	measure 'Corridor cost rank' =
+			IF (
+				HASONEVALUE ( 'Corridor'[Corridor] ) && NOT ISBLANK ( [Comparable corridor cost %] ),
+				RANKX ( ALLSELECTED ( 'Corridor' ), [Comparable corridor cost %],, DESC, DENSE )
+			)
+		formatString: #,0
+		displayFolder: 5 Corridors
+		lineageTag: 92c250e5-283a-59f2-aec1-d60146cb0a26
+
+	/// Sort helper: highest for the cheapest comparable corridor, blank when not comparable.
+	measure 'Cheapness order' =
+			IF ( NOT ISBLANK ( [Comparable corridor cost %] ), 1000 - [Comparable corridor cost %] )
+		formatString: 0.00
+		displayFolder: 5 Corridors
+		lineageTag: f224f662-3237-56d2-8840-801dbe0fc1c8
+
+	/// Corridors where the provider was observed.
+	measure 'Markets observed' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					COUNTROWS ( 'Provider Market' ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: #,0
+		displayFolder: 6 Providers
+		lineageTag: 6418564f-e9d6-509f-98c0-cc63d719ceaf
+
+	/// Provider's cheapest offer, averaged over its corridors. Depends on where it operates: compare with premium instead.
+	measure 'Provider cost %' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Provider Market'[Best cost %] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.00"%"
+		displayFolder: 6 Providers
+		lineageTag: 99d7f6fa-2fe0-545d-a70a-67e2d6bf1405
+
+	/// Provider's cheapest offer minus the median provider in the same corridor, for its middle corridor. Negative means cheaper. A median, so one distorted corridor cannot decide it.
+	measure 'Premium to median (pts)' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					MEDIAN ( 'Provider Market'[Premium to median pts] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 6 Providers
+		lineageTag: 0aa2e11a-c106-56cd-a7af-1a19f5252cb9
+
+	/// Share of the provider's corridors where it is cheapest.
+	measure 'Cheapest in market' =
+			DIVIDE ( VAR _period = MAX ( 'Period'[Period index] )
+				VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+				RETURN
+					CALCULATE (
+						COUNTROWS ( 'Provider Market' ),
+						'Period'[Period index] = _period,
+						'Amount'[Amount US$] = _amount,
+						'Provider Market'[Is cheapest] = TRUE ()
+					),
+				[Markets observed]
+			) + 0
+		formatString: 0%
+		displayFolder: 6 Providers
+		lineageTag: ac310ca0-3b53-5bed-808f-db5c5a52c150
+
+	/// Share of the provider's corridors where it ranks in the top three.
+	measure 'Top three in market' =
+			DIVIDE ( VAR _period = MAX ( 'Period'[Period index] )
+				VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+				RETURN
+					CALCULATE (
+						COUNTROWS ( 'Provider Market' ),
+						'Period'[Period index] = _period,
+						'Amount'[Amount US$] = _amount,
+						'Provider Market'[Is top three] = TRUE ()
+					),
+				[Markets observed]
+			) + 0
+		formatString: 0%
+		displayFolder: 6 Providers
+		lineageTag: b12dcb03-a6df-573a-a633-f8c2f4f5273f
+
+	/// Average rank when providers are compared on fee alone.
+	measure 'Average rank on fee' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Provider Market'[Rank on fee] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.0
+		displayFolder: 6 Providers
+		lineageTag: 6c43e792-2c42-5b8a-a597-cb81fc0a16a4
+
+	/// Average rank on total cost.
+	measure 'Average rank on total cost' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Provider Market'[Rank on total] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.0
+		displayFolder: 6 Providers
+		lineageTag: c9ec198b-2934-5464-82db-545c5d0c313c
+
+	/// Average rank on total cost minus average rank on fee. Positive: looks cheaper than it is.
+	measure 'Places lost after FX' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					AVERAGE ( 'Provider Market'[Places lost after FX] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 6 Providers
+		lineageTag: ef7ee65d-01a8-553c-a251-c644755cd31a
+
+	/// Standard deviation of the provider's price in a corridor over its last 8 observations, for its middle corridor.
+	measure 'Price volatility (pts)' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				CALCULATE (
+					MEDIAN ( 'Provider Market'[Rolling volatility pts] ),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+		formatString: 0.00
+		displayFolder: 6 Providers
+		lineageTag: d6137880-b8b5-59ec-90aa-17e2274ce972
+
+	/// 1 when the provider has at least the chosen minimum number of corridors. Used as a visual filter.
+	measure 'Enough markets' =
+			INT ( [Markets observed] >= SELECTEDVALUE ( 'Minimum markets'[Minimum markets], 20 ) )
+		formatString: 0
+		displayFolder: 6 Providers
+		lineageTag: 7450a4c6-48d5-58d7-9ab7-d9a980193ca6
+
+	/// Rank by premium to median among providers with enough markets.
+	measure 'Provider rank' =
+			IF (
+				HASONEVALUE ( 'Provider'[Provider] ) && [Enough markets] = 1,
+				RANKX (
+					FILTER ( ALLSELECTED ( 'Provider' ), [Enough markets] = 1 ),
+					[Premium to median (pts)],, ASC
+				)
+			)
+		formatString: #,0
+		displayFolder: 6 Providers
+		lineageTag: 151e2518-2064-5432-9335-254c059b0631
+
+	/// Share of corridors where the provider with the lowest fee is not the cheapest overall.
+	measure 'Markets where the lowest fee misleads' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			VAR _markets =
+				CALCULATETABLE (
+					ADDCOLUMNS (
+						VALUES ( 'Provider Market'[Corridor key] ),
+						"@win", CALCULATE ( COUNTROWS ( 'Provider Market' ), 'Provider Market'[Rank on fee] = 1, 'Provider Market'[Rank on total] = 1 ),
+						"@providers", CALCULATE ( COUNTROWS ( 'Provider Market' ) )
+					),
+					'Period'[Period index] = _period,
+					'Amount'[Amount US$] = _amount
+				)
+			VAR _eligible = FILTER ( _markets, [@providers] >= 4 )
+			RETURN
+				DIVIDE ( COUNTROWS ( FILTER ( _eligible, ISBLANK ( [@win] ) ) ), COUNTROWS ( _eligible ) )
+		formatString: 0.0%
+		displayFolder: 6 Providers
+		lineageTag: cdfffc40-ad19-5440-aa93-1d34e8d6388f
+
+	/// Weighted score from 0 to 100 under the selected strategy. Weights are hypothetical.
+	measure 'Opportunity score' =
+			VAR _scenario = SELECTEDVALUE ( 'Strategy'[Strategy], "Evidence-led" )
+			RETURN
+				CALCULATE ( AVERAGE ( 'Opportunity'[Score] ), 'Strategy'[Strategy] = _scenario )
+		formatString: 0.0
+		displayFolder: 7 Opportunities
+		lineageTag: 8d3cbafc-3e4c-5a1e-9ca1-93b8e80272af
+
+	/// Rank under the selected strategy.
+	measure 'Opportunity rank' =
+			VAR _scenario = SELECTEDVALUE ( 'Strategy'[Strategy], "Evidence-led" )
+			RETURN
+				CALCULATE ( MIN ( 'Opportunity'[Rank] ), 'Strategy'[Strategy] = _scenario )
+		formatString: #,0
+		displayFolder: 7 Opportunities
+		lineageTag: f647b271-9bd7-50b3-a473-3562a3071e5a
+
+	/// Share of 5,000 random weightings that put the corridor in the top 20.
+	measure 'Holds under random weights' =
+			AVERAGE ( 'Opportunity'[Random weight top 20 share] )
+		formatString: 0%
+		displayFolder: 7 Opportunities
+		lineageTag: 043d3f81-691e-5837-90f8-8d40208188a2
+
+	/// Percentile of cost level.
+	measure 'Cost part of score' =
+			AVERAGE ( 'Opportunity'[Score cost] )
+		formatString: 0
+		displayFolder: 7 Opportunities
+		lineageTag: b900e6dd-4b9d-5c50-998a-34dac85bd8fc
+
+	/// Percentile of persistence.
+	measure 'Persistence part of score' =
+			AVERAGE ( 'Opportunity'[Score persistence] )
+		formatString: 0
+		displayFolder: 7 Opportunities
+		lineageTag: b453230d-38b7-525b-813b-28eeca7db1e5
+
+	/// Percentile of the customer gap.
+	measure 'Saving part of score' =
+			AVERAGE ( 'Opportunity'[Score saving] )
+		formatString: 0
+		displayFolder: 7 Opportunities
+		lineageTag: c2563624-a960-53ed-aecf-9f197854ee35
+
+	/// Percentile of fewest providers.
+	measure 'Competition part of score' =
+			AVERAGE ( 'Opportunity'[Score competition] )
+		formatString: 0
+		displayFolder: 7 Opportunities
+		lineageTag: 11d1f8d4-f1fd-5315-9318-53c4133e1773
+
+	/// Percentile of money received by the country from everywhere.
+	measure 'Market size part of score' =
+			AVERAGE ( 'Opportunity'[Score market size] )
+		formatString: 0
+		displayFolder: 7 Opportunities
+		lineageTag: 8c8250ad-5841-50c7-84fa-8b43846007e3
+
+	/// Typical provider cost, four-quarter average.
+	measure 'Opportunity cost level %' =
+			AVERAGE ( 'Opportunity'[Cost level %] )
+		formatString: 0.00"%"
+		displayFolder: 7 Opportunities
+		lineageTag: 96c318db-0c72-5923-a90e-046ae40017db
+
+	/// Best three providers, four-quarter average.
+	measure 'Opportunity best three %' =
+			AVERAGE ( 'Opportunity'[Best three cost %] )
+		formatString: 0.00"%"
+		displayFolder: 7 Opportunities
+		lineageTag: a3e7df67-23db-5ea4-b492-32ffaa93dd72
+
+	/// Rank when only the typical cost counts. In the backtest this simple rule did better than the full score.
+	measure 'Rank on cost alone' =
+			MIN ( 'Opportunity'[Cost rank] )
+		formatString: #,0
+		displayFolder: 7 Opportunities
+		lineageTag: 246863a3-89b2-5f46-a53c-f356554ba5bf
+
+	/// Share of picked corridors that were still among the most expensive quarter, with an above-median gap to the three cheapest providers, four surveys later.
+	measure 'Still open a year later' =
+			DIVIDE ( SUM ( 'Backtest'[Corridors still open] ), SUM ( 'Backtest'[Corridors measured] ) )
+		formatString: 0%
+		displayFolder: 8 Evidence
+		lineageTag: 82573cbb-41ce-5a7c-b475-d50785d59ff4
+
+	/// Picked corridors that could be measured four surveys later.
+	measure 'Corridors checked' =
+			SUM ( 'Backtest'[Corridors measured] )
+		formatString: #,0
+		displayFolder: 8 Evidence
+		lineageTag: 458b5e15-b75e-5d46-89f1-14341876c006
+
+	/// Change in cost since 2016 Q2. Needs one basis; blank when both are mixed.
+	measure 'Change since 2016 Q2 (pts)' =
+			IF ( HASONEVALUE ( 'Same Service'[Basis] ), AVERAGE ( 'Same Service'[Change pts] ) )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 8 Evidence
+		lineageTag: 2aa49670-7d5c-5bf7-8379-72d9684190c7
+
+	/// Price against the median provider in 2017, middle matched corridor.
+	measure 'Gap in 2017 (pts)' =
+			IF ( HASONEVALUE ( 'Provider Shift'[Provider name] ), AVERAGE ( 'Provider Shift'[Gap before] ) )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 8 Evidence
+		lineageTag: 47d1b573-dd9f-5b52-9c12-d52a28017215
+
+	/// Price against the median provider in the latest four surveys, same corridors.
+	measure 'Gap now (pts)' =
+			IF ( HASONEVALUE ( 'Provider Shift'[Provider name] ), AVERAGE ( 'Provider Shift'[Gap now] ) )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 8 Evidence
+		lineageTag: 68622c52-b218-523c-8794-1600b20692b0
+
+	/// Change in the provider's own price between the two periods.
+	measure 'Own price change (pts)' =
+			IF ( HASONEVALUE ( 'Provider Shift'[Provider name] ), AVERAGE ( 'Provider Shift'[Price change] ) )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 8 Evidence
+		lineageTag: 1eff7e69-7dd9-501f-9731-c46ddcf2154b
+
+	/// Change in the median provider's price between the two periods.
+	measure 'Market price change (pts)' =
+			IF ( HASONEVALUE ( 'Provider Shift'[Provider name] ), AVERAGE ( 'Provider Shift'[Market change] ) )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 8 Evidence
+		lineageTag: 48bf494e-5799-580c-a15e-456cadaf1512
+
+	/// Corridors where the provider was surveyed in both periods.
+	measure 'Matched corridors' =
+			IF ( HASONEVALUE ( 'Provider Shift'[Provider name] ), SUM ( 'Provider Shift'[Matched corridors count] ) )
+		formatString: #,0
+		displayFolder: 8 Evidence
+		lineageTag: b27e79d2-5d79-5734-a768-b0fcff0ad796
+
+	/// Fee plus FX margin charged to the customer. ILLUSTRATIVE.
+	measure 'Scenario price per transfer US$' =
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				[Fee US$ value] + _amount * [FX margin % value] / 100
+		formatString: \U\S$#,0.00
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: bc9a0cd9-fd18-5964-9d7e-87d919976f85
+
+	/// Scenario price as a share of the amount. ILLUSTRATIVE.
+	measure 'Scenario price %' =
+			DIVIDE ( [Scenario price per transfer US$], SELECTEDVALUE ( 'Amount'[Amount US$], 200 ) ) * 100
+		formatString: 0.00"%"
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: fa000408-1c05-524c-b292-b168d46a8acc
+
+	/// Processing cost plus variable cost. ILLUSTRATIVE.
+	measure 'Scenario variable cost US$' =
+			[Processing cost US$ value] + SELECTEDVALUE ( 'Amount'[Amount US$], 200 ) * [Variable cost % value] / 100
+		formatString: \U\S$#,0.00
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: bc638613-a57c-5689-a12b-4ddf5a8e6534
+
+	/// Price minus variable cost. ILLUSTRATIVE; not any company's profit.
+	measure 'Contribution per transfer US$' =
+			[Scenario price per transfer US$] - [Scenario variable cost US$]
+		formatString: \U\S$#,0.00
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 1916d3e0-2965-5108-b796-ee8109843431
+
+	/// Contribution times monthly transfers. ILLUSTRATIVE.
+	measure 'Monthly contribution US$' =
+			[Contribution per transfer US$] * [Monthly transfers value]
+		formatString: \U\S$#,0
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 102d8699-352a-5d71-9d7d-8be0a195754c
+
+	/// Monthly contribution minus fixed cost. ILLUSTRATIVE.
+	measure 'Operating contribution US$' =
+			[Monthly contribution US$] - [Fixed cost US$ value]
+		formatString: \U\S$#,0
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 08e5368c-2a63-59b8-819e-878e38d578da
+
+	/// Monthly transfers needed to cover fixed cost. Blank when a transfer earns nothing above its variable cost. ILLUSTRATIVE.
+	measure 'Break-even transfers' =
+			IF ( ROUND ( [Contribution per transfer US$], 6 ) > 0, ROUNDUP ( ROUND ( DIVIDE ( [Fixed cost US$ value], [Contribution per transfer US$] ), 6 ), 0 ) )
+		formatString: #,0
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 3ba82046-3411-567c-8d84-b126ebfb7060
+
+	/// Corridors that passed the eligibility checks and were scored.
+	measure 'Scored corridors' =
+			DISTINCTCOUNT ( 'Opportunity'[Corridor key] )
+		formatString: #,0
+		displayFolder: 7 Opportunities
+		lineageTag: 0e88e918-60dd-5312-bbea-888dc59f7e77
+
+	/// OBSERVED. The typical (median) provider's cost over the last four surveys, averaged over the scored corridors in the selection. With one corridor selected it is that corridor's own typical cost, the figure shown in the ranking. Corridors that failed the eligibility checks are left out, because an amount eroded by inflation makes their percentages misleading.
+	measure 'Benchmark price %' =
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			VAR _last = CALCULATE ( MAX ( 'Period'[Period index] ), REMOVEFILTERS ( 'Period' ) )
+			RETURN
+				AVERAGEX (
+					VALUES ( 'Opportunity'[Corridor key] ),
+					VAR _corridor = 'Opportunity'[Corridor key]
+					RETURN
+						CALCULATE (
+							AVERAGE ( 'Corridor Quarter'[Median provider cost %] ),
+							REMOVEFILTERS ( 'Period' ),
+							'Period'[Period index] > _last - 4,
+							'Amount'[Amount US$] = _amount,
+							'Corridor'[Corridor key] = _corridor
+						)
+				)
+		formatString: 0.00"%"
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: d6638934-7db2-5c22-ae5e-ed41b105b6bf
+
+	/// OBSERVED. The benchmark price on the selected amount.
+	measure 'Benchmark price US$' =
+			[Benchmark price %] / 100 * SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+		formatString: \U\S$#,0.00
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 318a8158-338c-5055-bbbf-73c46754e7ba
+
+	/// Benchmark price minus scenario price. Positive: the scenario is cheaper for the customer. ILLUSTRATIVE, because the scenario price is assumed.
+	measure 'Scenario saving per transfer US$' =
+			IF ( NOT ISBLANK ( [Benchmark price US$] ), [Benchmark price US$] - [Scenario price per transfer US$] )
+		formatString: \U\S$#,0.00
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 784dc6e7-b52a-5065-91d7-38f87d56cf84
+
+	/// Operating contribution at each volume on the axis. ILLUSTRATIVE.
+	measure 'Contribution by volume US$' =
+			VAR _volume = SELECTEDVALUE ( 'Volume axis'[Transfers] )
+			RETURN
+				IF ( NOT ISBLANK ( _volume ), _volume * [Contribution per transfer US$] - [Fixed cost US$ value] )
+		formatString: \U\S$#,0
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: d0db3830-4d0d-54f6-af27-74ec21783350
+
+	/// Rows failing the check in the selected quarters.
+	measure 'Rows flagged' =
+			SUM ( 'Quality Check'[Rows flagged count] )
+		formatString: #,0
+		displayFolder: 10 Data quality
+		lineageTag: 46ab5e2a-069e-5afd-a4f1-1ab3baedf2f8
+
+	/// Rows the check applies to.
+	measure 'Rows tested' =
+			SUM ( 'Quality Check'[Rows tested count] )
+		formatString: #,0
+		displayFolder: 10 Data quality
+		lineageTag: 9d959c5d-c820-5eee-95ba-6e0443f7eebb
+
+	/// Rows flagged divided by rows tested.
+	measure 'Share flagged' =
+			DIVIDE ( [Rows flagged], [Rows tested] )
+		formatString: 0.00%
+		displayFolder: 10 Data quality
+		lineageTag: 8e9fc8b8-529c-5799-b7f3-e43072081aad
+
+	/// World Bank figures reproduced to two decimals.
+	measure 'Published figures matched' =
+			CALCULATE ( COUNTROWS ( 'Published Check' ), 'Published Check'[Status] = "Matches" )
+		formatString: #,0
+		displayFolder: 10 Data quality
+		lineageTag: 1123b5dc-7ee5-5479-a1b0-746e8b9e90b5
+
+	/// World Bank figures compared.
+	measure 'Published figures tested' =
+			COUNTROWS ( 'Published Check' )
+		formatString: #,0
+		displayFolder: 10 Data quality
+		lineageTag: ce804ad9-fbfb-5996-afa9-03e2c107cc09
+
+	/// Reporting period and coverage line.
+	measure 'Title: period' =
+			VAR _period = MAX ( 'Period'[Period index] )
+			VAR _label = CALCULATE ( MAX ( 'Period'[Quarter] ), 'Period'[Period index] = _period )
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			VAR _corridors = [Corridors]
+			VAR _places =
+				IF (
+					_corridors = 1,
+					"1 corridor, ",
+					FORMAT ( _corridors, "#,0" ) & " corridors, " & FORMAT ( [Sending countries], "#,0" ) & " sending and " & FORMAT ( [Receiving countries], "#,0" ) & " receiving countries, "
+				)
+			RETURN
+				"Prices observed in " & _label & " for sending US$" & _amount & "  |  " & _places & FORMAT ( [Providers], "#,0" ) & IF ( [Providers] = 1, " provider, ", " providers, " ) & FORMAT ( [Services priced], "#,0" ) & IF ( [Services priced] = 1, " service", " services" )
+		displayFolder: Titles
+		lineageTag: b510c542-f356-5118-b230-404c0bb933d6
+
+	/// One-sentence reading of the current selection.
+	measure 'Title: headline' =
+			IF (
+				ISBLANK ( [Average cost %] ),
+				"No prices match this selection. Clear a filter to continue.",
+				"Surveyed services cost " & FORMAT ( [Average cost %], "0.00" ) & "% on average and " & FORMAT ( [Median cost %], "0.00" ) & "% at the median. The exchange rate accounts for " & FORMAT ( [FX share of cost], "0%" ) & " of it."
+			)
+		displayFolder: Titles
+		lineageTag: 7031fe22-a49c-5b97-9706-d607177bb16a
+
+	/// UK and Germany against other senders, from the current selection.
+	measure 'Title: corridors' =
+			VAR _uk = CALCULATE ( [Corridor average cost %], 'Corridor'[Focus market] = "United Kingdom" )
+			VAR _germany = CALCULATE ( [Corridor average cost %], 'Corridor'[Focus market] = "Germany" )
+			VAR _other = CALCULATE ( [Corridor average cost %], 'Corridor'[Focus market] = "Other" )
+			RETURN
+				IF (
+					ISBLANK ( _uk ) || ISBLANK ( _germany ) || ISBLANK ( _other ),
+					"Corridors in the selection cost " & FORMAT ( [Corridor average cost %], "0.0" ) & "% on average.",
+					"Corridors from the United Kingdom average " & FORMAT ( _uk, "0.0" ) & "% and from Germany " & FORMAT ( _germany, "0.0" ) & "%, against " & FORMAT ( _other, "0.0" ) & "% from other sending countries."
+				)
+		displayFolder: Titles
+		lineageTag: eaf9aa3b-3902-555c-be4d-d29cb8d957c5
+
+	/// The three providers furthest below the median, from the current selection.
+	measure 'Title: providers' =
+			VAR _enough = FILTER ( ALLSELECTED ( 'Provider'[Provider] ), [Enough markets] = 1 )
+			VAR _three = TOPN ( 3, _enough, [Premium to median (pts)], ASC )
+			RETURN
+				IF (
+					COUNTROWS ( _enough ) < 3,
+					"Too few providers meet the minimum number of corridors. Lower the minimum to continue.",
+					"Furthest below the median provider in the corridors they serve: " & CONCATENATEX ( _three, 'Provider'[Provider], ", ", [Premium to median (pts)], ASC ) & "."
+				)
+		displayFolder: Titles
+		lineageTag: e8ac367d-6d2b-5c40-bef3-727e2abca2bf
+
+	/// Fee and margin in money terms, from the current selection.
+	measure 'Title: true cost' =
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			RETURN
+				IF (
+					ISBLANK ( [Average cost %] ),
+					"No prices match this selection. Clear a filter to continue.",
+					"Sending US$" & _amount & " cost US$" & FORMAT ( [Cost per transfer US$], "0.00" ) & " on average: US$" & FORMAT ( [Fee per transfer US$], "0.00" ) & " in fees and US$" & FORMAT ( [FX cost per transfer US$], "0.00" ) & " in the exchange rate."
+				)
+		displayFolder: Titles
+		lineageTag: 2525a496-0dbc-511f-8905-9691ecedfc77
+
+	/// The first-ranked corridor under the selected strategy.
+	measure 'Title: opportunities' =
+			VAR _first = TOPN ( 1, FILTER ( VALUES ( 'Corridor'[Corridor] ), NOT ISBLANK ( [Opportunity rank] ) ), [Opportunity rank], ASC )
+			VAR _name = MAXX ( _first, 'Corridor'[Corridor] )
+			RETURN
+				IF (
+					ISBLANK ( _name ),
+					"No scored corridor matches this selection. Clear a filter to continue.",
+					_name & " is ranked " & FORMAT ( MAXX ( _first, [Opportunity rank] ), "0" ) & " of " & FORMAT ( CALCULATE ( [Scored corridors], REMOVEFILTERS () ), "0" ) & " under " & SELECTEDVALUE ( 'Strategy'[Strategy], "Evidence-led" ) & " weights, and stays in the top 20 under " & FORMAT ( MAXX ( _first, [Holds under random weights] ), "0%" ) & " of random weightings."
+				)
+		displayFolder: Titles
+		lineageTag: 0657d7f3-8b56-5a88-b92d-feeafba37516
+
+	/// Which observed price the scenario is compared with.
+	measure 'Title: benchmark' =
+			VAR _amount = SELECTEDVALUE ( 'Amount'[Amount US$], 200 )
+			VAR _value = FORMAT ( [Benchmark price %], "0.00" ) & "% of US$" & _amount & " ≈ US$" & FORMAT ( [Benchmark price US$], "0.00" )
+			RETURN
+				SWITCH (
+					TRUE (),
+					ISBLANK ( [Benchmark price %] ), "No scored corridor matches this selection, so there is no benchmark.",
+					[Scored corridors] = 1, "Benchmark: the typical provider from " & MAXX ( 'Opportunity', RELATED ( 'Corridor'[Corridor] ) ) & ", average of the last four surveys. " & _value & ".",
+					"Benchmark: the typical provider, averaged over " & FORMAT ( [Scored corridors], "0" ) & " scored corridors and four surveys. " & _value & "."
+				)
+		displayFolder: Titles
+		lineageTag: f7f40a20-6a90-5e40-b868-8ff976fd7e3f
+
+	/// Corridor drill-through heading.
+	measure 'Title: corridor' =
+			SELECTEDVALUE ( 'Corridor'[Corridor], "All corridors in selection" )
+		displayFolder: Titles
+		lineageTag: 3b43ac2c-16dc-5b69-a957-0f022f907105
+
+	/// Provider drill-through heading.
+	measure 'Title: provider' =
+			SELECTEDVALUE ( 'Provider'[Provider], "All providers in selection" )
+		displayFolder: Titles
+		lineageTag: 491e4a41-05a9-5a9e-bedb-cfbbb926b11b
+
+	/// Plain reading of the scenario.
+	measure 'Title: scenario' =
+			IF (
+				ROUND ( [Contribution per transfer US$], 6 ) <= 0,
+				"At this price a transfer earns nothing above its variable cost, so there is no break-even volume.",
+				"At " & FORMAT ( [Scenario price %], "0.00" ) & "% per transfer, " & FORMAT ( [Break-even transfers], "#,0" ) & " transfers a month would cover the assumed costs."
+			)
+		displayFolder: Titles
+		lineageTag: 6e4f99db-3f92-574b-b7c6-744203ba14fc
+
+	column Placeholder
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2c15a30d-c70c-54f2-b2e6-041835229741
+		summarizeBy: none
+		sourceColumn: [Placeholder]
+
+		annotation SummarizationSetBy = User
+
+	partition 'Key Measures' = calculated
+		mode: import
+		source =
+				ROW ( "Placeholder", 0 )
+

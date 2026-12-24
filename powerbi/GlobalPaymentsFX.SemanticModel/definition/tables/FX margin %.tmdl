@@ -1,0 +1,24 @@
+table 'FX margin %'
+	lineageTag: 73ef1699-8649-5538-b760-7a12fb2b02e5
+
+	/// Selected FX margin %. ASSUMPTION, default 1.5.
+	measure 'FX margin % value' =
+			SELECTEDVALUE ( 'FX margin %'[FX margin %], 1.5 )
+		formatString: 0.0"%"
+		displayFolder: 9 Scenario (assumptions)
+		lineageTag: 592a62de-8c96-5456-aeb5-721184a5a07f
+
+	column 'FX margin %'
+		dataType: double
+		formatString: 0.0"%"
+		lineageTag: d805d7b1-7e96-5fb6-ab0a-9b4906632d7a
+		summarizeBy: none
+		sourceColumn: [FX margin %]
+
+		annotation SummarizationSetBy = User
+
+	partition 'FX margin %' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 6, 0.1 ), "FX margin %", [Value] )
+

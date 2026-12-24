@@ -1,0 +1,9 @@
+[sqlfluff]
+dialect = duckdb
+templater = raw
+max_line_length = 150
+# Capitalised function names, implicit aliases in short lists and layout of long select lists are left to the author
+exclude_rules = ambiguous.column_count, ambiguous.order_by, ambiguous.column_references, ambiguous.join, references.consistent, references.qualification, references.keywords, layout.select_targets, layout.indent, structure.using, structure.column_order, aliasing.table, aliasing.expression
+
+[sqlfluff:rules:capitalisation.keywords]
+capitalisation_policy = lower

@@ -1,0 +1,30 @@
+table 'Cost bridge'
+	lineageTag: 5c88743b-230f-5f26-a0ac-19c567adb63e
+
+	column Step
+		dataType: string
+		lineageTag: cda44dbd-4f7a-5eef-8d75-fe5992669161
+		summarizeBy: none
+		sourceColumn: [Step]
+		sortByColumn: 'Step order'
+
+		annotation SummarizationSetBy = User
+
+	column 'Step order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d6bb5e44-726a-50f4-8aba-68c173f1443b
+		summarizeBy: none
+		sourceColumn: [Step order]
+
+		annotation SummarizationSetBy = User
+
+	partition 'Cost bridge' = calculated
+		mode: import
+		source =
+				DATATABLE (
+					"Step", STRING, "Step order", INTEGER,
+					{ { "2011 Q1 cost", 1 }, { "Change in fees", 2 }, { "Change in FX margin", 3 } }
+				)
+
