@@ -5,6 +5,8 @@ from __future__ import annotations
 import json
 import logging
 import os
+import shutil
+import sysconfig
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -30,6 +32,17 @@ SEED = 20251
 RELEASE = ROOT / "config" / "release.json"
 HEADLINE_PERIOD = json.loads(RELEASE.read_text(encoding="utf-8"))["headline_period"]
 HEADLINE_LABEL = f"{HEADLINE_PERIOD[:4]} Q{HEADLINE_PERIOD[5]}"
+
+
+def dbt_command() -> str:
+    """The dbt installed with this Python. Outside a virtual environment, Windows keeps it in a
+    Scripts folder rather than beside python.exe."""
+    found = shutil.which("dbt", path=sysconfig.get_path("scripts"))
+    if not found:
+        raise SystemExit(
+            "dbt is not installed for this Python. Run: pip install -r requirements.lock -e ."
+        )
+    return found
 
 
 def get_logger(name: str) -> logging.Logger:

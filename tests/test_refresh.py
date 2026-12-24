@@ -4,15 +4,13 @@ import json
 import os
 import shutil
 import subprocess
-import sys
-from pathlib import Path
 
 import duckdb
 import pytest
 import synthetic_source as source
 
 from payments_pricing import ingest, refresh
-from payments_pricing.config import DBT_DIR
+from payments_pricing.config import DBT_DIR, dbt_command
 
 FIXTURE = {"full_source": False, "min_providers": 3}
 EARLIER = source.PERIODS[:-1]
@@ -29,7 +27,7 @@ def verified(tmp_path_factory):
     (folder / "release.json").write_text(json.dumps({"headline_period": EARLIER[-1], "text_reviewed_for": EARLIER[-1]}))  # fmt: skip
     ingest.run(manifest, folder / "payments.duckdb", folder / "raw")
     subprocess.run(
-        [str(Path(sys.executable).parent / "dbt"), "build", "--profiles-dir", ".", "--quiet", "--vars",
+        [dbt_command(), "build", "--profiles-dir", ".", "--quiet", "--vars",
          json.dumps(FIXTURE | {"headline_period": EARLIER[-1]}), "--target-path", str(folder / "target")],
         cwd=DBT_DIR, env=os.environ | {"PAYMENTS_WAREHOUSE": str(folder / "payments.duckdb")}, check=True,
     )  # fmt: skip

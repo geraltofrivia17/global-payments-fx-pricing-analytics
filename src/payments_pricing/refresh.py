@@ -15,7 +15,6 @@ import json
 import os
 import shutil
 import subprocess
-import sys
 import tempfile
 import zipfile
 from dataclasses import dataclass, field
@@ -27,7 +26,7 @@ import requests
 from python_calamine import CalamineWorkbook
 
 from . import ingest
-from .config import DBT_DIR, MANIFEST, RAW_DIR, RELEASE, ROOT, WAREHOUSE, get_logger
+from .config import DBT_DIR, MANIFEST, RAW_DIR, RELEASE, ROOT, WAREHOUSE, dbt_command, get_logger
 
 log = get_logger("refresh")
 KEEP_ARCHIVES = 2
@@ -240,7 +239,7 @@ def build(source: Path, entry: dict, places: Places, work: Path, headline: str) 
     ingest.run(work / "manifest.json", candidate, raw)
     variables = json.dumps(places.dbt_vars | {"headline_period": headline})
     result = subprocess.run(
-        [str(Path(sys.executable).parent / "dbt"), "build", "--profiles-dir", ".", "--vars", variables, "--target-path", str(work / "target")],
+        [dbt_command(), "build", "--profiles-dir", ".", "--vars", variables, "--target-path", str(work / "target")],
         cwd=DBT_DIR, env=os.environ | {"PAYMENTS_WAREHOUSE": str(candidate)}, capture_output=True, text=True,
     )  # fmt: skip
     if result.returncode:

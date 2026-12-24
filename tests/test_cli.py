@@ -6,7 +6,7 @@ import sys
 
 import pytest
 
-from payments_pricing.config import ROOT
+from payments_pricing.config import ROOT, dbt_command
 
 
 def run(*arguments, **environment):
@@ -39,3 +39,20 @@ def test_missing_package_says_what_to_install(tmp_path):
 def test_wrong_input_fails_without_a_trace(arguments):
     result = run(*arguments)
     assert result.returncode != 0 and "Traceback" not in result.stderr
+
+
+def test_dbt_is_found_when_it_is_not_beside_python(monkeypatch, tmp_path):
+    """Windows without a virtual environment: python.exe is one folder above its scripts."""
+    name = "dbt.exe" if os.name == "nt" else "dbt"
+    scripts = tmp_path / "Scripts"
+    scripts.mkdir()
+    (scripts / name).touch(mode=0o755)
+    monkeypatch.setattr(sys, "executable", str(tmp_path / "python.exe"))
+    monkeypatch.setattr("sysconfig.get_path", lambda _: str(scripts))
+    assert os.path.normcase(dbt_command()) == os.path.normcase(scripts / name)
+
+
+def test_missing_dbt_says_what_to_install(monkeypatch, tmp_path):
+    monkeypatch.setattr("sysconfig.get_path", lambda _: str(tmp_path))
+    with pytest.raises(SystemExit, match="pip install"):
+        dbt_command()

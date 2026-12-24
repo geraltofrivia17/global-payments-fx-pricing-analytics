@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import synthetic_source  # noqa: E402
 
 from payments_pricing import ingest  # noqa: E402
-from payments_pricing.config import DBT_DIR  # noqa: E402
+from payments_pricing.config import DBT_DIR, dbt_command  # noqa: E402
 
 
 @pytest.fixture(scope="session")
@@ -29,7 +29,7 @@ def warehouse(fixture_source, tmp_path_factory):
     ingest.run(manifest, path, folder / "raw")
     target = tmp_path_factory.mktemp("target")
     result = subprocess.run(
-        [str(Path(sys.executable).parent / "dbt"), "build", "--profiles-dir", ".",
+        [dbt_command(), "build", "--profiles-dir", ".",
          "--vars", "{full_source: false, min_providers: 3}", "--target-path", str(target)],
         cwd=DBT_DIR, env=os.environ | {"PAYMENTS_WAREHOUSE": str(path)},
         capture_output=True, text=True,

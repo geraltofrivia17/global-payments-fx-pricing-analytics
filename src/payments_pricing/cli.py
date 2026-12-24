@@ -10,18 +10,17 @@ import sys
 import time
 from pathlib import Path
 
-from .config import DBT_DIR, HEADLINE_PERIOD, RELEASE, ROOT, WAREHOUSE, get_logger
+from .config import DBT_DIR, HEADLINE_PERIOD, RELEASE, ROOT, WAREHOUSE, dbt_command, get_logger
 
 log = get_logger("pipeline")
 
 
 def dbt(*arguments: str) -> None:
-    executable = Path(sys.executable).parent / ("dbt.exe" if os.name == "nt" else "dbt")
     WAREHOUSE.parent.mkdir(parents=True, exist_ok=True)
     environment = os.environ | {"PAYMENTS_WAREHOUSE": str(WAREHOUSE)}
     result = subprocess.run(
         [
-            str(executable),
+            dbt_command(),
             *arguments,
             "--profiles-dir",
             ".",

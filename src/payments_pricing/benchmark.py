@@ -8,7 +8,6 @@ import platform
 import shutil
 import statistics
 import subprocess
-import sys
 import tempfile
 import time
 from pathlib import Path
@@ -16,7 +15,16 @@ from pathlib import Path
 import duckdb
 
 from . import dashboard, ingest, powerbi_data, sql_library
-from .config import DBT_DIR, HEADLINE_PERIOD, MANIFEST, RAW_DIR, ROOT, WAREHOUSE, get_logger
+from .config import (
+    DBT_DIR,
+    HEADLINE_PERIOD,
+    MANIFEST,
+    RAW_DIR,
+    ROOT,
+    WAREHOUSE,
+    dbt_command,
+    get_logger,
+)
 
 log = get_logger("benchmark")
 
@@ -50,7 +58,7 @@ def run() -> None:
         first_s = timed(lambda: ingest.run(warehouse=copy, raw_dir=fresh))
         ingest_s = timed(lambda: ingest.run(warehouse=copy, raw_dir=fresh))
         command = [
-            str(Path(sys.executable).parent / "dbt"),
+            dbt_command(),
             "build",
             "--profiles-dir",
             ".",
